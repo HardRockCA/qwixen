@@ -1,0 +1,136 @@
+WEAK PUZZLE FLAGS - clue_batch_0
+=================================
+
+STALK - Two clues are near-duplicates: "The stem of a plant" (c1) and "The main stem of a plant that supports leaves and flowers" (c4) are the same meaning, just worded differently. One should be replaced with a distinct definition.
+
+VALE - Two clues are near-duplicates: "An expression of farewell" and "An archaic or poetic word for goodbye" say the same thing. Also "A valley" and "An area of low land between hills" are essentially the same meaning. This puzzle effectively has only 2 distinct meanings instead of 4. Needs replacement clues.
+
+CAPE - Two clues are near-duplicates: "A sleeveless cloak fastened at the throat" and "A sleeveless outer garment worn over the shoulders" describe the same garment. One should be replaced (e.g., the superhero costume element, or the geographical cape as a proper noun pattern like Cape Cod).
+
+SEAL - Three clues are too similar: "To close or secure something tightly," "To close something so it is airtight," and "To decide or confirm something finally" are all variations on closing/finalizing. Missing the animal meaning entirely (a marine mammal). Needs rework.
+
+DRUM - "A hollow cylindrical object" and "A cylindrical container" are essentially the same clue. One should be replaced with the musical percussion instrument meaning stated more clearly, or another distinct meaning (e.g., the eardrum, drumstick).
+
+RATTLE - "A quick succession of short sharp sounds" and "To make a rapid succession of short sounds" are the noun and verb form of the same meaning - too similar for a good difficulty gradient. Consider replacing one with the baby's toy meaning.
+
+LINE - All four clues are fairly common meanings with weak differentiation. No strongly obscure clue to anchor the hard end.
+
+TENSE - "Stretched tight or feeling anxious" and "Pulled taut like a rope or wire under strain" overlap significantly. One should be replaced.
+SWAMP: c1 and c4 are both describing the same meaning (wetland/bog) - weak differentiation
+STRAP: All 4 clues revolve around strips of material with minimal differentiation
+BRIGHT: All 4 clues are fairly common/obvious meanings - weak difficulty gradient
+LACE: c1 and c4 describe the same meaning (decorative fabric / on wedding gowns) - redundant clues
+MOLD: c1 and c4 describe the same meaning (fungus/mold) - redundant clues, should replace one
+CALF: c1 and c4 describe the same meaning (young cow / born in a barn) - redundant clues
+GLOW: c1 and c4 describe the same meaning (light emission / embers glowing) - redundant clues
+DUSK: c1, c3, and c4 all describe essentially the same concept (evening twilight) - weak differentiation, only c2 is distinct
+PEAK: c2 ('To become pale and sickly in appearance') describes PEAKED/PEAKY, not PEAK itself - potentially misleading clue
+MORTAR: c1 and c4 are essentially the same definition (cement/paste for bricks)
+GUST: c1 and c3 are nearly identical ('sudden strong rush of air' vs 'brief strong rush of wind') - redundant clues
+TRAWL: c1, c3, and c4 all describe fishing nets - poor variety, no real difficulty gradient
+BLISS: c1 and c4 are nearly identical ('Supreme happiness and joy' vs 'A state of perfect happiness and joy') - redundant clues
+EMBER: c1 and c4 are nearly identical ('A glowing piece of coal or wood' vs 'A glowing piece of coal or wood remaining after a fire') - redundant clues
+SNARE: c1 and c2 are nearly identical ('A trap for catching animals' vs 'A trap for catching small animals or birds') - redundant clues
+BLAND: All 4 clues are very similar meanings with no real variety - all describe 'lacking flavor/interest'
+COVET: c1 and c4 are essentially the same definition - redundant clues
+THRIFT: c1 and c4 are nearly identical ('Careful spending of money' vs 'Careful spending and wise use of money and resources') - redundant clues
+HULL: c1 and c4 are nearly identical ('The body of a ship' vs 'The main structural shell of a vessel') - redundant clues
+REIGN: All 4 clues describe essentially the same concept (monarch ruling) with no variety of meanings
+VOUCH: All 4 clues are very similar meanings - all about guaranteeing/confirming, no distinct alternate meanings
+BRUNT: All 4 clues describe essentially the same concept with no variety of meanings
+LANCE: c1 and c4, and c2 and c3, are near-duplicates
+TALON: All 4 clues describe the same concept (bird of prey claw) with no alternate meanings
+DEPOT: c2 and c4 are nearly identical ('A bus or train station' vs 'A bus or railway station for storage and departure'), and c1 and c3 overlap too
+DRENCH: All 4 clues describe essentially the same concept (getting thoroughly wet) with no variety of meanings
+MORSEL: All 4 clues describe essentially the same concept (small piece of food) with minimal variety
+SQUINT: All 4 clues describe the same action (narrowing eyes) with no alternate meanings
+BLARE: All 4 clues describe the same concept (loud sound) with no alternate meanings
+GLINT: All 4 clues describe the same concept (brief flash of light) with no alternate meanings
+SHOVE: All 4 clues describe the same action (pushing forcefully) with no alternate meanings
+TRUDGE: All 4 clues describe the same action (walking heavily/wearily) with no alternate meanings
+CHORE: All 4 clues describe the same concept (routine task) with no alternate meanings
+NUDGE: All 4 clues describe essentially the same concept (gentle push/prod) with no alternate meanings
+WEAK PUZZLE FLAGS
+============================================================
+
+ABODE: All 4 clues are synonymous descriptions of 'a place to live'. No diverse meanings to differentiate difficulty.
+
+ALOOF: All 4 clues describe being distant/unfriendly. Minimal variation.
+
+ARDENT: All 4 clues describe being passionate/enthusiastic. Very similar meanings.
+
+BRAWL: All 4 clues describe the same concept (a big fight). Minimal difficulty spread.
+
+CANDOR: All 4 clues describe honesty/openness with minimal differentiation.
+
+DAPPER: All 4 clues say 'well-dressed' in slightly different ways. No difficulty gradient.
+
+DEFT: All 4 clues describe skillful movement with very similar wording.
+
+EVADE: All 4 clues describe avoiding/escaping with very similar phrasing. Hard to differentiate difficulty.
+
+FEEBLE: All 4 clues describe weakness with minor wording changes.
+
+HOARSE: All 4 clues describe a rough voice. Limited difficulty spread.
+
+HYMN: All 4 clues describe a religious song with minimal variation. No secondary meaning.
+
+INEPT: All 4 clues describe being bad at something. Minimal variation.
+
+LANKY: All 4 clues describe being tall and thin. Very similar phrasing.
+
+MIRTH: All 4 clues describe joyful laughter with very similar phrasing.
+
+NESTLE: All 4 clues describe settling comfortably with nearly identical phrasing.
+
+ORNATE: All 4 clues describe being elaborately decorated. Limited spread.
+
+PONDER: All 4 clues describe thinking carefully. Nearly identical meanings.
+
+QUIRK: Clues are all similar (odd trait/habit). Limited difficulty gradient.
+
+SERENE: All 4 clues describe calm/peaceful with minimal differentiation.
+
+SPURN: All 4 clues mean 'reject rudely' with only slight wording changes. No secondary meaning for variety.
+
+SUAVE: All 4 clues describe being charming/sophisticated. No distinct secondary meaning.
+
+SURLY: All 4 clues describe being grumpy/unfriendly. No difficulty gradient.
+
+TERSE: All 4 clues describe being brief/blunt. Minimal differentiation.
+
+TRYST: All 4 clues describe a secret meeting with minor wording differences. No distinct meanings.
+
+TWEAK: All 4 clues describe essentially the same meaning (making small adjustments). No distinct secondary meaning to create difficulty gradient.
+
+FLAGGED WEAK PUZZLES - Batch 4
+============================================================
+
+FOYER: All 4 clues are nearly equally obvious - all describe an entrance/front room with minimal difficulty gradient
+
+GUSTO: All 4 clues are similarly obvious synonyms for enthusiasm/energy - no real difficulty gradient
+
+IRATE: All 4 clues are near-synonyms for angry - minimal difficulty gradient
+
+SHODDY: All 4 clues describe poor quality in very similar ways - no meaningful gradient
+
+AMBLE: All 4 clues are near-synonyms for walking slowly - minimal difficulty gradient
+
+SENTRY: All 4 clues describe a guard/watchman in nearly identical ways - no gradient
+
+SAUNTER: All 4 clues are synonyms for walking slowly/casually - no difficulty gradient
+
+TROUNCE: All 4 clues describe defeating badly in nearly identical ways - no gradient
+
+HEYDAY: All 4 clues describe peak/prime time in nearly identical ways - no gradient
+
+PALLID: All 4 clues describe paleness in very similar ways - minimal gradient
+
+REBUFF: All 4 clues describe rejection/refusal in nearly identical ways - no gradient
+
+TURMOIL: All 4 clues describe chaos/confusion in very similar ways - minimal gradient
+
+ENMITY: All 4 clues describe hostility/hatred in very similar ways - minimal gradient (word itself is also fairly obscure)
+
+BANAL: All 4 clues describe boring/unoriginal in similar ways - minimal gradient
+

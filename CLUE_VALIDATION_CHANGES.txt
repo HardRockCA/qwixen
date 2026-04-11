@@ -1,0 +1,1274 @@
+CLUE VALIDATION CHANGES - 55 clue changes across 50 puzzles
+================================================================================
+
+WORD: APPEAL
+----------------------------------------
+  Clue: c1
+  Old:  A call to a referee or umpire in cricket
+  New:  The power to attract or interest someone
+  Why:  Cricket appeals are not familiar to American English speakers
+
+WORD: BAT
+----------------------------------------
+  Clue: c3
+  Old:  A wooden implement used to strike a ball in cricket
+  New:  A wooden or metal implement used to strike a ball in baseball
+  Why:  Cricket is not familiar to American English speakers; baseball bat is the primary American reference
+
+WORD: BILL
+----------------------------------------
+  Clue: c2
+  Old:  A proposed law being debated in parliament
+  New:  A proposed law presented for approval by a legislature
+  Why:  'Parliament' is specifically British; using 'legislature' is more universal for American English
+
+WORD: BOG
+----------------------------------------
+  Clue: c1
+  Old:  An informal word for a toilet
+  New:  A type of acidic wetland with peat deposits
+  Why:  'Bog' meaning toilet is British slang not used in American English
+
+WORD: BOOT
+----------------------------------------
+  Clue: c1
+  Old:  The storage compartment at the rear of a car
+  New:  A device placed on a car wheel to prevent it from moving
+  Why:  'Boot' for car trunk is British English; Americans use 'trunk'. Boot as wheel clamp is used in American English
+
+WORD: CAP
+----------------------------------------
+  Clue: c2
+  Old:  To be selected to play for a national sports team
+  New:  A protective cover or lid for a bottle or tube
+  Why:  Being 'capped' for a national team is British sports terminology unfamiliar to most Americans
+
+WORD: CAPE
+----------------------------------------
+  Clue: c4
+  Old:  A sleeveless cloak fastened at the throat
+  New:  A cloak without sleeves
+  Why:  Original c4 was nearly identical to c3; simplified to be the easiest/most concise clue
+
+WORD: CAPITAL
+----------------------------------------
+  Clue: c1
+  Old:  Excellent or first-rate
+  New:  Punishable by or involving death as a penalty
+  Why:  'Capital' meaning excellent is archaic British usage unfamiliar to most Americans
+
+WORD: CAST
+----------------------------------------
+  Clue: c1
+  Old:  To melt metal and pour it into a mould
+  New:  To melt metal and pour it into a mold
+  Why:  British spelling 'mould' should be 'mold' for American English
+
+WORD: CHEST
+----------------------------------------
+  Clue: c2
+  Old:  The amount of money available to an organisation
+  New:  A fund of money collected for a specific purpose
+  Why:  British spelling 'organisation'; also clarified meaning - a 'war chest' or 'community chest' is the common American usage
+
+WORD: CHOP
+----------------------------------------
+  Clue: c1
+  Old:  To change plans or direction abruptly
+  New:  An official stamp or seal of approval
+  Why:  'Chop and change' is a British idiom not used in American English
+
+WORD: CLUB
+----------------------------------------
+  Clue: c4
+  Old:  An organisation whose members meet regularly
+  New:  An organization whose members meet regularly
+  Why:  British spelling 'organisation' should be 'organization' for American English
+
+WORD: COACH
+----------------------------------------
+  Clue: c2
+  Old:  A railway carriage for passengers
+  New:  A type of economy class seating on a plane or bus
+  Why:  'Railway carriage' is British English; Americans know 'coach' as economy class
+
+WORD: COUNTER
+----------------------------------------
+  Clue: c4
+  Old:  A flat surface in a shop or kitchen
+  New:  A flat surface in a store or kitchen
+  Why:  'Shop' is British English; Americans say 'store'
+
+WORD: CURB
+----------------------------------------
+  Clue: c2
+  Old:  The edge of a pavement
+  New:  The raised edge of a sidewalk along a street
+  Why:  'Pavement' in British English means sidewalk; clarified for American English
+
+WORD: DRUM
+----------------------------------------
+  Clue: c4
+  Old:  A hollow cylindrical object
+  New:  A musical instrument you strike with sticks or hands
+  Why:  Original c4 was too similar to c2 and didn't clearly describe the most common meaning
+
+WORD: DUCK
+----------------------------------------
+  Clue: c2
+  Old:  A batsman's score of zero in cricket
+  New:  To avoid or evade a responsibility or question
+  Why:  Cricket scoring terminology is not familiar to American English speakers
+
+WORD: FLAT
+----------------------------------------
+  Clue: c2
+  Old:  A self-contained set of rooms on one floor
+  New:  Having no ups and downs in tone or emotion
+  Why:  'Flat' meaning an apartment is British English; Americans say 'apartment'
+
+  Clue: c3
+  Old:  A punctured tyre with no air inside
+  New:  A tire that has lost its air pressure
+  Why:  British spelling 'tyre' should be 'tire' for American English
+
+WORD: FLUTTER
+----------------------------------------
+  Clue: c1
+  Old:  A small bet placed on a race
+  New:  A state of nervous excitement or agitation
+  Why:  British slang - 'having a flutter' meaning a small bet is not used in American English
+
+WORD: FOUND
+----------------------------------------
+  Clue: c1
+  Old:  To melt metal and shape it in a mould
+  New:  To melt metal and shape it in a mold
+  Why:  British spelling 'mould' should be 'mold' for American English
+
+WORD: FRONT
+----------------------------------------
+  Clue: c1
+  Old:  A beach or promenade along the seafront
+  New:  The most forward line of troops in battle
+  Why:  'Seafront/promenade' is British usage; Americans don't commonly use 'front' this way
+
+WORD: GEAR
+----------------------------------------
+  Clue: c1
+  Old:  A drug in informal British slang
+  New:  A particular speed or ratio setting in a vehicle's transmission
+  Why:  'Gear' meaning drugs is British slang not used in American English
+
+WORD: GENTLE
+----------------------------------------
+  Clue: c1
+  Old:  A maggot used as fishing bait
+  New:  Of noble or high social rank in historical usage
+  Why:  'Gentle' meaning maggot is extremely obscure British fishing terminology unknown to Americans
+
+WORD: GRIP
+----------------------------------------
+  Clue: c1
+  Old:  A bag or holdall for travelling
+  New:  A stagehand who handles equipment on a film set
+  Why:  'Holdall' is British English; grip as a travel bag is archaic. Grip as a film crew member is well-known in American English
+
+WORD: JUMPER
+----------------------------------------
+  Clue: c4
+  Old:  A knitted woollen garment for the upper body
+  New:  A knitted garment pulled over the head
+  Why:  British spelling 'woollen'; simplified and made neutral
+
+WORD: LIGHT
+----------------------------------------
+  Clue: c2
+  Old:  Pale or not dark in colour
+  New:  Pale or not dark in color
+  Why:  British spelling 'colour' should be 'color' for American English
+
+WORD: MARK
+----------------------------------------
+  Clue: c3
+  Old:  To grade or assess a student's work
+  New:  A target or intended victim
+  Why:  'Mark' meaning to grade work is British English; Americans say 'grade'. 'Mark' as a target/victim is American
+
+WORD: MOLE
+----------------------------------------
+  Clue: c2
+  Old:  A spy who works within an enemy organisation
+  New:  A spy who works within an enemy organization
+  Why:  British spelling 'organisation' should be 'organization' for American English
+
+WORD: PACK
+----------------------------------------
+  Clue: c1
+  Old:  A set of playing cards
+  New:  To fill a space tightly with people or things
+  Why:  'Pack of cards' is British English; Americans say 'deck of cards'
+
+WORD: PARTY
+----------------------------------------
+  Clue: c2
+  Old:  To celebrate or socialise enthusiastically
+  New:  To celebrate or socialize enthusiastically
+  Why:  British spelling 'socialise' should be 'socialize' for American English
+
+WORD: PEG
+----------------------------------------
+  Clue: c1
+  Old:  A drink of spirits in India
+  New:  A predetermined level used as a reference point
+  Why:  'Peg' meaning a drink of spirits is Indian English, not American
+
+WORD: RANK
+----------------------------------------
+  Clue: c4
+  Old:  A position in a hierarchy or organisation
+  New:  A position in a hierarchy or organization
+  Why:  British spelling 'organisation' should be 'organization' for American English
+
+WORD: ROCK
+----------------------------------------
+  Clue: c1
+  Old:  A stick of hard sugar-based confectionery
+  New:  A diamond or other precious gemstone in slang
+  Why:  'Rock' as stick candy is a British seaside tradition unknown to most Americans
+
+WORD: SAFE
+----------------------------------------
+  Clue: c3
+  Old:  An informal word meaning acceptable or permissible
+  New:  Unlikely to cause harm or injury
+  Why:  'Safe' as slang for 'acceptable' is British youth slang not widely used in American English
+
+WORD: SEAL
+----------------------------------------
+  Clue: c4
+  Old:  To close or secure something tightly
+  New:  A marine mammal with flippers found in cold waters
+  Why:  Original c4 was nearly identical to c3; replaced with the animal meaning which is very well-known
+
+WORD: SHIFT
+----------------------------------------
+  Clue: c3
+  Old:  A period of work in a rota system
+  New:  A scheduled period of work at a job
+  Why:  'Rota' is British English; Americans say 'schedule' or 'rotation'
+
+WORD: SKIP
+----------------------------------------
+  Clue: c1
+  Old:  A large metal container for waste
+  New:  The captain of a curling or bowling team
+  Why:  'Skip' meaning a waste container is British English; Americans say 'dumpster'
+
+WORD: SNAP
+----------------------------------------
+  Clue: c1
+  Old:  A card game where players shout the word
+  New:  A quick decision made without deliberation
+  Why:  'Snap' as a card game is primarily British and not well-known in America
+
+WORD: STALK
+----------------------------------------
+  Clue: c4
+  Old:  The stem of a plant
+  New:  The long thin part of a plant that supports a leaf or flower
+  Why:  Original c4 was nearly identical to c3; differentiated to focus on individual stem rather than main stem
+
+WORD: TEST
+----------------------------------------
+  Clue: c1
+  Old:  A small cup used for tasting wine
+  New:  The hard outer shell of certain invertebrates like sea urchins
+  Why:  A 'test' as a wine-tasting cup is extremely archaic and unknown to Americans; the biological shell meaning is used in science
+
+  Clue: c2
+  Old:  A cricket match between national teams
+  New:  A basis for evaluation or judgment
+  Why:  Test cricket is not familiar to American English speakers
+
+WORD: TILL
+----------------------------------------
+  Clue: c2
+  Old:  To cultivate land by ploughing
+  New:  To cultivate land by plowing or digging
+  Why:  British spelling 'ploughing' should be 'plowing' for American English
+
+WORD: TIP
+----------------------------------------
+  Clue: c1
+  Old:  A place where rubbish is dumped
+  New:  A place where trash or waste is dumped
+  Why:  'Rubbish' is British English; Americans say 'trash' or 'garbage'
+
+WORD: TOAST
+----------------------------------------
+  Clue: c3
+  Old:  To drink in honour of a person or event
+  New:  To drink in honor of a person or event
+  Why:  British spelling 'honour' should be 'honor' for American English target audience
+
+WORD: VALE
+----------------------------------------
+  Clue: c1
+  Old:  An expression of farewell
+  New:  A broad river valley with fertile land
+  Why:  Original c1 and c2 were both about farewell greetings, which is redundant
+
+WORD: WING
+----------------------------------------
+  Clue: c1
+  Old:  The area at the side of a theatre stage
+  New:  The area at the side of a theater stage
+  Why:  British spelling 'theatre' should be 'theater' for American English
+
+WORD: FAIR
+----------------------------------------
+  Clue: c1
+  Old:  Light in colour, especially of skin or hair
+  New:  Light in color, especially of skin or hair
+  Why:  British spelling 'colour' should be 'color' for American English
+
+WORD: FOUND
+----------------------------------------
+  Clue: c2
+  Old:  To establish an institution or organisation
+  New:  To establish an institution or organization
+  Why:  British spelling 'organisation' should be 'organization' for American English
+
+WORD: DRUM
+----------------------------------------
+  Clue: c1
+  Old:  To instil something through constant repetition
+  New:  To instill something through constant repetition
+  Why:  British spelling 'instil' should be 'instill' for American English
+
+WORD: MEAN
+----------------------------------------
+  Clue: c4
+  Old:  Unkind and uncharitable in behaviour
+  New:  Unkind and uncharitable in behavior
+  Why:  British spelling 'behaviour' should be 'behavior' for American English
+
+WORD: CLASS
+----------------------------------------
+  Clue: c2
+  Old:  Stylish elegance in appearance or behaviour
+  New:  Stylish elegance in appearance or behavior
+  Why:  British spelling 'behaviour' should be 'behavior' for American English
+
+WORD: PAN
+----------------------------------------
+  Clue: c2
+  Old:  To criticise something harshly
+  New:  To criticize something harshly
+  Why:  British spelling 'criticise' should be 'criticize' for American English
+
+WORD: PARTY
+----------------------------------------
+  Clue: c3
+  Old:  An organised political group
+  New:  An organized political group
+  Why:  British spelling 'organised' should be 'organized' for American English
+
+WORD: EVEN
+----------------------------------------
+  Clue: c4
+  Old:  Used to emphasise something surprising
+  New:  Used to emphasize something surprising
+  Why:  British spelling 'emphasise' should be 'emphasize' for American English
+
+CLUE VALIDATION CHANGES
+Total puzzles reviewed: 206
+Total puzzles changed: 46
+Total clues changed: 55
+============================================================
+
+WORD: CHECK
+----------------------------------------
+  Clue: c3
+  Old:  A pattern of squares in alternating colours
+  New:  A pattern of squares in alternating colors
+  Why:  British spelling "colours" changed to American "colors"
+
+
+WORD: WELL
+----------------------------------------
+  Clue: c1
+  Old:  A shaft in a building enclosing stairs or a lift
+  New:  A shaft in a building enclosing stairs or an elevator
+  Why:  British term "lift" changed to American "elevator"
+
+
+WORD: FORCE
+----------------------------------------
+  Clue: c2
+  Old:  A group of people organised for a purpose
+  New:  A group of people organized for a purpose
+  Why:  British spelling "organised" changed to American "organized"
+
+
+WORD: PLANT
+----------------------------------------
+  Clue: c1
+  Old:  A spy placed within an organisation
+  New:  A spy placed within an organization
+  Why:  British spelling "organisation" changed to American "organization"
+
+
+WORD: CROWN
+----------------------------------------
+  Clue: c1
+  Old:  A British coin worth five shillings
+  New:  An artificial covering placed over a damaged tooth
+  Why:  British coin denomination unfamiliar to most Americans; replaced with dental crown meaning
+
+
+WORD: BUFF
+----------------------------------------
+  Clue: c2
+  Old:  A pale yellow beige colour
+  New:  A pale yellow beige color
+  Why:  British spelling "colour" changed to American "color"
+
+
+WORD: DULL
+----------------------------------------
+  Clue: c3
+  Old:  Not bright or vivid in colour
+  New:  Not bright or vivid in color
+  Why:  British spelling "colour" changed to American "color"
+
+
+WORD: SWAMP
+----------------------------------------
+  Clue: c2
+  Old:  A boggy area where cypress trees and alligators live
+  New:  A wetland with standing water and dense vegetation
+  Why:  Original was too specific/regional (Southeastern US swamps); replaced with more general definition that works as a harder clue
+
+
+WORD: ORGAN
+----------------------------------------
+  Clue: c2
+  Old:  A newspaper or journal of an organisation
+  New:  A newspaper or journal of an organization
+  Why:  British spelling "organisation" changed to American "organization"
+
+
+WORD: ANCHOR
+----------------------------------------
+  Clue: c2
+  Old:  The main presenter of a television news programme
+  New:  The main presenter of a television news program
+  Why:  British spelling "programme" changed to American "program"
+
+
+WORD: BURN
+----------------------------------------
+  Clue: c1
+  Old:  A small fast-flowing stream in Scotland
+  New:  The amount of fuel or energy consumed during exercise
+  Why:  Scottish dialect term unfamiliar to most Americans; replaced with exercise/fitness meaning
+
+
+WORD: LAG
+----------------------------------------
+  Clue: c1
+  Old:  A convict or former prisoner
+  New:  A person who is slower than others in a group
+  Why:  British slang meaning unfamiliar to most Americans; replaced with recognized American meaning
+
+  Clue: c2
+  Old:  To wrap pipes in insulating material
+  New:  The time difference when traveling across time zones
+  Why:  British usage of "lag" for pipe insulation unfamiliar to most Americans; replaced with jet lag reference
+
+
+WORD: TUMBLE
+----------------------------------------
+  Clue: c1
+  Old:  A dryer that tumbles clothes in warm air
+  New:  An acrobatic feat such as a somersault or handspring
+  Why:  Original defined "tumble dryer" rather than "tumble" itself; replaced with acrobatic meaning
+
+
+WORD: WEED
+----------------------------------------
+  Clue: c1
+  Old:  A weak and feeble person
+  New:  Clothing worn by a widow in mourning
+  Why:  "Weed" meaning a weak person is British slang; replaced with "widow's weeds" which appears in American dictionaries
+
+
+WORD: TABLE
+----------------------------------------
+  Clue: c1
+  Old:  To present something formally for discussion
+  New:  The entire group of people seated at a dining surface
+  Why:  In American English, "to table" means to POSTPONE (c2 already covers this). The British meaning (to present for discussion) is the opposite and would confuse American players. Replaced with a different meaning.
+
+
+WORD: POST
+----------------------------------------
+  Clue: c4
+  Old:  Mail or letters delivered to a house
+  New:  To publish or share content online
+  Why:  "Post" meaning mail delivery is primarily British English; replaced with common American digital usage
+
+  Clue: c3
+  Old:  To send a letter or package through the mail
+  New:  To display or put up a notice or sign
+  Why:  "To post a letter" is British phrasing; Americans say "mail a letter." Replaced with American usage of post meaning to display/put up
+
+
+WORD: MANOR
+----------------------------------------
+  Clue: c1
+  Old:  An area patrolled by a police officer
+  New:  A unit of land granted by a lord in the feudal system
+  Why:  British police slang unfamiliar to Americans; replaced with historical land usage
+
+  Clue: c2
+  Old:  The district regarded as one's home territory
+  New:  The main residence on a landed estate
+  Why:  British slang unfamiliar to Americans; replaced with recognized American meaning
+
+
+WORD: BRIEF
+----------------------------------------
+  Clue: c1
+  Old:  Underpants or knickers
+  New:  A concise summary document prepared for review
+  Why:  "Knickers" is British; replaced with legal/business brief meaning
+
+  Clue: c2
+  Old:  Instructions given to a barrister before a case
+  New:  A legal document summarizing the facts of a case
+  Why:  "Barrister" is a British legal term; replaced with American legal brief meaning
+
+
+WORD: CHIP
+----------------------------------------
+  Clue: c2
+  Old:  A tiny electronic circuit board
+  New:  A tiny electronic circuit on a piece of silicon
+  Why:  A chip is a circuit on silicon, not a circuit board; corrected technical definition
+
+
+WORD: CLOSE
+----------------------------------------
+  Clue: c1
+  Old:  A dead-end street or a cathedral enclosure
+  New:  Unwilling to share information or feelings
+  Why:  "Close" as a dead-end street or cathedral enclosure is primarily British usage; replaced with secretive/guarded meaning recognized in American English
+
+
+WORD: FLASH
+----------------------------------------
+  Clue: c1
+  Old:  Ostentatiously expensive in appearance
+  New:  Happening very quickly or lasting only an instant
+  Why:  "Flash" meaning ostentatiously expensive is British slang; replaced with American meaning
+
+
+WORD: FIELD
+----------------------------------------
+  Clue: c2
+  Old:  To catch or stop a ball in cricket or baseball
+  New:  To catch or stop a ball in baseball
+  Why:  Removed cricket reference; baseball fielding is more relevant for American audience
+
+
+WORD: HEAD
+----------------------------------------
+  Clue: c1
+  Old:  To use your forehead to direct a football goalward
+  New:  To use your forehead to direct a soccer ball
+  Why:  "Football" is ambiguous in American English; heading the ball is a soccer action, clarified
+
+
+WORD: COIL
+----------------------------------------
+  Clue: c1
+  Old:  An IUD contraceptive device
+  New:  A series of connected loops or spirals
+  Why:  Calling an IUD "the coil" is British usage; Americans say IUD. Replaced with general spiral meaning.
+
+
+WORD: SQUASH
+----------------------------------------
+  Clue: c3
+  Old:  A concentrated fruit drink mixed with water
+  New:  To suppress or silence someone or something
+  Why:  British usage of "squash" for a fruit drink unfamiliar to Americans; replaced with suppress meaning
+
+
+WORD: DATE
+----------------------------------------
+  Clue: c1
+  Old:  To determine the age of an artefact
+  New:  To determine the age of an artifact
+  Why:  British spelling "artefact" changed to American "artifact"
+
+
+WORD: LACE
+----------------------------------------
+  Clue: c4
+  Old:  Found on formal wedding gowns
+  New:  A cord used to fasten shoes
+  Why:  Original clue was an association (where lace is found) rather than a definition of the word; replaced with shoelace meaning
+
+
+WORD: BLAZE
+----------------------------------------
+  Clue: c1
+  Old:  A white mark on a horse face
+  New:  A white stripe on an animal's face
+  Why:  Grammar fix: "horse face" should be "horse's face"; also broadened to standard dictionary definition
+
+
+WORD: DRILL
+----------------------------------------
+  Clue: c2
+  Old:  Military marching formation
+  New:  Repeated military training exercises
+  Why:  Drill is the training/exercises, not the formation itself; corrected definition
+
+
+WORD: HATCH
+----------------------------------------
+  Clue: c4
+  Old:  Baby birds emerge from eggs
+  New:  To emerge from an egg
+  Why:  Reworded from scenario description to clearer definition format
+
+
+WORD: CALF
+----------------------------------------
+  Clue: c2
+  Old:  Born in a barn in springtime
+  New:  A young bovine animal
+  Why:  Original was a scenario/association rather than a definition; replaced with clear definition
+
+
+WORD: GLOW
+----------------------------------------
+  Clue: c1
+  Old:  Embers do this after flames die
+  New:  To emit light without flames
+  Why:  Reworded from clue/example format to definition format
+
+
+WORD: MASH
+----------------------------------------
+  Clue: c4
+  Old:  How potatoes become a side dish
+  New:  Potatoes that have been boiled and crushed smooth
+  Why:  Original was too indirect/associative; replaced with clearer definition of mashed potatoes
+
+
+WORD: DUSK
+----------------------------------------
+  Clue: c1
+  Old:  A darker shade or hue of a colour
+  New:  To make something darker in shade
+  Why:  British spelling "colour" and obscure adjective use; replaced with verb meaning of dusk (to make dark)
+
+
+WORD: FUSE
+----------------------------------------
+  Clue: c1
+  Old:  A short temper that can be lost in anger
+  New:  To melt or become liquid from heat
+  Why:  Original clue describes the idiom "short fuse" rather than a definition of "fuse" itself; replaced with melt/liquefy meaning
+
+
+WORD: LATCH
+----------------------------------------
+  Clue: c2
+  Old:  To understand an idea suddenly
+  New:  To close or fasten with a bar or hook
+  Why:  "Latch onto" is the phrase meaning to understand; "latch" alone does not mean this. Replaced with fastening meaning.
+
+
+WORD: PEAK
+----------------------------------------
+  Clue: c1
+  Old:  To become pale and sickly in appearance
+  New:  To reach the highest point or level
+  Why:  "Peak" meaning to look pale/sickly is actually "peaked" (adjective); using "peak" this way would confuse players. Replaced with reaching maximum level.
+
+
+WORD: LEAD
+----------------------------------------
+  Clue: c1
+  Old:  A soft heavy grey metal element
+  New:  A soft heavy gray metal element
+  Why:  British spelling "grey" changed to American "gray"
+
+WORD: PALE
+----------------------------------------
+  Clue: c4
+  Old:  Light in colour or whitish in shade
+  New:  Light in color or whitish in shade
+  Why:  British spelling "colour" changed to American "color"
+
+WORD: SENSE
+----------------------------------------
+  Clue: c3
+  Old:  Good judgement and practical wisdom
+  New:  Good judgment and practical wisdom
+  Why:  British spelling "judgement" changed to American "judgment"
+
+WORD: FINE
+----------------------------------------
+  Clue: c2
+  Old:  A sum of money paid as a penalty for an offence
+  New:  A sum of money paid as a penalty for an offense
+  Why:  British spelling "offence" changed to American "offense"
+
+WORD: FOUNDER
+----------------------------------------
+  Clue: c1
+  Old:  One who melts metal and casts it in a mould
+  New:  One who melts metal and casts it in a mold
+  Why:  British spelling "mould" changed to American "mold"
+
+WORD: FOUNDER
+----------------------------------------
+  Clue: c4
+  Old:  A person who establishes an organisation
+  New:  A person who establishes an organization
+  Why:  British spelling "organisation" changed to American "organization"
+
+WORD: GUARD
+----------------------------------------
+  Clue: c1
+  Old:  A position of defence in boxing or sport
+  New:  A position of defense in boxing or sport
+  Why:  British spelling "defence" changed to American "defense"
+
+WORD: BASE
+----------------------------------------
+  Clue: c1
+  Old:  Morally low or dishonourable
+  New:  Morally low or dishonorable
+  Why:  British spelling "dishonourable" changed to American "dishonorable"
+
+WORD: RULE
+----------------------------------------
+  Clue: c4
+  Old:  An accepted principle governing behaviour
+  New:  An accepted principle governing behavior
+  Why:  British spelling "behaviour" changed to American "behavior"
+
+WORD: HEAD
+----------------------------------------
+  Clue: c3
+  Old:  The person in charge of an organisation
+  New:  The person in charge of an organization
+  Why:  British spelling "organisation" changed to American "organization"
+
+WORD: FLASH (ordering fix)
+----------------------------------------
+  Clue: c1
+  Old:  Happening very quickly or lasting only an instant
+  New:  A brief news report sent by wire
+  Why:  Previous replacement was too common for c1 (hardest clue); replaced with news flash/wire report meaning
+
+WORD: COIL (ordering fix)
+----------------------------------------
+  Clue: c1
+  Old:  A series of connected loops or spirals
+  New:  Turmoil or confusion, as in mortal coil
+  Why:  Previous replacement was too obvious for c1 (hardest clue); replaced with literary/archaic meaning
+
+WORD: CALF (ordering fix)
+----------------------------------------
+  Clue: c2
+  Old:  A young bovine animal
+  New:  Soft leather made from young cattle skin
+  Why:  Previous replacement was too similar to c4 (young cow); replaced with calfskin leather meaning
+
+WORD: PEAK (ordering fix)
+----------------------------------------
+  Clue: c1
+  Old:  To reach the highest point or level
+  New:  Looking pale and sickly
+  Why:  Previous replacement was too common for c1; "peaked" (pronounced peek-ed) meaning sickly IS in Merriam-Webster as an adjective form, keeping as obscure clue
+CLUE VALIDATION CHANGES - 35 changes across 30 puzzles
+======================================================================
+
+WORD: CRISP
+----------------------------------------
+  Changed: c1
+  Old: British term for a potato chip
+  New: A banknote that is new and unwrinkled
+  Reason: British-only usage; Americans don't call potato chips 'crisps'. Replaced with valid American English meaning.
+
+WORD: STEER
+----------------------------------------
+  Changed: c1
+  Old: A piece of advice or a suggestion about direction
+  New: A tip or piece of informal guidance
+  Reason: Original phrasing 'a suggestion about direction' was confusing since steering also means directing a vehicle.
+
+WORD: BITTER
+----------------------------------------
+  Changed: c1
+  Old: A type of beer or ale
+  New: A person or thing that bites
+  Reason: British-specific usage; ordering 'a bitter' at a pub is mainly British terminology unfamiliar to most Americans.
+
+WORD: CLAMP
+----------------------------------------
+  Changed: c1
+  Old: A device placed on a wheel to immobilise an illegally parked car
+  New: To impose restrictions or crack down strictly
+  Reason: British-centric clue; wheel clamping/'immobilise' is British English. Americans call this device a 'boot'. Replaced with valid American usage.
+
+WORD: MORTAR
+----------------------------------------
+  Changed: c4
+  Old: Cement mixture for laying bricks
+  New: Material used to fill gaps between bricks or stones
+  Reason: Too similar to c2 which already describes mortar as paste for bonding bricks. Differentiated the wording.
+
+WORD: CORE
+----------------------------------------
+  Changed: c1
+  Old: To remove the centre from a fruit or vegetable
+  New: To remove the center from a fruit
+  Reason: British spelling 'centre' corrected to American 'center' and simplified.
+
+WORD: CRUDE
+----------------------------------------
+  Changed: c4
+  Old: Offensive and vulgar in language or behaviour
+  New: Offensive and vulgar in language or behavior
+  Reason: British spelling 'behaviour' corrected to American 'behavior'.
+
+WORD: SASH
+----------------------------------------
+  Changed: c3
+  Old: A type of window that opens by sliding vertically
+  New: A band of color worn as part of a uniform or ceremony
+  Reason: The clue described a 'sash window' (compound term) and was redundant with c2 which already covers the window frame. Replaced with distinct meaning.
+
+WORD: WARP
+----------------------------------------
+  Changed: c2
+  Old: Travel at faster than light speed
+  New: A mental or moral twist or deviation
+  Reason: Warp speed/warp drive is sci-fi jargon from Star Trek, not a standard dictionary definition of 'warp'.
+
+WORD: PINCH
+----------------------------------------
+  Changed: c1
+  Old: What you do on St Patrick Day
+  New: To be thrifty or spend sparingly
+  Reason: Not a definition of the word; it's a vague cultural reference to St. Patrick's Day that could be confusing.
+
+WORD: SPADE
+----------------------------------------
+  Changed: c1
+  Old: The amount of earth moved in one dig
+  New: To dig ground with a flat-bladed tool
+  Reason: A 'spadeful' is the amount of earth moved, not a 'spade' itself. Replaced with verb form.
+
+WORD: AMBER
+----------------------------------------
+  Changed: c1
+  Old: Used in jewellery making and prized for its golden glow
+  New: Used in jewelry making and prized for its golden glow
+  Reason: British spelling 'jewellery' corrected to American 'jewelry'.
+
+  Changed: c3
+  Old: A traffic light middle color
+  New: The color of honey or aged whiskey
+  Reason: Americans call the middle traffic light 'yellow' not 'amber'. Replaced with more universally recognized American usage.
+
+WORD: LOAF
+----------------------------------------
+  Changed: c1
+  Old: Cats sit in this position
+  New: A rounded mass of something shaped and baked
+  Reason: Internet slang 'cat loaf' is not a recognized dictionary definition.
+
+  Changed: c2
+  Old: Rhyming slang for your head, meaning think
+  New: A lump of food or other material formed into a shape
+  Reason: British Cockney rhyming slang; Americans would not recognize 'loaf' meaning 'head' or 'think'.
+
+WORD: POUCH
+----------------------------------------
+  Changed: c1
+  Old: A mailman carrier bag
+  New: A sealed packet for storing food or tobacco
+  Reason: Awkward phrasing 'mailman carrier bag' and loose definition. Replaced with clearer meaning.
+
+WORD: STAPLE
+----------------------------------------
+  Changed: c1
+  Old: The fibre length of raw cotton or wool
+  New: The fiber length of raw cotton or wool
+  Reason: British spelling 'fibre' corrected to American 'fiber'.
+
+WORD: RESIN
+----------------------------------------
+  Changed: c1
+  Old: Applied to a violin bow to improve grip on strings
+  New: A natural or synthetic polymer used in varnishes and plastics
+  Reason: The substance applied to violin bows is specifically called 'rosin,' not 'resin.' Though related, they are distinct terms.
+
+WORD: VICE
+----------------------------------------
+  Changed: c2
+  Old: A deputy or substitute leader
+  New: In place of or acting as a substitute for
+  Reason: The original described the prefix 'vice-' (as in vice president) rather than the standalone word 'vice.'
+
+WORD: SLEEVE
+----------------------------------------
+  Changed: c2
+  Old: Having tricks up this body part
+  New: A protective case or cover for a device or object
+  Reason: A sleeve is not a body part, and the clue referenced an idiom rather than defining the word.
+
+  Changed: c3
+  Old: A covering for a limb
+  New: A covering for an arm on a garment
+  Reason: Sleeves cover arms specifically, not any limb. Clarified.
+
+WORD: CLOAK
+----------------------------------------
+  Changed: c1
+  Old: A room where coats are left at a theatre or restaurant
+  New: A pretext or excuse used to hide true intentions
+  Reason: The 'cloakroom' concept is primarily British, and 'theatre' is British spelling. Replaced with valid American meaning.
+
+WORD: TRUCE
+----------------------------------------
+  Changed: c1
+  Old: A word called out by children to pause a game
+  New: A temporary halt to something unpleasant by mutual agreement
+  Reason: Calling 'truce' to pause a children's game is primarily British. Americans say 'time out'.
+
+WORD: EMBER
+----------------------------------------
+  Changed: c1
+  Old: The fading remnant of a once bright feeling or idea
+  New: A smoldering remnant in dying ashes
+  Reason: The figurative/poetic usage is not a standard dictionary definition. Replaced with literal meaning.
+
+  Changed: c2
+  Old: A lingering feeling or memory that remains
+  New: The last traces of a fire that still glow faintly
+  Reason: The figurative 'lingering feeling' usage is not a recognized dictionary definition. Replaced with literal meaning.
+
+WORD: STRIDE
+----------------------------------------
+  Changed: c1
+  Old: To take something in your way calmly
+  New: A stage of progress or development
+  Reason: The clue described the idiom 'take in stride' rather than defining the word 'stride' itself.
+
+WORD: CLASP
+----------------------------------------
+  Changed: c1
+  Old: A knife with a blade that folds into the handle
+  New: An act of grasping something tightly
+  Reason: A 'clasp knife' is a compound term; the clue doesn't define 'clasp' on its own. Replaced with standard meaning.
+
+WORD: SCOLD
+----------------------------------------
+  Changed: c1
+  Old: A historic punishment device for nagging women
+  New: A woman who nags or grumbles constantly
+  Reason: The clue described a 'scold's bridle' (the device), not a 'scold.' A scold is the person, not the device.
+
+  Changed: c4
+  Old: To speak harshly to correct bad behaviour
+  New: To speak harshly to correct bad behavior
+  Reason: British spelling 'behaviour' corrected to American 'behavior'.
+
+WORD: BROIL
+----------------------------------------
+  Changed: c1
+  Old: A method between grilling and baking
+  New: A noisy quarrel or commotion
+  Reason: Broiling is not 'between grilling and baking' - it IS direct high-heat cooking from above. Replaced with alternate valid meaning.
+
+WORD: BRUNT
+----------------------------------------
+  Changed: c2
+  Old: To bear the full weight of
+  New: The worst or heaviest part of a blow or attack
+  Reason: BRUNT is a noun, not a verb. 'To bear' is what you do WITH the brunt. Corrected to noun definition.
+
+WORD: VERGE
+----------------------------------------
+  Changed: c1
+  Old: A grass strip beside a road
+  New: A shaft or spindle in a clock mechanism
+  Reason: The 'grass verge' beside a road is British English. Americans say 'shoulder' or 'strip'.
+
+WORD: GRIME
+----------------------------------------
+  Changed: c1
+  Old: A genre of electronic music from UK
+  New: A thick coating of soot or dirt built up over time
+  Reason: UK-specific music genre that most Americans wouldn't recognize as a meaning of 'grime'.
+
+WORD: QUILT
+----------------------------------------
+  Changed: c1
+  Old: A craft passed down through generations
+  New: A patchwork design made by piecing fabric together
+  Reason: Too vague; many crafts are passed down through generations. Doesn't specifically describe a quilt.
+
+WORD: DRENCH
+----------------------------------------
+  Changed: c1
+  Old: Completely saturated with water
+  New: A large dose of medicine given to an animal
+  Reason: The clue described the adjective 'drenched' rather than the word 'drench' as a verb or noun.
+
+
+ADDITIONAL ORDERING/SIMILARITY FIXES
+======================================================================
+
+WORD: LOAF
+  Changed: c1
+  Old: A rounded mass of something shaped and baked
+  New: A conical mass of refined sugar
+  Reason: Previous replacement was too similar to c2. Sugar loaf is a distinct obscure meaning.
+
+WORD: LOAF
+  Changed: c2-c4
+  Old: various
+  New: Reordered: sugar loaf (hardest) > idle (medium) > bread quantity > bread unit (easiest)
+  Reason: Fixed similarity between c1 and c2 and improved ordering.
+
+WORD: SLEEVE
+  Changed: c2
+  Old: A protective case or cover for a device or object
+  New: A tube or cylinder enclosing a shaft or rod
+  Reason: Previous replacement was too similar to c1 (record sleeve). Replaced with mechanical/engineering meaning.
+
+WORD: EMBER
+  Changed: c1-c2
+  Old: A smoldering remnant in dying ashes / The last traces of a fire that still glow faintly
+  New: The glowing remains in a fireplace the morning after / A small live piece of coal or wood in dying fire
+  Reason: Differentiated clues that were too similar after initial corrections. Added temporal/contextual detail to distinguish.
+
+WORD: SCOLD
+  Changed: c1
+  Old: A woman who nags or grumbles constantly
+  New: An archaic term for a quarrelsome nagging person
+  Reason: Added 'archaic' qualifier to differentiate from c2 and signal this is a harder clue.
+
+CLUE VALIDATION CHANGES - Batch 3
+Total puzzles reviewed: 206
+Puzzles with changes: 14
+Total clues changed: 14
+============================================================
+
+Word: SMELT
+Clue: c4
+Old:  Past tense of smell
+New:  A small fish often fried whole
+Reason: 'Smelt' as past tense of 'smell' is British English; American English uses 'smelled'. Replaced with fish definition to complement existing ore-smelting clues.
+------------------------------------------------------------
+
+Word: CUBIC
+Clue: c4
+Old:  A type of zirconia gemstone
+New:  Relating to the third power in math
+Reason: 'Cubic zirconia' is a compound term; 'cubic' alone does not mean a gemstone type and could mislead players.
+------------------------------------------------------------
+
+Word: WHIM
+Clue: c1
+Old:  A capstan used in mining for hoisting ore
+New:  A quaint or fanciful device or object
+Reason: Mining capstan meaning is extremely obscure/archaic; most Americans would not recognize this definition.
+------------------------------------------------------------
+
+Word: FRINGE
+Clue: c4
+Old:  Bangs or hair cut across the forehead
+New:  Benefits beyond a base salary from a job
+Reason: Using 'fringe' to mean bangs/hair across the forehead is British English, not standard American English. Replaced with 'fringe benefits' meaning which is well-known in American English.
+------------------------------------------------------------
+
+Word: WAFER
+Clue: c4
+Old:  A thin light crispy biscuit
+New:  A thin light crispy cookie or cracker
+Reason: 'Biscuit' meaning a thin crispy snack is British English; Americans would say cookie or cracker.
+------------------------------------------------------------
+
+Word: CIDER
+Clue: c1
+Old:  An alcoholic apple beverage
+New:  Unfiltered juice pressed from apples
+Reason: In American English, 'cider' typically refers to non-alcoholic apple cider; the alcoholic version is called 'hard cider'.
+------------------------------------------------------------
+
+Word: CLAD
+Clue: c2
+Old:  Iron this means having armor
+New:  Covered with a protective layer
+Reason: Clue is grammatically confusing and awkward; 'iron-clad' is a compound modifier, and the clue structure is misleading.
+------------------------------------------------------------
+
+Word: RUSTLE
+Clue: c2
+Old:  To quickly prepare something to eat
+New:  To move with soft whispering sounds
+Reason: 'Rustle up' means to prepare food quickly, but 'rustle' alone does not carry this meaning without the particle 'up'.
+------------------------------------------------------------
+
+Word: JAUNTY
+Clue: c2
+Old:  A hat worn at a rakish angle
+New:  Sprightly and self-confident in bearing
+Reason: Clue describes a hat worn jauntily rather than defining 'jaunty' itself; could mislead players into thinking jaunty is a type of hat.
+------------------------------------------------------------
+
+Word: AGILE
+Clue: c1
+Old:  A software development methodology
+New:  Quick to understand and respond
+Reason: 'Agile' as a software methodology is a proper noun/brand name, not a standard dictionary definition of the adjective 'agile'.
+------------------------------------------------------------
+
+Word: KINDLE
+Clue: c1
+Old:  To bring a young animal into the world especially rabbits
+New:  To stir up or awaken a feeling or response
+Reason: Rabbit-birthing meaning is extremely obscure; virtually no American English speaker would recognize this definition.
+------------------------------------------------------------
+
+Word: HOAX
+Clue: c1
+Old:  A famous fake that many believed
+New:  A humorous or malicious deception
+Reason: Clue is vague and describes an example rather than a definition; could equally describe 'fraud', 'myth', 'legend', etc.
+------------------------------------------------------------
+
+Word: TYCOON
+Clue: c2
+Old:  A game about building empires
+New:  A dominant figure in business or industry
+Reason: Refers to a video game genre rather than defining the word; 'tycoon' as a game genre is derivative, not a dictionary meaning.
+------------------------------------------------------------
+
+Word: CREED
+Clue: c4
+Old:  A Rocky movie character name
+New:  A personal motto or set of beliefs
+Reason: References a movie character's surname rather than defining the word 'creed'; proper noun trivia is not a valid definition clue.
+------------------------------------------------------------
+CLUE VALIDATION CHANGES — Batch 4
+Total puzzles: 205
+Puzzles changed: 15
+Total clues changed: 15
+============================================================
+
+Word: GUSTO
+Clue: c2
+Old:  Eating with vigorous appetite
+New:  Vigorous enjoyment in doing something
+Reason: Describes an example (eating) rather than defining the word itself
+------------------------------------------------------------
+Word: SENTRY
+Clue: c1
+Old:  Standing duty to protect an area
+New:  One assigned to stand guard at a point of passage
+Reason: Describes the activity (sentry duty) rather than the person (a sentry)
+------------------------------------------------------------
+Word: OPAQUE
+Clue: c4
+Old:  The opposite of translucent
+New:  The opposite of transparent
+Reason: Opaque is the opposite of transparent, not translucent (which means partially see-through)
+------------------------------------------------------------
+Word: SPLEEN
+Clue: c3
+Old:  To vent this means express anger
+New:  Ill temper or outbursts of anger
+Reason: Was a usage note ('to vent this means...') rather than a definition of the word
+------------------------------------------------------------
+Word: FUTILE
+Clue: c4
+Old:  Resistance against the inevitable
+New:  Having no chance of success
+Reason: Describes an example of futility rather than defining the word; could also suggest 'resistance'
+------------------------------------------------------------
+Word: SUPPLE
+Clue: c1
+Old:  Soft and pliable leather
+New:  Yielding readily to touch or pressure
+Reason: Describes an example (leather) rather than defining the adjective itself
+------------------------------------------------------------
+Word: EMBARK
+Clue: c4
+Old:  The start of an adventure
+New:  To start or begin something new
+Reason: Noun phrase ('the start of') doesn't match the verb EMBARK; could suggest 'beginning' or 'onset'
+------------------------------------------------------------
+Word: HEIST
+Clue: c1
+Old:  A movie genre about elaborate crimes
+New:  An elaborate planned theft or robbery
+Reason: 'Heist' is not a movie genre — 'heist film' is a genre, but the word itself means a robbery
+------------------------------------------------------------
+Word: CANVAS
+Clue: c1
+Old:  A surface waiting to be filled
+New:  A strong coarse unbleached cloth
+Reason: Too vague — 'a surface waiting to be filled' could describe a page, screen, spreadsheet, etc.
+------------------------------------------------------------
+Word: TROPHY
+Clue: c1
+Old:  Proof that you prevailed
+New:  A memento taken or kept as a prize
+Reason: Too vague — 'proof that you prevailed' could describe evidence, victory, a record, etc.
+------------------------------------------------------------
+Word: VELVET
+Clue: c2
+Old:  Softness that invites touch
+New:  A thick soft fabric with a dense short pile
+Reason: Too vague — 'softness that invites touch' could describe silk, fur, cashmere, or many other materials
+------------------------------------------------------------
+Word: GALLOP
+Clue: c1
+Old:  The fastest natural pace
+New:  A three-beat equine gait at top speed
+Reason: Too vague — 'the fastest natural pace' doesn't specify horses or animals, could describe many things
+------------------------------------------------------------
+Word: THIMBLE
+Clue: c4
+Old:  A metal cap sewers wear on their finger
+New:  A small metal cap to protect a finger while sewing
+Reason: 'sewers' is visually ambiguous — reads as sewer drains rather than people who sew
+------------------------------------------------------------
+Word: LANTERN
+Clue: c4
+Old:  A lamp inside a glass case, like Jack-o
+New:  A portable lamp enclosed in glass, like a jack-o'-lantern
+Reason: Truncated reference — 'like Jack-o' is cut off and unclear
+------------------------------------------------------------
+Word: FIDGET
+Clue: c4
+Old:  A spinner toy for restless hands
+New:  To squirm or move around restlessly
+Reason: Describes a 'fidget spinner' product, not the word 'fidget' itself
+------------------------------------------------------------
