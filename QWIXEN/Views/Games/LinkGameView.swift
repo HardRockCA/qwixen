@@ -84,13 +84,15 @@ struct LinkGameView: View {
                 )
             }
 
-            GuessPipsView(
-                maxGuesses: state.difficulty.maxGuesses,
-                guesses: guesses,
-                answer: answer
-            )
+            if !isOver {
+                GuessPipsView(
+                    maxGuesses: state.difficulty.maxGuesses,
+                    guesses: guesses,
+                    answer: answer
+                )
 
-            GuessHistoryView(guesses: guesses, answer: answer)
+                GuessHistoryView(guesses: guesses, answer: answer)
+            }
 
             if isOver {
                 doneBadge

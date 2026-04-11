@@ -60,15 +60,17 @@ struct ClueGameView: View {
                 )
             }
 
-            // Guess pips
-            GuessPipsView(
-                maxGuesses: state.difficulty.maxGuesses,
-                guesses: guesses,
-                answer: answer
-            )
+            if !isOver {
+                // Guess pips
+                GuessPipsView(
+                    maxGuesses: state.difficulty.maxGuesses,
+                    guesses: guesses,
+                    answer: answer
+                )
 
-            // Guess history
-            GuessHistoryView(guesses: guesses, answer: answer)
+                // Guess history
+                GuessHistoryView(guesses: guesses, answer: answer)
+            }
 
             // Done badge
             if isOver {

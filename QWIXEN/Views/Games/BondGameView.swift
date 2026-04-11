@@ -84,13 +84,15 @@ struct BondGameView: View {
                 )
             }
 
-            GuessPipsView(
-                maxGuesses: state.difficulty.maxGuesses,
-                guesses: guesses,
-                answer: answer
-            )
+            if !isOver {
+                GuessPipsView(
+                    maxGuesses: state.difficulty.maxGuesses,
+                    guesses: guesses,
+                    answer: answer
+                )
 
-            GuessHistoryView(guesses: guesses, answer: answer)
+                GuessHistoryView(guesses: guesses, answer: answer)
+            }
 
             if isOver {
                 doneBadge
@@ -143,18 +145,28 @@ struct BondGameView: View {
     }
 
     private var slotBox: some View {
-        Text("?")
-            .scaledFont(QWIXENTypography.puzzleText())
-            .foregroundColor(accent)
-            .frame(width: 28, height: 28)
-            .background(
-                RoundedRectangle(cornerRadius: 8)
-                    .fill(theme.surface)
-            )
-            .overlay(
-                RoundedRectangle(cornerRadius: 8)
-                    .stroke(accent, style: StrokeStyle(lineWidth: 2, dash: [4]))
-            )
+        Group {
+            if isOver {
+                Text(answer)
+                    .scaledFont(QWIXENTypography.puzzleLabel())
+                    .foregroundColor(won ? GameColors.green : GameColors.red)
+                    .frame(minWidth: 28, minHeight: 28)
+                    .padding(.horizontal, 4)
+            } else {
+                Text("?")
+                    .scaledFont(QWIXENTypography.puzzleText())
+                    .foregroundColor(accent)
+                    .frame(width: 28, height: 28)
+                    .background(
+                        RoundedRectangle(cornerRadius: 8)
+                            .fill(theme.surface)
+                    )
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 8)
+                            .stroke(accent, style: StrokeStyle(lineWidth: 2, dash: [4]))
+                    )
+            }
+        }
     }
 
     private enum SlotPos { case left, right }
