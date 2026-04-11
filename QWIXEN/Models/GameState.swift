@@ -439,10 +439,19 @@ class GameState: ObservableObject {
             savedResults = results
             savedActiveGame = activeGame
         }
+        let wasAlreadyInArchive = isArchiveMode
         isArchiveMode = true
         debugDayOffset = targetDayIndex - todayDayIndex
         currentInput = ""
-        activeGame = .clue
+        if !wasAlreadyInArchive {
+            activeGame = .clue
+        } else if !todaysGames.contains(activeGame) {
+            // Current game doesn't exist on this day (FLIP/PRISM rotation)
+            // Switch to the rotating game that IS available
+            if activeGame == .flip { activeGame = .prism }
+            else if activeGame == .prism { activeGame = .flip }
+            else { activeGame = .clue }
+        }
 
         // Load historical completion data for this archive day
         let dateKey = calendarDateKey(for: targetDayIndex)
