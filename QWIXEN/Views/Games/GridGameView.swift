@@ -86,6 +86,7 @@ struct GridGameView: View {
                 doneBadge
                 CommunityStatLine(game: .grid)
                 PuzzleReportButton(game: .grid)
+                    .padding(.bottom, 20)
             }
         }
         .onAppear { loadPuzzle() }

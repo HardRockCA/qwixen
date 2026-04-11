@@ -75,6 +75,7 @@ struct ClueGameView: View {
                 doneBadge
                 CommunityStatLine(game: .clue)
                 PuzzleReportButton(game: .clue)
+                    .padding(.bottom, 20)
             }
         }
         .onAppear { setup() }
@@ -165,17 +166,28 @@ struct ClueGameView: View {
         }
     }
 
-    private func submitGuess(_ input: String) {
-        let g = input.uppercased().trimmingCharacters(in: .whitespaces)
-        guard !g.isEmpty else { return }
-
-        if g.count < 2 {
-            HapticManager.light()
-            state.showToast("Too short"); return
+    private func mergeWithHints(_ input: String) -> String {
+        let typed = Array(input.uppercased())
+        let answerChars = Array(answer)
+        var result = answerChars.map { _ in Character("?") }
+        var typedIdx = 0
+        for i in 0..<answerChars.count {
+            if revealedHintIndices.contains(i) && state.difficulty.showHintTiles {
+                result[i] = answerChars[i]
+            } else if typedIdx < typed.count {
+                result[i] = typed[typedIdx]
+                typedIdx += 1
+            }
         }
-        if g.count != answer.count {
+        return String(result)
+    }
+
+    private func submitGuess(_ input: String) {
+        let g = mergeWithHints(input)
+        guard !g.isEmpty, !g.contains("?") else {
+            let emptySlots = answer.count - revealedHintIndices.count
             HapticManager.light()
-            state.showToast("\(answer.count) letters needed"); return
+            state.showToast("\(emptySlots) more letter\(emptySlots == 1 ? "" : "s") needed"); return
         }
         if guesses.contains(g) {
             HapticManager.light()

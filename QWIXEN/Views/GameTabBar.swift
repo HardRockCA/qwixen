@@ -37,6 +37,7 @@ struct GameTabBar: View {
             if isLocked {
                 state.showPlusUpsell = true
             } else {
+                state.currentInput = ""
                 state.activeGame = game
             }
         }) {

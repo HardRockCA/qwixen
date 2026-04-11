@@ -134,6 +134,7 @@ class GameState: ObservableObject {
     @Published var showAllDone: Bool = false
     @Published var showPuzzleReport: Bool = false
     @Published var showStreakInsurancePrompt: Bool = false
+    @Published var viewResetCounter: Int = 0
     var reportGameType: GameType = .clue
 
     // Input
@@ -316,10 +317,15 @@ class GameState: ObservableObject {
     }
 
     // MARK: - Game completion
+    private func dismissKeyboard() {
+        UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
+    }
+
     func completeGame(_ game: GameType, guesses: Int) {
         done[game.rawValue] = true
         results[game.rawValue] = guesses
         stopGameTimer(game)
+        dismissKeyboard()
         guard !isArchiveMode else {
             // In archive mode, record the completion so it persists when stepping days
             let dateKey = calendarDateKey(for: dayIndex)
@@ -343,6 +349,7 @@ class GameState: ObservableObject {
         done[game.rawValue] = true
         results[game.rawValue] = 0
         stopGameTimer(game)
+        dismissKeyboard()
         guard !isArchiveMode else {
             let dateKey = calendarDateKey(for: dayIndex)
             var dayResults = stats.dayGameResults[dateKey] ?? [:]
@@ -472,12 +479,29 @@ class GameState: ObservableObject {
 
     func resetArchiveProgress() {
         // Clear all past day completions — keeps today's progress and stats intact
-        let todayKey = calendarDateKey(for: dayIndex - debugDayOffset)
+        let todayDayIndex = dayIndex - debugDayOffset
+        let todayKey = calendarDateKey(for: todayDayIndex)
         let todayResults = stats.dayGameResults[todayKey]
+        let todayCalendar = stats.calendar[todayKey]
+
+        // Clear all archive data
         stats.dayGameResults.removeAll()
+        stats.calendar.removeAll()
+
+        // Restore today's data
         if let todayResults = todayResults {
             stats.dayGameResults[todayKey] = todayResults
         }
+        if let todayCalendar = todayCalendar {
+            stats.calendar[todayKey] = todayCalendar
+        }
+
+        // Reset current view if in archive mode
+        if isArchiveMode {
+            done = [:]
+            results = [:]
+        }
+        viewResetCounter += 1
         save()
         showToast("Archive progress reset")
     }

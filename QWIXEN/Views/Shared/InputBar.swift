@@ -30,14 +30,15 @@ struct InputBar: View {
 
     // MARK: - Input row
     private var inputRow: some View {
-        HStack(spacing: 8) {
+        VStack(spacing: 0) {
+            // Hidden text field for keyboard capture — letters show in hint tiles
             TextField("", text: $state.currentInput)
                 .textFieldStyle(.plain)
-                .scaledFont(QWIXENTypography.input())
-                .foregroundColor(theme.t1)
-                .multilineTextAlignment(.center)
+                .foregroundColor(.clear)
+                .tint(.clear)
                 .textInputAutocapitalization(.characters)
                 .autocorrectionDisabled()
+                .textContentType(.init(rawValue: ""))
                 .focused($isFocused)
                 .onChange(of: isFocused) { focused in
                     if focused && !state.hasSeenIntro(for: state.activeGame) {
@@ -48,30 +49,44 @@ struct InputBar: View {
                     let filtered = newValue.filter { $0.isLetter }
                     if filtered != newValue { state.currentInput = filtered }
                 }
-                .frame(minHeight: 50)
-                .background(
-                    RoundedRectangle(cornerRadius: 12)
-                        .fill(theme.surface2)
-                )
-                .overlay(
-                    RoundedRectangle(cornerRadius: 12)
-                        .stroke(isFocused ? accent : theme.border2, lineWidth: 1.5)
-                )
+                .frame(height: 1)
+                .opacity(0.01)
                 .onSubmit { state.submitGuess() }
 
-            Button(action: { state.submitGuess() }) {
-                Text("GO")
-                    .scaledFont(QWIXENTypography.button())
-                    .tracking(0.8)
-                    .foregroundColor(.white)
-                    .frame(minWidth: 60, maxWidth: 60, minHeight: 50)
-                    .background(
-                        RoundedRectangle(cornerRadius: 12)
-                            .fill(accent)
-                    )
+            HStack(spacing: 8) {
+                if !isFocused {
+                    Button(action: { isFocused = true }) {
+                        Text("TAP TO TYPE")
+                            .scaledFont(QWIXENTypography.button())
+                            .tracking(0.8)
+                            .foregroundColor(theme.t4)
+                            .frame(maxWidth: .infinity, minHeight: 46)
+                            .background(
+                                RoundedRectangle(cornerRadius: 12)
+                                    .fill(theme.surface2)
+                            )
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 12)
+                                    .stroke(theme.border2, lineWidth: 1.5)
+                            )
+                    }
+                    .buttonStyle(.plain)
+                } else {
+                    Button(action: { state.submitGuess() }) {
+                        Text("GO")
+                            .scaledFont(QWIXENTypography.button())
+                            .tracking(0.8)
+                            .foregroundColor(.white)
+                            .frame(maxWidth: .infinity, minHeight: 46)
+                            .background(
+                                RoundedRectangle(cornerRadius: 12)
+                                    .fill(accent)
+                            )
+                    }
+                    .disabled(state.currentInput.trimmingCharacters(in: .whitespaces).isEmpty)
+                    .opacity(state.currentInput.trimmingCharacters(in: .whitespaces).isEmpty ? 0.5 : 1.0)
+                }
             }
-            .disabled(state.currentInput.trimmingCharacters(in: .whitespaces).isEmpty)
-            .opacity(state.currentInput.trimmingCharacters(in: .whitespaces).isEmpty ? 0.5 : 1.0)
         }
     }
 

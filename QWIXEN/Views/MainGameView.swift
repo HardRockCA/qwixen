@@ -2,6 +2,7 @@ import SwiftUI
 
 struct MainGameView: View {
     @EnvironmentObject var state: GameState
+    @State private var keyboardVisible = false
 
     private var theme: AppTheme { AppTheme.theme(for: state.theme, highContrast: state.highContrast) }
 
@@ -35,8 +36,8 @@ struct MainGameView: View {
                     }
                     .padding(.horizontal, 20)
                     .padding(.top, 32)
-                    .padding(.bottom, 20)
-                    .id("\(state.activeGame.rawValue)_\(state.dayIndex)")
+                    .padding(.bottom, 80)
+                    .id("\(state.activeGame.rawValue)_\(state.dayIndex)_\(state.viewResetCounter)")
                 }
                 .onTapGesture {
                     UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
@@ -50,10 +51,18 @@ struct MainGameView: View {
             InputBar()
                 .background(theme.bg)
 
-            // Tab bar (fixed at bottom)
-            GameTabBar()
+            // Tab bar (hidden when keyboard is up)
+            if !keyboardVisible {
+                GameTabBar()
+            }
         }
         .background(theme.bg.ignoresSafeArea())
+        .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillShowNotification)) { _ in
+            keyboardVisible = true
+        }
+        .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillHideNotification)) { _ in
+            keyboardVisible = false
+        }
         .overlay { ToastView() }
         .overlay { allDoneOverlay }
         .sheet(isPresented: $state.showSettings) {
