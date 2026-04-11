@@ -262,7 +262,7 @@ struct HeaderView: View {
     private func headerButton(icon: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Image(systemName: icon)
-                .font(.system(size: 16, weight: .medium))
+                .font(.system(size: 20, weight: .medium))
                 .foregroundColor(theme.t3)
                 .frame(width: 44, height: 44)
                 .background(

@@ -173,10 +173,10 @@ struct DetailedStatsView: View {
         }
     }
 
-    // MARK: - Best Times
+    // MARK: - Solve Times
     private var bestTimesGrid: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("BEST TIMES")
+            Text("SOLVE TIMES")
                 .font(.system(size: 12, weight: .heavy))
                 .tracking(1.4)
                 .foregroundColor(theme.t4)
@@ -190,6 +190,7 @@ struct DetailedStatsView: View {
 
             LazyVGrid(columns: columns, spacing: 8) {
                 ForEach(games) { game in
+                    let mode = stats.modes[game.rawValue] ?? GameModeStats()
                     VStack(spacing: 4) {
                         Text(game.label)
                             .font(.system(size: 12, weight: .bold))
@@ -199,9 +200,24 @@ struct DetailedStatsView: View {
                             Text(formatTime(best))
                                 .font(.system(size: 16, weight: .bold, design: .monospaced))
                                 .foregroundColor(theme.t1)
+                            Text("best")
+                                .font(.system(size: 10, weight: .medium))
+                                .foregroundColor(theme.t4)
                         } else {
                             Text("--:--")
                                 .font(.system(size: 16, weight: .bold, design: .monospaced))
+                                .foregroundColor(theme.t4)
+                            Text("best")
+                                .font(.system(size: 10, weight: .medium))
+                                .foregroundColor(theme.t4)
+                        }
+
+                        if mode.avgTime > 0 {
+                            Text(formatTime(mode.avgTime))
+                                .font(.system(size: 13, weight: .medium, design: .monospaced))
+                                .foregroundColor(theme.t3)
+                            Text("avg")
+                                .font(.system(size: 10, weight: .medium))
                                 .foregroundColor(theme.t4)
                         }
                     }

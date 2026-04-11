@@ -81,7 +81,7 @@ class GameState: ObservableObject {
         var cal = Calendar(identifier: .gregorian)
         cal.timeZone = TimeZone(identifier: "UTC")!
         var c = DateComponents()
-        c.year = 2026; c.month = 3; c.day = 24
+        c.year = 2026; c.month = 4; c.day = 1
         return cal.date(from: c)!
     }()
 
@@ -187,9 +187,9 @@ class GameState: ObservableObject {
 
     // MARK: - Today's games (FLIP/PRISM rotation)
     // Weekday from epoch+dayIndex using pure arithmetic (no Calendar allocation)
-    // Epoch March 24, 2026 = Tuesday = jsDow 2
+    // Epoch April 1, 2026 = Wednesday = jsDow 3
     private var currentJsDow: Int {
-        (2 + dayIndex % 7) % 7  // 0=Sun, 1=Mon, ..., 6=Sat
+        (3 + dayIndex % 7) % 7  // 0=Sun, 1=Mon, ..., 6=Sat
     }
 
     var isFlipDay: Bool {
@@ -230,6 +230,9 @@ class GameState: ObservableObject {
             }
             if let resultsData = d.dictionary(forKey: "qx_results") as? [String: Int] {
                 results = resultsData
+            }
+            if let timesData = d.dictionary(forKey: "qx_solve_times") as? [String: Int] {
+                todaySolveTimes = timesData
             }
         } else {
             done = [:]
@@ -293,6 +296,7 @@ class GameState: ObservableObject {
             d.set(dayIndex, forKey: "qx_today")
             d.set(done, forKey: "qx_done")
             d.set(results, forKey: "qx_results")
+            d.set(todaySolveTimes, forKey: "qx_solve_times")
         }
         d.set(streak, forKey: "qx_streak")
         d.set(difficulty.rawValue, forKey: "qx_difficulty")
@@ -317,7 +321,15 @@ class GameState: ObservableObject {
         results[game.rawValue] = guesses
         stopGameTimer(game)
         guard !isArchiveMode else {
-            // In archive mode, update UI state but don't record stats or save
+            // In archive mode, record the completion so it persists when stepping days
+            let dateKey = calendarDateKey(for: dayIndex)
+            var dayResults = stats.dayGameResults[dateKey] ?? [:]
+            dayResults[game.rawValue] = guesses
+            stats.dayGameResults[dateKey] = dayResults
+            // Save stats (but not done/results which are today's state)
+            if let encoded = try? JSONEncoder().encode(stats) {
+                UserDefaults.standard.set(encoded, forKey: "qx_stats")
+            }
             return
         }
         let solveTime = recordSolveTime(game)
@@ -332,6 +344,13 @@ class GameState: ObservableObject {
         results[game.rawValue] = 0
         stopGameTimer(game)
         guard !isArchiveMode else {
+            let dateKey = calendarDateKey(for: dayIndex)
+            var dayResults = stats.dayGameResults[dateKey] ?? [:]
+            dayResults[game.rawValue] = 0
+            stats.dayGameResults[dateKey] = dayResults
+            if let encoded = try? JSONEncoder().encode(stats) {
+                UserDefaults.standard.set(encoded, forKey: "qx_stats")
+            }
             return
         }
         recordStat(game: game, guessCount: 0, solveTime: nil)
@@ -442,6 +461,18 @@ class GameState: ObservableObject {
         }
     }
 
+    func resetArchiveProgress() {
+        // Clear all past day completions — keeps today's progress and stats intact
+        let todayKey = calendarDateKey(for: dayIndex - debugDayOffset)
+        let todayResults = stats.dayGameResults[todayKey]
+        stats.dayGameResults.removeAll()
+        if let todayResults = todayResults {
+            stats.dayGameResults[todayKey] = todayResults
+        }
+        save()
+        showToast("Archive progress reset")
+    }
+
     func exitArchiveMode() {
         isArchiveMode = false
         debugDayOffset = 0
@@ -493,6 +524,10 @@ class GameState: ObservableObject {
             mode.won += 1
             mode.totalGuesses += guessCount
         }
+        if let time = solveTime, guessCount > 0 {
+            mode.totalTime += time
+            mode.timedWins += 1
+        }
         stats.modes[game.rawValue] = mode
 
         // Best times
@@ -500,6 +535,13 @@ class GameState: ObservableObject {
             let existing = stats.bestTimes[game.rawValue] ?? Int.max
             if time < existing {
                 stats.bestTimes[game.rawValue] = time
+                if existing != Int.max {
+                    // Beat a previous record — celebrate!
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                        HapticManager.success()
+                        self.showToast("Personal best! \(time / 60):\(String(format: "%02d", time % 60))")
+                    }
+                }
             }
         }
 
@@ -762,12 +804,12 @@ class GameState: ObservableObject {
         let flipDaysPerWeek = 4
         let prismDaysPerWeek = 3
 
-        // Cumulative counts within a week starting from epoch (Tuesday)
-        // Day 0=Tue(P), 1=Wed(F), 2=Thu(P), 3=Fri(F), 4=Sat(P), 5=Sun(F), 6=Mon(F)
-        // FLIP cumulative:  [0, 1, 1, 2, 2, 3, 4]
-        // PRISM cumulative: [1, 1, 2, 2, 3, 3, 3]
-        let flipRemainderCounts = [0, 1, 1, 2, 2, 3, 4]
-        let prismRemainderCounts = [1, 1, 2, 2, 3, 3, 3]
+        // Cumulative counts within a week starting from epoch (Wednesday)
+        // Day 0=Wed(F), 1=Thu(P), 2=Fri(F), 3=Sat(P), 4=Sun(F), 5=Mon(F), 6=Tue(P)
+        // FLIP cumulative:  [1, 1, 2, 2, 3, 4, 4]
+        // PRISM cumulative: [0, 1, 1, 2, 2, 2, 3]
+        let flipRemainderCounts = [1, 1, 2, 2, 3, 4, 4]
+        let prismRemainderCounts = [0, 1, 1, 2, 2, 2, 3]
 
         let count: Int
         if gameId == "flip" {
@@ -828,6 +870,8 @@ struct GameModeStats: Codable {
     var played: Int = 0
     var won: Int = 0
     var totalGuesses: Int = 0
+    var totalTime: Int = 0
+    var timedWins: Int = 0
 
     var winPercent: Int {
         played > 0 ? Int(round(Double(won) / Double(played) * 100)) : 0
@@ -835,6 +879,10 @@ struct GameModeStats: Codable {
 
     var avgGuesses: Double {
         won > 0 ? Double(totalGuesses) / Double(won) : 0
+    }
+
+    var avgTime: Int {
+        timedWins > 0 ? totalTime / timedWins : 0
     }
 }
 

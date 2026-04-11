@@ -5,6 +5,7 @@ struct SettingsView: View {
     @Environment(\.dismiss) var dismiss
     @State private var showInsuranceConfirm = false
     @State private var showPrivacyPolicy = false
+    @State private var showResetArchiveConfirm = false
 
     private var theme: AppTheme { AppTheme.theme(for: state.theme, highContrast: state.highContrast) }
 
@@ -181,8 +182,27 @@ struct SettingsView: View {
                     premiumRow("Archive") {
                         state.showArchive = true
                     }
-                    premiumRow("Weekly Challenge") {
-                        state.showWeeklyChallenge = true
+
+                    // Reset Archive
+                    if state.qwixenPlus {
+                        Button {
+                            showResetArchiveConfirm = true
+                        } label: {
+                            HStack {
+                                Text("Reset Archive Progress")
+                                    .font(.system(size: 15, weight: .semibold))
+                                    .foregroundColor(theme.t4)
+                                Spacer()
+                                Text("\u{203A}")
+                                    .font(.system(size: 20))
+                                    .foregroundColor(theme.t4)
+                            }
+                            .padding(.vertical, 13)
+                            .overlay(alignment: .bottom) {
+                                Divider().background(theme.border)
+                            }
+                        }
+                        .buttonStyle(.plain)
                     }
 
                     // Streak Insurance
@@ -249,9 +269,6 @@ struct SettingsView: View {
         .sheet(isPresented: $state.showArchive) {
             ArchiveView().environmentObject(state)
         }
-        .sheet(isPresented: $state.showWeeklyChallenge) {
-            WeeklyChallengeView().environmentObject(state)
-        }
         .sheet(isPresented: $showPrivacyPolicy) {
             PrivacyPolicyView().environmentObject(state)
         }
@@ -260,6 +277,14 @@ struct SettingsView: View {
             Button("Restore") { state.applyStreakInsurance() }
         } message: {
             Text("Restore your \(state.previousStreak)-day streak? You get 1 free save per week.")
+        }
+        .alert("Reset Archive Progress", isPresented: $showResetArchiveConfirm) {
+            Button("Cancel", role: .cancel) { }
+            Button("Reset", role: .destructive) {
+                state.resetArchiveProgress()
+            }
+        } message: {
+            Text("This will clear all archived puzzle completions so you can replay them fresh. Today's progress is not affected.")
         }
     }
 

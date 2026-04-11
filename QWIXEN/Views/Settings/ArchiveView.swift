@@ -198,6 +198,7 @@ struct ArchiveView: View {
         let isBeforeEpoch: Bool
         let isEmpty: Bool
         let wasPlayed: Bool
+        let allCompleted: Bool
     }
 
     private func buildMonthCells() -> [ArchiveCell] {
@@ -219,7 +220,7 @@ struct ArchiveView: View {
 
         // Pad to start on Sunday
         for _ in 0..<(firstWeekday - 1) {
-            cells.append(ArchiveCell(dayNumber: 0, dayIndex: 0, isToday: false, isFuture: false, isBeforeEpoch: false, isEmpty: true, wasPlayed: false))
+            cells.append(ArchiveCell(dayNumber: 0, dayIndex: 0, isToday: false, isFuture: false, isBeforeEpoch: false, isEmpty: true, wasPlayed: false, allCompleted: false))
         }
 
         let todayYear = cal.component(.year, from: now)
@@ -237,7 +238,14 @@ struct ArchiveView: View {
             let isFuture = idx > todayDayIndex
             let isBeforeEpoch = epochDiff < 0
             let dateKey = state.calendarDateKey(for: idx)
-            let wasPlayed = state.stats.calendar[dateKey] != nil
+            let dayResults = state.stats.dayGameResults[dateKey]
+            let wasPlayed = dayResults != nil && !(dayResults?.isEmpty ?? true)
+
+            // Check if all games for that day were completed
+            // Free users have 4 games, QWIXEN+ has 5
+            let expectedGames = state.qwixenPlus ? 5 : 4
+            let completedGames = dayResults?.count ?? 0
+            let allCompleted = completedGames >= expectedGames
 
             cells.append(ArchiveCell(
                 dayNumber: day,
@@ -246,7 +254,8 @@ struct ArchiveView: View {
                 isFuture: isFuture,
                 isBeforeEpoch: isBeforeEpoch,
                 isEmpty: false,
-                wasPlayed: wasPlayed
+                wasPlayed: wasPlayed,
+                allCompleted: allCompleted
             ))
         }
 
@@ -272,9 +281,13 @@ struct ArchiveView: View {
                                 .font(.system(size: 14, weight: cell.isToday ? .bold : .medium))
                                 .foregroundColor(cell.isFuture || cell.isBeforeEpoch ? theme.t4.opacity(0.3) : theme.t2)
 
-                            if cell.wasPlayed {
+                            if cell.allCompleted {
+                                Image(systemName: "checkmark")
+                                    .font(.system(size: 8, weight: .black))
+                                    .foregroundColor(GameColors.green)
+                            } else if cell.wasPlayed {
                                 Circle()
-                                    .fill(GameColors.green)
+                                    .fill(GameColors.green.opacity(0.6))
                                     .frame(width: 5, height: 5)
                             }
                         }
