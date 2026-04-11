@@ -1,0 +1,4564 @@
+[
+  {
+    "n": "FIELD",
+    "t": 4,
+    "w": [
+      "AIR",
+      "CORN",
+      "OIL",
+      "WORK",
+      "STONE"
+    ],
+    "bw": [
+      "AIR",
+      "CORN",
+      "OIL"
+    ],
+    "aw": [
+      "WORK",
+      "STONE"
+    ]
+  },
+  {
+    "n": "MOTOR",
+    "t": 1,
+    "w": [
+      "BIKE",
+      "BOAT",
+      "CAR",
+      "CYCLE",
+      "WAY"
+    ]
+  },
+  {
+    "n": "BREAK",
+    "t": 4,
+    "w": [
+      "DAY",
+      "HEART",
+      "JAIL",
+      "AWAY",
+      "DOWN"
+    ],
+    "bw": [
+      "DAY",
+      "HEART",
+      "JAIL"
+    ],
+    "aw": [
+      "AWAY",
+      "DOWN"
+    ]
+  },
+  {
+    "n": "BED",
+    "t": 1,
+    "w": [
+      "ROOM",
+      "SIDE",
+      "TIME",
+      "SPREAD",
+      "ROCK"
+    ]
+  },
+  {
+    "n": "WASH",
+    "t": 1,
+    "w": [
+      "ROOM",
+      "STAND",
+      "OUT",
+      "CLOTH",
+      "BOARD"
+    ]
+  },
+  {
+    "n": "QUICK",
+    "t": 1,
+    "w": [
+      "SAND",
+      "SILVER",
+      "STEP",
+      "LIME",
+      "FIRE"
+    ]
+  },
+  {
+    "n": "LONG",
+    "t": 1,
+    "w": [
+      "BOAT",
+      "BOW",
+      "HAND",
+      "HOUSE",
+      "SHORE"
+    ]
+  },
+  {
+    "n": "WORK",
+    "t": 2,
+    "w": [
+      "ART",
+      "BOOK",
+      "BRAIN",
+      "BRICK",
+      "CASE"
+    ]
+  },
+  {
+    "n": "HEART",
+    "t": 1,
+    "w": [
+      "LAND",
+      "ACHE",
+      "THROB",
+      "WARMING",
+      "LESS"
+    ]
+  },
+  {
+    "n": "PICK",
+    "t": 2,
+    "w": [
+      "TOOTH",
+      "ICE",
+      "LOCK",
+      "HAND",
+      "CHERRY"
+    ]
+  },
+  {
+    "n": "POOL",
+    "t": 2,
+    "w": [
+      "CAR",
+      "WHIRL",
+      "ROCK",
+      "CESS",
+      "TIDE"
+    ]
+  },
+  {
+    "n": "DOOR",
+    "t": 1,
+    "w": [
+      "WAY",
+      "FRAME",
+      "STOP",
+      "KEEPER",
+      "PLATE"
+    ]
+  },
+  {
+    "n": "NESS",
+    "t": 2,
+    "w": [
+      "DARK",
+      "GOOD",
+      "GREAT",
+      "KIND",
+      "LIKE"
+    ]
+  },
+  {
+    "n": "WATER",
+    "t": 2,
+    "w": [
+      "SEA",
+      "UNDER",
+      "WASTE",
+      "WHITE",
+      "CLEAR"
+    ]
+  },
+  {
+    "n": "MASTER",
+    "t": 1,
+    "w": [
+      "CLASS",
+      "MIND",
+      "PIECE",
+      "PLAN",
+      "WORK"
+    ]
+  },
+  {
+    "n": "SAND",
+    "t": 1,
+    "w": [
+      "BAG",
+      "BANK",
+      "CASTLE",
+      "PAPER",
+      "STONE"
+    ]
+  },
+  {
+    "n": "STONE",
+    "t": 2,
+    "w": [
+      "KEY",
+      "LIME",
+      "MILL",
+      "SAND",
+      "TOMB"
+    ]
+  },
+  {
+    "n": "KEEPER",
+    "t": 2,
+    "w": [
+      "INN",
+      "PEACE",
+      "SCORE",
+      "SHOP",
+      "GROUND"
+    ]
+  },
+  {
+    "n": "GROUND",
+    "t": 4,
+    "w": [
+      "BACK",
+      "BATTLE",
+      "CAMP",
+      "HOG",
+      "WORK"
+    ],
+    "bw": [
+      "BACK",
+      "BATTLE",
+      "CAMP"
+    ],
+    "aw": [
+      "HOG",
+      "WORK"
+    ]
+  },
+  {
+    "n": "SOME",
+    "t": 2,
+    "w": [
+      "FEAR",
+      "HAND",
+      "AWE",
+      "LONE",
+      "QUARREL"
+    ]
+  },
+  {
+    "n": "STONE",
+    "t": 2,
+    "w": [
+      "BROWN",
+      "CORNER",
+      "TOMB",
+      "FIRE",
+      "COBBLE"
+    ]
+  },
+  {
+    "n": "GOLD",
+    "t": 1,
+    "w": [
+      "FISH",
+      "MINE",
+      "FIELD",
+      "SMITH",
+      "FINCH"
+    ]
+  },
+  {
+    "n": "THUNDER",
+    "t": 1,
+    "w": [
+      "STORM",
+      "BOLT",
+      "CLAP",
+      "BIRD",
+      "HEAD"
+    ]
+  },
+  {
+    "n": "PLAY",
+    "t": 1,
+    "w": [
+      "BACK",
+      "GROUND",
+      "HOUSE",
+      "MAKER",
+      "MATE"
+    ]
+  },
+  {
+    "n": "CAST",
+    "t": 2,
+    "w": [
+      "BROAD",
+      "DOWN",
+      "FORE",
+      "OUT",
+      "OVER"
+    ]
+  },
+  {
+    "n": "ROCK",
+    "t": 1,
+    "w": [
+      "FALL",
+      "SLIDE",
+      "BOTTOM",
+      "FACE",
+      "POOL"
+    ]
+  },
+  {
+    "n": "SALT",
+    "t": 1,
+    "w": [
+      "WATER",
+      "MINE",
+      "WORKS",
+      "SHAKER",
+      "MARSH"
+    ]
+  },
+  {
+    "n": "HEART",
+    "t": 1,
+    "w": [
+      "BEAT",
+      "BREAK",
+      "BURN",
+      "FELT",
+      "STRINGS"
+    ]
+  },
+  {
+    "n": "PLACE",
+    "t": 2,
+    "w": [
+      "BIRTH",
+      "COMMON",
+      "FIRE",
+      "WORK",
+      "MARKET"
+    ]
+  },
+  {
+    "n": "BIRD",
+    "t": 2,
+    "w": [
+      "BLACK",
+      "LADY",
+      "LOVE",
+      "SNOW",
+      "THUNDER"
+    ]
+  },
+  {
+    "n": "CAKE",
+    "t": 2,
+    "w": [
+      "CUP",
+      "PAN",
+      "SPONGE",
+      "WEDDING",
+      "CHEESE"
+    ]
+  },
+  {
+    "n": "DOWN",
+    "t": 4,
+    "w": [
+      "BREAK",
+      "COUNT",
+      "SHAKE",
+      "FALL",
+      "TOWN"
+    ],
+    "bw": [
+      "BREAK",
+      "COUNT",
+      "SHAKE"
+    ],
+    "aw": [
+      "FALL",
+      "TOWN"
+    ]
+  },
+  {
+    "n": "LINE",
+    "t": 2,
+    "w": [
+      "LIFE",
+      "MAIN",
+      "NECK",
+      "ON",
+      "SIGHT"
+    ]
+  },
+  {
+    "n": "STORM",
+    "t": 4,
+    "w": [
+      "BRAIN",
+      "HAIL",
+      "SNOW",
+      "TROOPER",
+      "WATER"
+    ],
+    "bw": [
+      "BRAIN",
+      "HAIL",
+      "SNOW"
+    ],
+    "aw": [
+      "TROOPER",
+      "WATER"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 4,
+    "w": [
+      "CAMP",
+      "CROSS",
+      "GUN",
+      "PLACE",
+      "SIDE"
+    ],
+    "bw": [
+      "CAMP",
+      "CROSS",
+      "GUN"
+    ],
+    "aw": [
+      "PLACE",
+      "SIDE"
+    ]
+  },
+  {
+    "n": "IRON",
+    "t": 1,
+    "w": [
+      "WORKS",
+      "CLAD",
+      "STONE",
+      "MONGER",
+      "WARE"
+    ]
+  },
+  {
+    "n": "EARTH",
+    "t": 1,
+    "w": [
+      "BOUND",
+      "QUAKE",
+      "WORM",
+      "LING",
+      "WORK"
+    ]
+  },
+  {
+    "n": "MILL",
+    "t": 1,
+    "w": [
+      "POND",
+      "STONE",
+      "STREAM",
+      "WORK",
+      "RACE"
+    ]
+  },
+  {
+    "n": "ROAD",
+    "t": 4,
+    "w": [
+      "CROSS",
+      "HIGH",
+      "RAIL",
+      "SIDE",
+      "BLOCK"
+    ],
+    "bw": [
+      "CROSS",
+      "HIGH",
+      "RAIL"
+    ],
+    "aw": [
+      "SIDE",
+      "BLOCK"
+    ]
+  },
+  {
+    "n": "STAGE",
+    "t": 4,
+    "w": [
+      "BACK",
+      "COACH",
+      "CRAFT",
+      "HAND",
+      "STRUCK"
+    ],
+    "bw": [
+      "BACK"
+    ],
+    "aw": [
+      "COACH",
+      "CRAFT",
+      "HAND",
+      "STRUCK"
+    ]
+  },
+  {
+    "n": "LIGHT",
+    "t": 4,
+    "w": [
+      "CANDLE",
+      "MOON",
+      "STAR",
+      "HOUSE",
+      "SHIP"
+    ],
+    "bw": [
+      "CANDLE",
+      "MOON",
+      "STAR"
+    ],
+    "aw": [
+      "HOUSE",
+      "SHIP"
+    ]
+  },
+  {
+    "n": "BREAK",
+    "t": 1,
+    "w": [
+      "AWAY",
+      "DOWN",
+      "FAST",
+      "NECK",
+      "THROUGH"
+    ]
+  },
+  {
+    "n": "HAND",
+    "t": 1,
+    "w": [
+      "SHAKE",
+      "SOME",
+      "STAND",
+      "WRITE",
+      "WORK"
+    ]
+  },
+  {
+    "n": "YARD",
+    "t": 2,
+    "w": [
+      "BACK",
+      "BARN",
+      "COURT",
+      "DOOR",
+      "FARM"
+    ]
+  },
+  {
+    "n": "TRACK",
+    "t": 4,
+    "w": [
+      "BACK",
+      "FAST",
+      "RACE",
+      "SIDE",
+      "SUIT"
+    ],
+    "bw": [
+      "BACK",
+      "FAST",
+      "RACE",
+      "SIDE"
+    ],
+    "aw": [
+      "SUIT"
+    ]
+  },
+  {
+    "n": "BOX",
+    "t": 2,
+    "w": [
+      "BREAD",
+      "GEAR",
+      "JUICE",
+      "LETTER",
+      "MATCH"
+    ]
+  },
+  {
+    "n": "STORM",
+    "t": 1,
+    "w": [
+      "PROOF",
+      "TROOPER",
+      "WATER",
+      "CLOUD",
+      "BOUND"
+    ]
+  },
+  {
+    "n": "WOOD",
+    "t": 1,
+    "w": [
+      "LAND",
+      "PECKER",
+      "PILE",
+      "SHED",
+      "WORK"
+    ]
+  },
+  {
+    "n": "LOAD",
+    "t": 2,
+    "w": [
+      "BACK",
+      "CART",
+      "DOWN",
+      "OVER",
+      "PAY"
+    ]
+  },
+  {
+    "n": "FALL",
+    "t": 2,
+    "w": [
+      "DOWN",
+      "FREE",
+      "NIGHT",
+      "WATER",
+      "SHORT"
+    ]
+  },
+  {
+    "n": "BOX",
+    "t": 2,
+    "w": [
+      "PILL",
+      "POST",
+      "SAND",
+      "TOOL",
+      "VOICE"
+    ]
+  },
+  {
+    "n": "FALL",
+    "t": 4,
+    "w": [
+      "DEAD",
+      "FREE",
+      "RAIN",
+      "BACK",
+      "OUT"
+    ],
+    "bw": [
+      "DEAD",
+      "FREE",
+      "RAIN"
+    ],
+    "aw": [
+      "BACK",
+      "OUT"
+    ]
+  },
+  {
+    "n": "HEAD",
+    "t": 1,
+    "w": [
+      "BOARD",
+      "COUNT",
+      "MASTER",
+      "QUARTERS",
+      "STRONG"
+    ]
+  },
+  {
+    "n": "FLOWER",
+    "t": 2,
+    "w": [
+      "WALL",
+      "MAY",
+      "CORN",
+      "WILD",
+      "SUN"
+    ]
+  },
+  {
+    "n": "EGG",
+    "t": 1,
+    "w": [
+      "HEAD",
+      "NOG",
+      "SHELL",
+      "PLANT",
+      "CUP"
+    ]
+  },
+  {
+    "n": "BLOOD",
+    "t": 1,
+    "w": [
+      "BATH",
+      "BANK",
+      "LESS",
+      "STAIN",
+      "THIRSTY"
+    ]
+  },
+  {
+    "n": "BACK",
+    "t": 4,
+    "w": [
+      "CUT",
+      "SET",
+      "PAY",
+      "PACK",
+      "YARD"
+    ],
+    "bw": [
+      "CUT",
+      "SET",
+      "PAY"
+    ],
+    "aw": [
+      "PACK",
+      "YARD"
+    ]
+  },
+  {
+    "n": "CANDLE",
+    "t": 1,
+    "w": [
+      "LIGHT",
+      "STICK",
+      "HOLDER",
+      "WICK",
+      "SNUFFER"
+    ]
+  },
+  {
+    "n": "BOOK",
+    "t": 4,
+    "w": [
+      "NOTE",
+      "TEXT",
+      "YEAR",
+      "CASE",
+      "MARK"
+    ],
+    "bw": [
+      "NOTE",
+      "TEXT",
+      "YEAR"
+    ],
+    "aw": [
+      "CASE",
+      "MARK"
+    ]
+  },
+  {
+    "n": "WAY",
+    "t": 2,
+    "w": [
+      "ANY",
+      "BROAD",
+      "DOOR",
+      "DRIVE",
+      "FOOT"
+    ]
+  },
+  {
+    "n": "ROAD",
+    "t": 2,
+    "w": [
+      "CROSS",
+      "RAIL",
+      "OFF",
+      "IN",
+      "HIGH"
+    ]
+  },
+  {
+    "n": "BREAK",
+    "t": 2,
+    "w": [
+      "DAY",
+      "FIRE",
+      "WIND",
+      "HEART",
+      "JAIL"
+    ]
+  },
+  {
+    "n": "DOOR",
+    "t": 2,
+    "w": [
+      "OUT",
+      "TRAP",
+      "STAGE",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "n": "ICE",
+    "t": 1,
+    "w": [
+      "BERG",
+      "BOX",
+      "CAP",
+      "CREAM",
+      "FIELD"
+    ]
+  },
+  {
+    "n": "HAND",
+    "t": 1,
+    "w": [
+      "BAG",
+      "BALL",
+      "BOOK",
+      "CRAFT",
+      "HOLD"
+    ]
+  },
+  {
+    "n": "HAND",
+    "t": 4,
+    "w": [
+      "FIRST",
+      "SECOND",
+      "SHORT",
+      "MADE",
+      "SHAKE"
+    ],
+    "bw": [
+      "FIRST",
+      "SECOND",
+      "SHORT"
+    ],
+    "aw": [
+      "MADE",
+      "SHAKE"
+    ]
+  },
+  {
+    "n": "LAND",
+    "t": 4,
+    "w": [
+      "HOME",
+      "DREAM",
+      "MAIN",
+      "MARK",
+      "SLIDE"
+    ],
+    "bw": [
+      "HOME",
+      "DREAM",
+      "MAIN"
+    ],
+    "aw": [
+      "MARK",
+      "SLIDE"
+    ]
+  },
+  {
+    "n": "CAT",
+    "t": 1,
+    "w": [
+      "FISH",
+      "NAP",
+      "SUIT",
+      "WALK",
+      "NAPPER"
+    ]
+  },
+  {
+    "n": "COURT",
+    "t": 1,
+    "w": [
+      "HOUSE",
+      "ROOM",
+      "SIDE",
+      "YARD",
+      "SHIP"
+    ]
+  },
+  {
+    "n": "KEEPER",
+    "t": 2,
+    "w": [
+      "GOAL",
+      "GAME",
+      "GATE",
+      "GROUND",
+      "SCORE"
+    ]
+  },
+  {
+    "n": "DOOR",
+    "t": 4,
+    "w": [
+      "OUT",
+      "TRAP",
+      "BACK",
+      "BELL",
+      "STEP"
+    ],
+    "bw": [
+      "OUT",
+      "TRAP",
+      "BACK"
+    ],
+    "aw": [
+      "BELL",
+      "STEP"
+    ]
+  },
+  {
+    "n": "GREEN",
+    "t": 1,
+    "w": [
+      "BACK",
+      "HOUSE",
+      "LAND",
+      "ROOM",
+      "FLY"
+    ]
+  },
+  {
+    "n": "MASTER",
+    "t": 2,
+    "w": [
+      "HEAD",
+      "OVER",
+      "POST",
+      "QUARTER",
+      "RING"
+    ]
+  },
+  {
+    "n": "GROUND",
+    "t": 2,
+    "w": [
+      "ABOVE",
+      "BACK",
+      "BELOW",
+      "BATTLE",
+      "CAMP"
+    ]
+  },
+  {
+    "n": "SUPER",
+    "t": 1,
+    "w": [
+      "HERO",
+      "HUMAN",
+      "MAN",
+      "MARKET",
+      "POWER"
+    ]
+  },
+  {
+    "n": "SNOW",
+    "t": 1,
+    "w": [
+      "BALL",
+      "BOARD",
+      "BOUND",
+      "DRIFT",
+      "DROP"
+    ]
+  },
+  {
+    "n": "WORK",
+    "t": 4,
+    "w": [
+      "CLOCK",
+      "GUESS",
+      "TEAM",
+      "FORCE",
+      "LOAD"
+    ],
+    "bw": [
+      "CLOCK",
+      "GUESS",
+      "TEAM"
+    ],
+    "aw": [
+      "FORCE",
+      "LOAD"
+    ]
+  },
+  {
+    "n": "ROAD",
+    "t": 1,
+    "w": [
+      "BLOCK",
+      "HOUSE",
+      "RUNNER",
+      "SHOW",
+      "SIDE"
+    ]
+  },
+  {
+    "n": "BALL",
+    "t": 1,
+    "w": [
+      "PARK",
+      "ROOM",
+      "POINT",
+      "GAME",
+      "PLAYER"
+    ]
+  },
+  {
+    "n": "LINE",
+    "t": 2,
+    "w": [
+      "DATE",
+      "DEAD",
+      "GUIDE",
+      "HAIR",
+      "HEAD"
+    ]
+  },
+  {
+    "n": "GATE",
+    "t": 4,
+    "w": [
+      "FLOOD",
+      "TAIL",
+      "WATER",
+      "WAY",
+      "CRASH"
+    ],
+    "bw": [
+      "FLOOD",
+      "TAIL",
+      "WATER"
+    ],
+    "aw": [
+      "WAY",
+      "CRASH"
+    ]
+  },
+  {
+    "n": "WALK",
+    "t": 4,
+    "w": [
+      "BOARD",
+      "CAKE",
+      "MOON",
+      "WAY",
+      "ABOUT"
+    ],
+    "bw": [
+      "BOARD",
+      "CAKE",
+      "MOON"
+    ],
+    "aw": [
+      "WAY",
+      "ABOUT"
+    ]
+  },
+  {
+    "n": "FOOT",
+    "t": 1,
+    "w": [
+      "BALL",
+      "BRIDGE",
+      "HOLD",
+      "NOTE",
+      "PATH"
+    ]
+  },
+  {
+    "n": "FARM",
+    "t": 1,
+    "w": [
+      "HOUSE",
+      "LAND",
+      "YARD",
+      "HAND",
+      "WORK"
+    ]
+  },
+  {
+    "n": "WARD",
+    "t": 2,
+    "w": [
+      "IN",
+      "OUT",
+      "SKY",
+      "UP",
+      "WIND"
+    ]
+  },
+  {
+    "n": "WARD",
+    "t": 2,
+    "w": [
+      "AFTER",
+      "BACK",
+      "DOWN",
+      "FOR",
+      "HOME"
+    ]
+  },
+  {
+    "n": "BIRTH",
+    "t": 1,
+    "w": [
+      "DAY",
+      "MARK",
+      "PLACE",
+      "RATE",
+      "RIGHT"
+    ]
+  },
+  {
+    "n": "CANDLE",
+    "t": 1,
+    "w": [
+      "LIGHT",
+      "MAKER",
+      "POWER",
+      "STICK",
+      "WICK"
+    ]
+  },
+  {
+    "n": "RUN",
+    "t": 1,
+    "w": [
+      "AWAY",
+      "DOWN",
+      "OFF",
+      "OUT",
+      "ABOUT"
+    ]
+  },
+  {
+    "n": "MAN",
+    "t": 2,
+    "w": [
+      "CRAFTS",
+      "GENTLE",
+      "HORSE",
+      "MARKS",
+      "STATES"
+    ]
+  },
+  {
+    "n": "OUT",
+    "t": 1,
+    "w": [
+      "BACK",
+      "BREAK",
+      "BURST",
+      "CAST",
+      "COME"
+    ]
+  },
+  {
+    "n": "WATER",
+    "t": 2,
+    "w": [
+      "BACK",
+      "BLACK",
+      "FIRE",
+      "GROUND",
+      "RAIN"
+    ]
+  },
+  {
+    "n": "AFTER",
+    "t": 1,
+    "w": [
+      "BIRTH",
+      "CARE",
+      "TASTE",
+      "WORD",
+      "EFFECT"
+    ]
+  },
+  {
+    "n": "PRINT",
+    "t": 2,
+    "w": [
+      "BLUE",
+      "FOOT",
+      "OVER",
+      "THUMB",
+      "MIS"
+    ]
+  },
+  {
+    "n": "BOUND",
+    "t": 2,
+    "w": [
+      "EAST",
+      "NORTH",
+      "SOUTH",
+      "WEST",
+      "HOME"
+    ]
+  },
+  {
+    "n": "TOOTH",
+    "t": 1,
+    "w": [
+      "ACHE",
+      "BRUSH",
+      "PASTE",
+      "PICK",
+      "SOME"
+    ]
+  },
+  {
+    "n": "STEP",
+    "t": 2,
+    "w": [
+      "DOOR",
+      "FOOT",
+      "HALF",
+      "LOCK",
+      "QUICK"
+    ]
+  },
+  {
+    "n": "HONEY",
+    "t": 1,
+    "w": [
+      "BEE",
+      "COMB",
+      "GUIDE",
+      "MOON",
+      "TRAP"
+    ]
+  },
+  {
+    "n": "BALL",
+    "t": 4,
+    "w": [
+      "BASE",
+      "BASKET",
+      "FIRE",
+      "ROOM",
+      "GAME"
+    ],
+    "bw": [
+      "BASE",
+      "BASKET",
+      "FIRE"
+    ],
+    "aw": [
+      "ROOM",
+      "GAME"
+    ]
+  },
+  {
+    "n": "DOWN",
+    "t": 2,
+    "w": [
+      "LOCK",
+      "BREAK",
+      "COUNT",
+      "FACE",
+      "SHOW"
+    ]
+  },
+  {
+    "n": "BACK",
+    "t": 2,
+    "w": [
+      "CUT",
+      "DRAW",
+      "FEED",
+      "FLASH",
+      "GIVE"
+    ]
+  },
+  {
+    "n": "SAND",
+    "t": 1,
+    "w": [
+      "STORM",
+      "PIT",
+      "BOX",
+      "PIPER",
+      "MAN"
+    ]
+  },
+  {
+    "n": "FOOT",
+    "t": 2,
+    "w": [
+      "FLAT",
+      "HOT",
+      "TENDER",
+      "UNDER",
+      "WEB"
+    ]
+  },
+  {
+    "n": "FALL",
+    "t": 2,
+    "w": [
+      "DEAD",
+      "FOOT",
+      "LAND",
+      "WATER",
+      "WIND"
+    ]
+  },
+  {
+    "n": "BOOK",
+    "t": 2,
+    "w": [
+      "HAND",
+      "NOTE",
+      "TEXT",
+      "YEAR",
+      "COOK"
+    ]
+  },
+  {
+    "n": "BIRD",
+    "t": 1,
+    "w": [
+      "CAGE",
+      "HOUSE",
+      "SEED",
+      "SONG",
+      "WATCH"
+    ]
+  },
+  {
+    "n": "SAIL",
+    "t": 1,
+    "w": [
+      "BOAT",
+      "CLOTH",
+      "FISH",
+      "MAKER",
+      "PLANE"
+    ]
+  },
+  {
+    "n": "BLUE",
+    "t": 1,
+    "w": [
+      "BELL",
+      "BERRY",
+      "BIRD",
+      "BOTTLE",
+      "PRINT"
+    ]
+  },
+  {
+    "n": "CROSS",
+    "t": 1,
+    "w": [
+      "WISE",
+      "WALK",
+      "WIND",
+      "TALK",
+      "CHECK"
+    ]
+  },
+  {
+    "n": "HALF",
+    "t": 1,
+    "w": [
+      "BACK",
+      "HEARTED",
+      "TIME",
+      "WAY",
+      "PIPE"
+    ]
+  },
+  {
+    "n": "BREAK",
+    "t": 4,
+    "w": [
+      "WIND",
+      "NECK",
+      "HEART",
+      "THROUGH",
+      "WATER"
+    ],
+    "bw": [
+      "WIND",
+      "HEART"
+    ],
+    "aw": [
+      "THROUGH",
+      "WATER",
+      "NECK"
+    ]
+  },
+  {
+    "n": "EYE",
+    "t": 1,
+    "w": [
+      "BALL",
+      "BROW",
+      "CUP",
+      "LASH",
+      "LID"
+    ]
+  },
+  {
+    "n": "SILVER",
+    "t": 1,
+    "w": [
+      "FISH",
+      "SIDE",
+      "SMITH",
+      "BELL",
+      "WARE"
+    ]
+  },
+  {
+    "n": "SLIDE",
+    "t": 2,
+    "w": [
+      "LAND",
+      "ROCK",
+      "SNOW",
+      "WATER",
+      "MUD"
+    ]
+  },
+  {
+    "n": "HEAD",
+    "t": 4,
+    "w": [
+      "DEAD",
+      "FIGURE",
+      "FORE",
+      "ACHE",
+      "BAND"
+    ],
+    "bw": [
+      "DEAD",
+      "FIGURE",
+      "FORE"
+    ],
+    "aw": [
+      "ACHE",
+      "BAND"
+    ]
+  },
+  {
+    "n": "SUN",
+    "t": 1,
+    "w": [
+      "SET",
+      "SCREEN",
+      "SHINE",
+      "STROKE",
+      "ROOF"
+    ]
+  },
+  {
+    "n": "SEA",
+    "t": 1,
+    "w": [
+      "BIRD",
+      "BOARD",
+      "COAST",
+      "FOOD",
+      "FRONT"
+    ]
+  },
+  {
+    "n": "ACHE",
+    "t": 2,
+    "w": [
+      "HEAD",
+      "TOOTH",
+      "HEART",
+      "BACK",
+      "STOMACH"
+    ]
+  },
+  {
+    "n": "TIME",
+    "t": 2,
+    "w": [
+      "BED",
+      "DRIVE",
+      "HALF",
+      "MEAL",
+      "NIGHT"
+    ]
+  },
+  {
+    "n": "UNDER",
+    "t": 1,
+    "w": [
+      "COVER",
+      "GROUND",
+      "LINE",
+      "MINE",
+      "TONE"
+    ]
+  },
+  {
+    "n": "RING",
+    "t": 1,
+    "w": [
+      "LEADER",
+      "MASTER",
+      "SIDE",
+      "WORM",
+      "TONE"
+    ]
+  },
+  {
+    "n": "BRUSH",
+    "t": 1,
+    "w": [
+      "FIRE",
+      "STROKE",
+      "WORK",
+      "WOOD",
+      "BACK"
+    ]
+  },
+  {
+    "n": "HIGH",
+    "t": 1,
+    "w": [
+      "CHAIR",
+      "LANDS",
+      "JACK",
+      "WAY",
+      "LIGHT"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 1,
+    "w": [
+      "ARM",
+      "BOMB",
+      "CRACKER",
+      "HOUSE",
+      "LIGHT"
+    ]
+  },
+  {
+    "n": "DOWN",
+    "t": 1,
+    "w": [
+      "CAST",
+      "FALL",
+      "GRADE",
+      "HILL",
+      "LOAD"
+    ]
+  },
+  {
+    "n": "SPRING",
+    "t": 2,
+    "w": [
+      "WELL",
+      "HOT",
+      "OFF",
+      "MAIN",
+      "BOX"
+    ]
+  },
+  {
+    "n": "PIPE",
+    "t": 2,
+    "w": [
+      "BAG",
+      "DRAIN",
+      "HORN",
+      "STAND",
+      "WIND"
+    ]
+  },
+  {
+    "n": "DOOR",
+    "t": 1,
+    "w": [
+      "BELL",
+      "KNOB",
+      "MAN",
+      "MAT",
+      "STEP"
+    ]
+  },
+  {
+    "n": "LINE",
+    "t": 4,
+    "w": [
+      "HAIR",
+      "BASE",
+      "COAST",
+      "UP",
+      "MAN"
+    ],
+    "bw": [
+      "HAIR",
+      "BASE",
+      "COAST"
+    ],
+    "aw": [
+      "UP",
+      "MAN"
+    ]
+  },
+  {
+    "n": "WEAR",
+    "t": 2,
+    "w": [
+      "EYE",
+      "FOOT",
+      "SWIM",
+      "HEAD",
+      "NECK"
+    ]
+  },
+  {
+    "n": "CARE",
+    "t": 2,
+    "w": [
+      "HAIR",
+      "HEALTH",
+      "SKIN",
+      "CHILD",
+      "EYE"
+    ]
+  },
+  {
+    "n": "COAT",
+    "t": 2,
+    "w": [
+      "OVER",
+      "RAIN",
+      "SUGAR",
+      "TOP",
+      "UNDER"
+    ]
+  },
+  {
+    "n": "WILD",
+    "t": 1,
+    "w": [
+      "CAT",
+      "FIRE",
+      "FLOWER",
+      "LAND",
+      "LIFE"
+    ]
+  },
+  {
+    "n": "GROUND",
+    "t": 2,
+    "w": [
+      "FAIR",
+      "FORE",
+      "OVER",
+      "PLAY",
+      "UNDER"
+    ]
+  },
+  {
+    "n": "SHIP",
+    "t": 2,
+    "w": [
+      "AIR",
+      "BATTLE",
+      "COURT",
+      "FLAG",
+      "FRIEND"
+    ]
+  },
+  {
+    "n": "MAN",
+    "t": 2,
+    "w": [
+      "DOOR",
+      "FIRE",
+      "MILK",
+      "POLICE",
+      "POST"
+    ]
+  },
+  {
+    "n": "WIND",
+    "t": 1,
+    "w": [
+      "SURF",
+      "STORM",
+      "BREAK",
+      "PROOF",
+      "SWEPT"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 1,
+    "w": [
+      "FIGHTER",
+      "WALL",
+      "STORM",
+      "TRUCK",
+      "PROOF"
+    ]
+  },
+  {
+    "n": "SIDE",
+    "t": 4,
+    "w": [
+      "OUT",
+      "ROAD",
+      "FIRE",
+      "WALK",
+      "SHOW"
+    ],
+    "bw": [
+      "OUT",
+      "ROAD",
+      "FIRE"
+    ],
+    "aw": [
+      "WALK",
+      "SHOW"
+    ]
+  },
+  {
+    "n": "DRUM",
+    "t": 1,
+    "w": [
+      "STICK",
+      "ROLL",
+      "BEAT",
+      "FIRE",
+      "MAJOR"
+    ]
+  },
+  {
+    "n": "FOOT",
+    "t": 4,
+    "w": [
+      "BARE",
+      "FLAT",
+      "CLUB",
+      "PRINT",
+      "BALL"
+    ],
+    "bw": [
+      "BARE",
+      "FLAT",
+      "CLUB"
+    ],
+    "aw": [
+      "PRINT",
+      "BALL"
+    ]
+  },
+  {
+    "n": "SPRING",
+    "t": 1,
+    "w": [
+      "BOARD",
+      "BOK",
+      "TAIL",
+      "TIME",
+      "WATER"
+    ]
+  },
+  {
+    "n": "HORSE",
+    "t": 1,
+    "w": [
+      "BACK",
+      "HAIR",
+      "MAN",
+      "PLAY",
+      "POWER"
+    ]
+  },
+  {
+    "n": "HOUSE",
+    "t": 2,
+    "w": [
+      "TREE",
+      "WARE",
+      "WORK",
+      "FARM",
+      "TOWN"
+    ]
+  },
+  {
+    "n": "OVER",
+    "t": 1,
+    "w": [
+      "BOARD",
+      "COME",
+      "COAT",
+      "FLOW",
+      "HAUL"
+    ]
+  },
+  {
+    "n": "DREAM",
+    "t": 1,
+    "w": [
+      "BOAT",
+      "LAND",
+      "LIKE",
+      "SCAPE",
+      "WORK"
+    ]
+  },
+  {
+    "n": "BATH",
+    "t": 1,
+    "w": [
+      "ROOM",
+      "ROBE",
+      "TUB",
+      "WATER",
+      "HOUSE"
+    ]
+  },
+  {
+    "n": "SIDE",
+    "t": 2,
+    "w": [
+      "ROAD",
+      "RING",
+      "SEA",
+      "WATER",
+      "WOOD"
+    ]
+  },
+  {
+    "n": "STAND",
+    "t": 2,
+    "w": [
+      "BAND",
+      "KICK",
+      "GRAND",
+      "NIGHT",
+      "WITH"
+    ]
+  },
+  {
+    "n": "MARK",
+    "t": 4,
+    "w": [
+      "BOOK",
+      "TRADE",
+      "HALL",
+      "DOWN",
+      "UP"
+    ],
+    "bw": [
+      "BOOK",
+      "TRADE",
+      "HALL"
+    ],
+    "aw": [
+      "DOWN",
+      "UP"
+    ]
+  },
+  {
+    "n": "AIR",
+    "t": 1,
+    "w": [
+      "CRAFT",
+      "FIELD",
+      "TIGHT",
+      "LINE",
+      "PORT"
+    ]
+  },
+  {
+    "n": "BALL",
+    "t": 2,
+    "w": [
+      "HAND",
+      "NET",
+      "ODD",
+      "PIN",
+      "SNOW"
+    ]
+  },
+  {
+    "n": "UNDER",
+    "t": 1,
+    "w": [
+      "WEAR",
+      "WORLD",
+      "CURRENT",
+      "WATER",
+      "FOOT"
+    ]
+  },
+  {
+    "n": "POOL",
+    "t": 4,
+    "w": [
+      "CAR",
+      "CESS",
+      "ROCK",
+      "ROOM",
+      "SIDE"
+    ],
+    "bw": [
+      "CAR",
+      "CESS",
+      "ROCK"
+    ],
+    "aw": [
+      "ROOM",
+      "SIDE"
+    ]
+  },
+  {
+    "n": "GROUND",
+    "t": 4,
+    "w": [
+      "ABOVE",
+      "BACK",
+      "FORE",
+      "WORK",
+      "SWELL"
+    ],
+    "bw": [
+      "ABOVE",
+      "BACK",
+      "FORE"
+    ],
+    "aw": [
+      "WORK",
+      "SWELL"
+    ]
+  },
+  {
+    "n": "HAND",
+    "t": 1,
+    "w": [
+      "BAG",
+      "BOOK",
+      "CUFF",
+      "MADE",
+      "RAIL"
+    ]
+  },
+  {
+    "n": "BALL",
+    "t": 2,
+    "w": [
+      "BASKET",
+      "CANNON",
+      "FIRE",
+      "FOOT",
+      "GUM"
+    ]
+  },
+  {
+    "n": "MICRO",
+    "t": 1,
+    "w": [
+      "CHIP",
+      "PHONE",
+      "SCOPE",
+      "WAVE",
+      "FILM"
+    ]
+  },
+  {
+    "n": "NOTE",
+    "t": 2,
+    "w": [
+      "BANK",
+      "END",
+      "KEY",
+      "SIDE",
+      "FOOT"
+    ]
+  },
+  {
+    "n": "HARD",
+    "t": 1,
+    "w": [
+      "BACK",
+      "BOARD",
+      "CORE",
+      "COVER",
+      "WARE"
+    ]
+  },
+  {
+    "n": "WORD",
+    "t": 4,
+    "w": [
+      "CROSS",
+      "FORE",
+      "PASS",
+      "PLAY",
+      "SMITH"
+    ],
+    "bw": [
+      "CROSS",
+      "FORE",
+      "PASS"
+    ],
+    "aw": [
+      "PLAY",
+      "SMITH"
+    ]
+  },
+  {
+    "n": "TIME",
+    "t": 1,
+    "w": [
+      "KEEPER",
+      "PIECE",
+      "SAVING",
+      "TABLE",
+      "LESS"
+    ]
+  },
+  {
+    "n": "MARK",
+    "t": 2,
+    "w": [
+      "BENCH",
+      "BIRTH",
+      "BOOK",
+      "CHECK",
+      "HALL"
+    ]
+  },
+  {
+    "n": "CLOTH",
+    "t": 2,
+    "w": [
+      "FACE",
+      "LOIN",
+      "WASH",
+      "TABLE",
+      "DISH"
+    ]
+  },
+  {
+    "n": "CHECK",
+    "t": 1,
+    "w": [
+      "POINT",
+      "LIST",
+      "MARK",
+      "MATE",
+      "OUT"
+    ]
+  },
+  {
+    "n": "HAND",
+    "t": 4,
+    "w": [
+      "BACK",
+      "FORE",
+      "OFF",
+      "SHAKE",
+      "WRITING"
+    ],
+    "bw": [
+      "BACK",
+      "FORE",
+      "OFF"
+    ],
+    "aw": [
+      "SHAKE",
+      "WRITING"
+    ]
+  },
+  {
+    "n": "GUARD",
+    "t": 2,
+    "w": [
+      "BODY",
+      "LIFE",
+      "MUD",
+      "VAN",
+      "SAFE"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 4,
+    "w": [
+      "BACK",
+      "CAMP",
+      "CROSS",
+      "PLACE",
+      "WORKS"
+    ],
+    "bw": [
+      "BACK",
+      "CAMP",
+      "CROSS"
+    ],
+    "aw": [
+      "PLACE",
+      "WORKS"
+    ]
+  },
+  {
+    "n": "BOOK",
+    "t": 1,
+    "w": [
+      "CASE",
+      "KEEPER",
+      "LET",
+      "SHELF",
+      "WORM"
+    ]
+  },
+  {
+    "n": "POT",
+    "t": 2,
+    "w": [
+      "CRACK",
+      "TEA",
+      "FLOWER",
+      "HONEY",
+      "JACK"
+    ]
+  },
+  {
+    "n": "SCHOOL",
+    "t": 1,
+    "w": [
+      "BOOK",
+      "CHILD",
+      "GIRL",
+      "HOUSE",
+      "MASTER"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 1,
+    "w": [
+      "ARM",
+      "PLACE",
+      "SIDE",
+      "WORK",
+      "BRAND"
+    ]
+  },
+  {
+    "n": "BACK",
+    "t": 1,
+    "w": [
+      "BONE",
+      "DOOR",
+      "DROP",
+      "FIRE",
+      "GROUND"
+    ]
+  },
+  {
+    "n": "NIGHT",
+    "t": 1,
+    "w": [
+      "LIFE",
+      "LIGHT",
+      "MARE",
+      "SHADE",
+      "STAND"
+    ]
+  },
+  {
+    "n": "STONE",
+    "t": 1,
+    "w": [
+      "WALL",
+      "WORK",
+      "MASON",
+      "FISH",
+      "COLD"
+    ]
+  },
+  {
+    "n": "FIELD",
+    "t": 2,
+    "w": [
+      "AIR",
+      "HAY",
+      "MINE",
+      "BATTLE",
+      "CORN"
+    ]
+  },
+  {
+    "n": "RAIN",
+    "t": 1,
+    "w": [
+      "BOW",
+      "COAT",
+      "DROP",
+      "FALL",
+      "FOREST"
+    ]
+  },
+  {
+    "n": "MAIN",
+    "t": 1,
+    "w": [
+      "LAND",
+      "SPRING",
+      "STAY",
+      "STREAM",
+      "FRAME"
+    ]
+  },
+  {
+    "n": "GROUND",
+    "t": 1,
+    "w": [
+      "NUT",
+      "HOG",
+      "KEEPER",
+      "SWELL",
+      "WORK"
+    ]
+  },
+  {
+    "n": "PROOF",
+    "t": 2,
+    "w": [
+      "DAMP",
+      "HEAT",
+      "RUST",
+      "SHOCK",
+      "WATER"
+    ]
+  },
+  {
+    "n": "SUN",
+    "t": 1,
+    "w": [
+      "BEAM",
+      "BURN",
+      "DIAL",
+      "FLOWER",
+      "GLASSES"
+    ]
+  },
+  {
+    "n": "PRESS",
+    "t": 1,
+    "w": [
+      "ROOM",
+      "WORK",
+      "MAN",
+      "MARK",
+      "BOARD"
+    ]
+  },
+  {
+    "n": "HOUSE",
+    "t": 4,
+    "w": [
+      "LIGHT",
+      "FIRE",
+      "TREE",
+      "HOLD",
+      "WORK"
+    ],
+    "bw": [
+      "LIGHT",
+      "FIRE",
+      "TREE"
+    ],
+    "aw": [
+      "HOLD",
+      "WORK"
+    ]
+  },
+  {
+    "n": "SICK",
+    "t": 2,
+    "w": [
+      "AIR",
+      "CAR",
+      "LOVE",
+      "HOME",
+      "SEA"
+    ]
+  },
+  {
+    "n": "WHEEL",
+    "t": 1,
+    "w": [
+      "BARROW",
+      "CHAIR",
+      "HOUSE",
+      "WRIGHT",
+      "BASE"
+    ]
+  },
+  {
+    "n": "WALL",
+    "t": 4,
+    "w": [
+      "DRY",
+      "FIRE",
+      "SEA",
+      "FLOWER",
+      "PAPER"
+    ],
+    "bw": [
+      "DRY",
+      "FIRE",
+      "SEA"
+    ],
+    "aw": [
+      "FLOWER",
+      "PAPER"
+    ]
+  },
+  {
+    "n": "LAND",
+    "t": 2,
+    "w": [
+      "CROP",
+      "DREAM",
+      "FARM",
+      "FORE",
+      "GRASS"
+    ]
+  },
+  {
+    "n": "POINT",
+    "t": 2,
+    "w": [
+      "GUN",
+      "MATCH",
+      "MID",
+      "STAND",
+      "VIEW"
+    ]
+  },
+  {
+    "n": "WARD",
+    "t": 2,
+    "w": [
+      "OUT",
+      "FOR",
+      "IN",
+      "UP",
+      "ON"
+    ]
+  },
+  {
+    "n": "BALL",
+    "t": 4,
+    "w": [
+      "BASKET",
+      "FOOT",
+      "SNOW",
+      "ROOM",
+      "GAME"
+    ],
+    "bw": [
+      "BASKET",
+      "FOOT",
+      "SNOW"
+    ],
+    "aw": [
+      "ROOM",
+      "GAME"
+    ]
+  },
+  {
+    "n": "CAP",
+    "t": 2,
+    "w": [
+      "HUB",
+      "ICE",
+      "KNEE",
+      "NIGHT",
+      "SKULL"
+    ]
+  },
+  {
+    "n": "LINE",
+    "t": 2,
+    "w": [
+      "BASE",
+      "BORDER",
+      "BRANCH",
+      "CLOTHES",
+      "COAST"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 2,
+    "w": [
+      "HELL",
+      "CEASE",
+      "SURE",
+      "WILD",
+      "COAL"
+    ]
+  },
+  {
+    "n": "BOARD",
+    "t": 2,
+    "w": [
+      "CARD",
+      "DART",
+      "KEY",
+      "SCORE",
+      "SKATE"
+    ]
+  },
+  {
+    "n": "SHIP",
+    "t": 2,
+    "w": [
+      "HARD",
+      "OWNER",
+      "PARTNER",
+      "SCHOLAR",
+      "WAR"
+    ]
+  },
+  {
+    "n": "MAKER",
+    "t": 2,
+    "w": [
+      "BOOK",
+      "FILM",
+      "MATCH",
+      "NOISE",
+      "SHOE"
+    ]
+  },
+  {
+    "n": "FOOT",
+    "t": 1,
+    "w": [
+      "NOTE",
+      "PATH",
+      "PRINT",
+      "STEP",
+      "WORK"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 1,
+    "w": [
+      "BRAND",
+      "CRACKER",
+      "HOUSE",
+      "LIGHT",
+      "WOOD"
+    ]
+  },
+  {
+    "n": "FRONT",
+    "t": 2,
+    "w": [
+      "SEA",
+      "WATER",
+      "HOME",
+      "SHOP",
+      "FORE"
+    ]
+  },
+  {
+    "n": "WOOD",
+    "t": 2,
+    "w": [
+      "CORD",
+      "DEAD",
+      "DRIFT",
+      "FIRE",
+      "HARD"
+    ]
+  },
+  {
+    "n": "LIGHT",
+    "t": 2,
+    "w": [
+      "CANDLE",
+      "FIRE",
+      "FLOOD",
+      "FOOT",
+      "MOON"
+    ]
+  },
+  {
+    "n": "POWER",
+    "t": 2,
+    "w": [
+      "AIR",
+      "CANDLE",
+      "FLOWER",
+      "HORSE",
+      "OVER"
+    ]
+  },
+  {
+    "n": "FOOT",
+    "t": 1,
+    "w": [
+      "BALL",
+      "HOLD",
+      "HILL",
+      "REST",
+      "WEAR"
+    ]
+  },
+  {
+    "n": "SNOW",
+    "t": 1,
+    "w": [
+      "FLAKE",
+      "STORM",
+      "DRIFT",
+      "PLOW",
+      "SHOE"
+    ]
+  },
+  {
+    "n": "SIDE",
+    "t": 2,
+    "w": [
+      "BACK",
+      "BLIND",
+      "COURT",
+      "FIRE",
+      "HILL"
+    ]
+  },
+  {
+    "n": "THUNDER",
+    "t": 1,
+    "w": [
+      "BOLT",
+      "CLAP",
+      "CLOUD",
+      "STORM",
+      "STRUCK"
+    ]
+  },
+  {
+    "n": "BUTTER",
+    "t": 1,
+    "w": [
+      "CUP",
+      "FINGERS",
+      "FLY",
+      "MILK",
+      "SCOTCH"
+    ]
+  },
+  {
+    "n": "DAY",
+    "t": 1,
+    "w": [
+      "BREAK",
+      "DREAM",
+      "LIGHT",
+      "TIME",
+      "CARE"
+    ]
+  },
+  {
+    "n": "NEWS",
+    "t": 1,
+    "w": [
+      "PAPER",
+      "PRINT",
+      "ROOM",
+      "STAND",
+      "WORTHY"
+    ]
+  },
+  {
+    "n": "WING",
+    "t": 2,
+    "w": [
+      "LEFT",
+      "RED",
+      "WAX",
+      "FORE",
+      "LAP"
+    ]
+  },
+  {
+    "n": "WATER",
+    "t": 1,
+    "w": [
+      "COLOR",
+      "COURSE",
+      "CRESS",
+      "FALL",
+      "FRONT"
+    ]
+  },
+  {
+    "n": "MARK",
+    "t": 2,
+    "w": [
+      "EAR",
+      "FINGER",
+      "POST",
+      "TRADE",
+      "WATER"
+    ]
+  },
+  {
+    "n": "NIGHT",
+    "t": 1,
+    "w": [
+      "CAP",
+      "CLUB",
+      "FALL",
+      "GOWN",
+      "TIME"
+    ]
+  },
+  {
+    "n": "BLOOD",
+    "t": 1,
+    "w": [
+      "HOUND",
+      "LINE",
+      "SHED",
+      "SHOT",
+      "STREAM"
+    ]
+  },
+  {
+    "n": "STONE",
+    "t": 2,
+    "w": [
+      "SAND",
+      "LIME",
+      "COBBLE",
+      "KEY",
+      "BROWN"
+    ]
+  },
+  {
+    "n": "AFTER",
+    "t": 1,
+    "w": [
+      "GLOW",
+      "LIFE",
+      "MATH",
+      "NOON",
+      "THOUGHT"
+    ]
+  },
+  {
+    "n": "LAND",
+    "t": 1,
+    "w": [
+      "FALL",
+      "FILL",
+      "LADY",
+      "LORD",
+      "MARK"
+    ]
+  },
+  {
+    "n": "WEAR",
+    "t": 2,
+    "w": [
+      "EYE",
+      "NIGHT",
+      "OUT",
+      "SPORTS",
+      "UNDER"
+    ]
+  },
+  {
+    "n": "BOAT",
+    "t": 4,
+    "w": [
+      "FERRY",
+      "LIFE",
+      "MOTOR",
+      "YARD",
+      "HOUSE"
+    ],
+    "bw": [
+      "FERRY",
+      "LIFE",
+      "MOTOR"
+    ],
+    "aw": [
+      "YARD",
+      "HOUSE"
+    ]
+  },
+  {
+    "n": "CARD",
+    "t": 4,
+    "w": [
+      "POST",
+      "SCORE",
+      "BOARD",
+      "HOLDER",
+      "SHARP"
+    ],
+    "bw": [
+      "POST",
+      "SCORE"
+    ],
+    "aw": [
+      "BOARD",
+      "HOLDER",
+      "SHARP"
+    ]
+  },
+  {
+    "n": "OVER",
+    "t": 1,
+    "w": [
+      "JOYED",
+      "LOOK",
+      "NIGHT",
+      "POWER",
+      "SEE"
+    ]
+  },
+  {
+    "n": "MARK",
+    "t": 2,
+    "w": [
+      "BENCH",
+      "BOOK",
+      "HALL",
+      "POST",
+      "LAND"
+    ]
+  },
+  {
+    "n": "FORE",
+    "t": 1,
+    "w": [
+      "ARM",
+      "CAST",
+      "GROUND",
+      "HAND",
+      "HEAD"
+    ]
+  },
+  {
+    "n": "MAN",
+    "t": 2,
+    "w": [
+      "MIDDLE",
+      "SPOKES",
+      "TRIGGER",
+      "WATCH",
+      "WORK"
+    ]
+  },
+  {
+    "n": "SUPER",
+    "t": 1,
+    "w": [
+      "NATURAL",
+      "SONIC",
+      "STAR",
+      "IMPOSE",
+      "CHARGE"
+    ]
+  },
+  {
+    "n": "SPRING",
+    "t": 4,
+    "w": [
+      "WELL",
+      "OFF",
+      "BED",
+      "BOARD",
+      "TIME"
+    ],
+    "bw": [
+      "WELL",
+      "OFF",
+      "BED"
+    ],
+    "aw": [
+      "BOARD",
+      "TIME"
+    ]
+  },
+  {
+    "n": "CROSS",
+    "t": 1,
+    "w": [
+      "BOW",
+      "BREED",
+      "FIRE",
+      "ROADS",
+      "WORD"
+    ]
+  },
+  {
+    "n": "BOOK",
+    "t": 1,
+    "w": [
+      "CASE",
+      "MARK",
+      "SHELF",
+      "SHOP",
+      "WORM"
+    ]
+  },
+  {
+    "n": "ROOM",
+    "t": 2,
+    "w": [
+      "BATH",
+      "BED",
+      "BALL",
+      "CLASS",
+      "COURT"
+    ]
+  },
+  {
+    "n": "BOARD",
+    "t": 4,
+    "w": [
+      "CARD",
+      "DART",
+      "KEY",
+      "ROOM",
+      "WALK"
+    ],
+    "bw": [
+      "CARD",
+      "DART",
+      "KEY"
+    ],
+    "aw": [
+      "ROOM",
+      "WALK"
+    ]
+  },
+  {
+    "n": "OVER",
+    "t": 4,
+    "w": [
+      "LEFT",
+      "ALL",
+      "TURN",
+      "NIGHT",
+      "COAT"
+    ],
+    "bw": [
+      "LEFT",
+      "ALL",
+      "TURN"
+    ],
+    "aw": [
+      "NIGHT",
+      "COAT"
+    ]
+  },
+  {
+    "n": "PINE",
+    "t": 1,
+    "w": [
+      "APPLE",
+      "CONE",
+      "NUT",
+      "LAND",
+      "WOOD"
+    ]
+  },
+  {
+    "n": "SIDE",
+    "t": 4,
+    "w": [
+      "BLIND",
+      "COURT",
+      "FIRE",
+      "CAR",
+      "LONG"
+    ],
+    "bw": [
+      "BLIND",
+      "COURT",
+      "FIRE"
+    ],
+    "aw": [
+      "CAR",
+      "LONG"
+    ]
+  },
+  {
+    "n": "LAND",
+    "t": 4,
+    "w": [
+      "FARM",
+      "GRASS",
+      "MAIN",
+      "MARK",
+      "FILL"
+    ],
+    "bw": [
+      "FARM",
+      "GRASS",
+      "MAIN"
+    ],
+    "aw": [
+      "MARK",
+      "FILL"
+    ]
+  },
+  {
+    "n": "THUMB",
+    "t": 1,
+    "w": [
+      "NAIL",
+      "PRINT",
+      "SCREW",
+      "TACK",
+      "HOLE"
+    ]
+  },
+  {
+    "n": "WORK",
+    "t": 2,
+    "w": [
+      "FIELD",
+      "COURSE",
+      "LACE",
+      "TEAM",
+      "CLOCK"
+    ]
+  },
+  {
+    "n": "BOOK",
+    "t": 1,
+    "w": [
+      "MARK",
+      "SELLER",
+      "STORE",
+      "END",
+      "CLUB"
+    ]
+  },
+  {
+    "n": "MAKER",
+    "t": 2,
+    "w": [
+      "BOOK",
+      "FILM",
+      "MATCH",
+      "PEACE",
+      "PLAY"
+    ]
+  },
+  {
+    "n": "MAKER",
+    "t": 2,
+    "w": [
+      "SHOE",
+      "TROUBLE",
+      "WATCH",
+      "CLOCK",
+      "MONEY"
+    ]
+  },
+  {
+    "n": "LOCK",
+    "t": 1,
+    "w": [
+      "DOWN",
+      "OUT",
+      "SMITH",
+      "UP",
+      "JAW"
+    ]
+  },
+  {
+    "n": "SHOW",
+    "t": 2,
+    "w": [
+      "AIR",
+      "FLOOR",
+      "SIDE",
+      "SLIDE",
+      "ROAD"
+    ]
+  },
+  {
+    "n": "WORK",
+    "t": 4,
+    "w": [
+      "FRAME",
+      "TEAM",
+      "HOME",
+      "OUT",
+      "SHOP"
+    ],
+    "bw": [
+      "FRAME",
+      "TEAM",
+      "HOME"
+    ],
+    "aw": [
+      "OUT",
+      "SHOP"
+    ]
+  },
+  {
+    "n": "MATCH",
+    "t": 1,
+    "w": [
+      "BOX",
+      "MAKER",
+      "PLAY",
+      "STICK",
+      "LESS"
+    ]
+  },
+  {
+    "n": "BONE",
+    "t": 2,
+    "w": [
+      "BACK",
+      "FISH",
+      "JAW",
+      "WISH",
+      "HERRING"
+    ]
+  },
+  {
+    "n": "BREAKER",
+    "t": 2,
+    "w": [
+      "GROUND",
+      "ICE",
+      "LAW",
+      "WIND",
+      "RECORD"
+    ]
+  },
+  {
+    "n": "FIELD",
+    "t": 2,
+    "w": [
+      "CORN",
+      "MINE",
+      "OIL",
+      "OUT",
+      "AIR"
+    ]
+  },
+  {
+    "n": "OVER",
+    "t": 1,
+    "w": [
+      "RULE",
+      "SHADOW",
+      "SHOOT",
+      "SLEEP",
+      "TURN"
+    ]
+  },
+  {
+    "n": "SUN",
+    "t": 1,
+    "w": [
+      "BURN",
+      "FLOWER",
+      "GLASSES",
+      "LIGHT",
+      "RISE"
+    ]
+  },
+  {
+    "n": "SHIP",
+    "t": 1,
+    "w": [
+      "MATE",
+      "SHAPE",
+      "WRECK",
+      "YARD",
+      "BUILDER"
+    ]
+  },
+  {
+    "n": "GROUND",
+    "t": 1,
+    "w": [
+      "SHEET",
+      "KEEPER",
+      "HOG",
+      "SWELL",
+      "WATER"
+    ]
+  },
+  {
+    "n": "BALL",
+    "t": 2,
+    "w": [
+      "BASE",
+      "HIGH",
+      "LOW",
+      "SOFT",
+      "VOLLEY"
+    ]
+  },
+  {
+    "n": "HIGH",
+    "t": 1,
+    "w": [
+      "CHAIR",
+      "LANDS",
+      "LIGHT",
+      "RISE",
+      "ROAD"
+    ]
+  },
+  {
+    "n": "LINE",
+    "t": 2,
+    "w": [
+      "AIR",
+      "BASE",
+      "BRANCH",
+      "COAST",
+      "GUIDE"
+    ]
+  },
+  {
+    "n": "HOME",
+    "t": 1,
+    "w": [
+      "LAND",
+      "MADE",
+      "SICK",
+      "STEAD",
+      "TOWN"
+    ]
+  },
+  {
+    "n": "LIFE",
+    "t": 1,
+    "w": [
+      "BLOOD",
+      "BOAT",
+      "GUARD",
+      "LINE",
+      "LONG"
+    ]
+  },
+  {
+    "n": "WORK",
+    "t": 2,
+    "w": [
+      "EARTH",
+      "IRON",
+      "METAL",
+      "STONE",
+      "WOOD"
+    ]
+  },
+  {
+    "n": "STAR",
+    "t": 1,
+    "w": [
+      "BOARD",
+      "FISH",
+      "GAZER",
+      "LIGHT",
+      "SHIP"
+    ]
+  },
+  {
+    "n": "PLATE",
+    "t": 2,
+    "w": [
+      "BREAST",
+      "DOOR",
+      "HOME",
+      "NAME",
+      "NUMBER"
+    ]
+  },
+  {
+    "n": "TURN",
+    "t": 4,
+    "w": [
+      "OVER",
+      "UP",
+      "DOWN",
+      "COAT",
+      "OUT"
+    ],
+    "bw": [
+      "OVER",
+      "UP",
+      "DOWN"
+    ],
+    "aw": [
+      "COAT",
+      "OUT"
+    ]
+  },
+  {
+    "n": "HORSE",
+    "t": 1,
+    "w": [
+      "BACK",
+      "FLY",
+      "MAN",
+      "PLAY",
+      "SHOE"
+    ]
+  },
+  {
+    "n": "LONG",
+    "t": 1,
+    "w": [
+      "BOW",
+      "HOUSE",
+      "SHORE",
+      "HORN",
+      "SHIP"
+    ]
+  },
+  {
+    "n": "WOMAN",
+    "t": 2,
+    "w": [
+      "CRAFTS",
+      "GENTLE",
+      "HORSE",
+      "POLICE",
+      "SPOKES"
+    ]
+  },
+  {
+    "n": "GRAND",
+    "t": 1,
+    "w": [
+      "CHILD",
+      "FATHER",
+      "MOTHER",
+      "STAND",
+      "SON"
+    ]
+  },
+  {
+    "n": "DAY",
+    "t": 2,
+    "w": [
+      "BIRTH",
+      "MID",
+      "WEEK",
+      "WORK",
+      "EVERY"
+    ]
+  },
+  {
+    "n": "NIGHT",
+    "t": 4,
+    "w": [
+      "OVER",
+      "FORT",
+      "MID",
+      "FALL",
+      "MARE"
+    ],
+    "bw": [
+      "OVER",
+      "FORT",
+      "MID"
+    ],
+    "aw": [
+      "FALL",
+      "MARE"
+    ]
+  },
+  {
+    "n": "HEAD",
+    "t": 1,
+    "w": [
+      "ACHE",
+      "BAND",
+      "FIRST",
+      "LIGHT",
+      "PHONES"
+    ]
+  },
+  {
+    "n": "LIGHT",
+    "t": 2,
+    "w": [
+      "LIME",
+      "SEARCH",
+      "SPOT",
+      "STAR",
+      "TORCH"
+    ]
+  },
+  {
+    "n": "STORM",
+    "t": 4,
+    "w": [
+      "BRAIN",
+      "HAIL",
+      "SNOW",
+      "PROOF",
+      "CLOUD"
+    ],
+    "bw": [
+      "BRAIN",
+      "HAIL",
+      "SNOW"
+    ],
+    "aw": [
+      "PROOF",
+      "CLOUD"
+    ]
+  },
+  {
+    "n": "SUGAR",
+    "t": 1,
+    "w": [
+      "CANE",
+      "COAT",
+      "LOAF",
+      "PLUM",
+      "SNAP"
+    ]
+  },
+  {
+    "n": "CASE",
+    "t": 2,
+    "w": [
+      "SUIT",
+      "BOOK",
+      "BRIEF",
+      "SHOW",
+      "LOWER"
+    ]
+  },
+  {
+    "n": "BODY",
+    "t": 1,
+    "w": [
+      "GUARD",
+      "WORK",
+      "BUILDER",
+      "BOARD",
+      "SUIT"
+    ]
+  },
+  {
+    "n": "WIND",
+    "t": 1,
+    "w": [
+      "BREAK",
+      "FALL",
+      "MILL",
+      "PIPE",
+      "SHIELD"
+    ]
+  },
+  {
+    "n": "TURN",
+    "t": 2,
+    "w": [
+      "ABOUT",
+      "UP",
+      "DOWN",
+      "OUT",
+      "OVER"
+    ]
+  },
+  {
+    "n": "GUN",
+    "t": 1,
+    "w": [
+      "FIRE",
+      "MAN",
+      "SHOT",
+      "SMITH",
+      "POWDER"
+    ]
+  },
+  {
+    "n": "HOUSE",
+    "t": 2,
+    "w": [
+      "COURT",
+      "GREEN",
+      "GATE",
+      "POWER",
+      "STORE"
+    ]
+  },
+  {
+    "n": "UNDER",
+    "t": 1,
+    "w": [
+      "COVER",
+      "CURRENT",
+      "FOOT",
+      "GROUND",
+      "LINE"
+    ]
+  },
+  {
+    "n": "WORK",
+    "t": 2,
+    "w": [
+      "FRAME",
+      "GROUND",
+      "GUESS",
+      "NET",
+      "PATCH"
+    ]
+  },
+  {
+    "n": "MOON",
+    "t": 1,
+    "w": [
+      "BEAM",
+      "LIGHT",
+      "RISE",
+      "SHINE",
+      "STONE"
+    ]
+  },
+  {
+    "n": "FLASH",
+    "t": 1,
+    "w": [
+      "BACK",
+      "CARD",
+      "LIGHT",
+      "MOB",
+      "POINT"
+    ]
+  },
+  {
+    "n": "EAR",
+    "t": 1,
+    "w": [
+      "DRUM",
+      "RING",
+      "WAX",
+      "ACHE",
+      "MARK"
+    ]
+  },
+  {
+    "n": "STONE",
+    "t": 4,
+    "w": [
+      "SAND",
+      "LIME",
+      "KEY",
+      "WALL",
+      "MASON"
+    ],
+    "bw": [
+      "SAND",
+      "LIME",
+      "KEY"
+    ],
+    "aw": [
+      "WALL",
+      "MASON"
+    ]
+  },
+  {
+    "n": "BOARD",
+    "t": 2,
+    "w": [
+      "NOTICE",
+      "OVER",
+      "PASTE",
+      "SPRING",
+      "SURF"
+    ]
+  },
+  {
+    "n": "NIGHT",
+    "t": 4,
+    "w": [
+      "GOOD",
+      "FORT",
+      "OVER",
+      "CAP",
+      "FALL"
+    ],
+    "bw": [
+      "GOOD",
+      "FORT",
+      "OVER"
+    ],
+    "aw": [
+      "CAP",
+      "FALL"
+    ]
+  },
+  {
+    "n": "FIRE",
+    "t": 2,
+    "w": [
+      "BACK",
+      "BRUSH",
+      "CAMP",
+      "CROSS",
+      "GUN"
+    ]
+  },
+  {
+    "n": "WORD",
+    "t": 2,
+    "w": [
+      "CODE",
+      "CROSS",
+      "FORE",
+      "GUIDE",
+      "KEY"
+    ]
+  },
+  {
+    "n": "WATCH",
+    "t": 1,
+    "w": [
+      "DOG",
+      "MAN",
+      "WORD",
+      "TOWER",
+      "BAND"
+    ]
+  },
+  {
+    "n": "COAL",
+    "t": 1,
+    "w": [
+      "FIELD",
+      "MINE",
+      "PIT",
+      "FACE",
+      "YARD"
+    ]
+  },
+  {
+    "n": "NET",
+    "t": 2,
+    "w": [
+      "FISH",
+      "HAIR",
+      "INTER",
+      "DRAG",
+      "GILL"
+    ]
+  },
+  {
+    "n": "WATER",
+    "t": 4,
+    "w": [
+      "BACK",
+      "FIRE",
+      "RAIN",
+      "FALL",
+      "MARK"
+    ],
+    "bw": [
+      "BACK",
+      "FIRE",
+      "RAIN"
+    ],
+    "aw": [
+      "FALL",
+      "MARK"
+    ]
+  },
+  {
+    "n": "SNOW",
+    "t": 1,
+    "w": [
+      "BALL",
+      "BOARD",
+      "FALL",
+      "FLAKE",
+      "MAN"
+    ]
+  },
+  {
+    "n": "PIECE",
+    "t": 2,
+    "w": [
+      "CENTER",
+      "EAR",
+      "HAIR",
+      "HEAD",
+      "MASTER"
+    ]
+  },
+  {
+    "n": "PAPER",
+    "t": 1,
+    "w": [
+      "BACK",
+      "BOARD",
+      "BOY",
+      "CLIP",
+      "WORK"
+    ]
+  },
+  {
+    "n": "HONEY",
+    "t": 1,
+    "w": [
+      "BEE",
+      "COMB",
+      "DEW",
+      "MOON",
+      "POT"
+    ]
+  },
+  {
+    "n": "FIELD",
+    "t": 2,
+    "w": [
+      "COAL",
+      "CORN",
+      "MINE",
+      "OIL",
+      "HAY"
+    ]
+  },
+  {
+    "n": "LIGHT",
+    "t": 2,
+    "w": [
+      "HEAD",
+      "FLOOD",
+      "NIGHT",
+      "TRAFFIC",
+      "BACK"
+    ]
+  },
+  {
+    "n": "WATER",
+    "t": 4,
+    "w": [
+      "RAIN",
+      "STORM",
+      "BLACK",
+      "FALL",
+      "PROOF"
+    ],
+    "bw": [
+      "RAIN",
+      "STORM",
+      "BLACK"
+    ],
+    "aw": [
+      "FALL",
+      "PROOF"
+    ]
+  },
+  {
+    "n": "HOUSE",
+    "t": 2,
+    "w": [
+      "LIGHT",
+      "FIRE",
+      "ROAD",
+      "TREE",
+      "POWER"
+    ]
+  },
+  {
+    "n": "SHORT",
+    "t": 1,
+    "w": [
+      "CAKE",
+      "CHANGE",
+      "COMING",
+      "CUT",
+      "FALL"
+    ]
+  },
+  {
+    "n": "SIDE",
+    "t": 1,
+    "w": [
+      "BOARD",
+      "BURNS",
+      "CAR",
+      "LINE",
+      "LONG"
+    ]
+  },
+  {
+    "n": "CLOUD",
+    "t": 4,
+    "w": [
+      "THUNDER",
+      "BURST",
+      "LESS",
+      "BANK",
+      "SCAPE"
+    ],
+    "bw": [
+      "THUNDER"
+    ],
+    "aw": [
+      "BURST",
+      "LESS",
+      "BANK",
+      "SCAPE"
+    ]
+  },
+  {
+    "n": "BELL",
+    "t": 2,
+    "w": [
+      "COW",
+      "DOOR",
+      "DUMB",
+      "HAND",
+      "BLUE"
+    ]
+  },
+  {
+    "n": "LINE",
+    "t": 2,
+    "w": [
+      "COAST",
+      "DEAD",
+      "GUIDE",
+      "BORDER",
+      "TIME"
+    ]
+  },
+  {
+    "n": "BRAIN",
+    "t": 1,
+    "w": [
+      "STORM",
+      "WASH",
+      "WAVE",
+      "CHILD",
+      "POWER"
+    ]
+  },
+  {
+    "n": "BLACK",
+    "t": 1,
+    "w": [
+      "BERRY",
+      "BIRD",
+      "BOARD",
+      "OUT",
+      "SMITH"
+    ]
+  },
+  {
+    "n": "WORK",
+    "t": 1,
+    "w": [
+      "BENCH",
+      "BOOK",
+      "DAY",
+      "FORCE",
+      "HORSE"
+    ]
+  },
+  {
+    "n": "CLOCK",
+    "t": 1,
+    "w": [
+      "FACE",
+      "MAKER",
+      "TOWER",
+      "WISE",
+      "WORK"
+    ]
+  },
+  {
+    "n": "LAND",
+    "t": 2,
+    "w": [
+      "FARM",
+      "GRASS",
+      "HOME",
+      "MAIN",
+      "OVER"
+    ]
+  },
+  {
+    "n": "KEEPER",
+    "t": 2,
+    "w": [
+      "BEE",
+      "BOOK",
+      "GAME",
+      "GATE",
+      "GOAL"
+    ]
+  },
+  {
+    "n": "LOCK",
+    "t": 4,
+    "w": [
+      "DEAD",
+      "GRID",
+      "PAD",
+      "DOWN",
+      "OUT"
+    ],
+    "bw": [
+      "DEAD",
+      "GRID",
+      "PAD"
+    ],
+    "aw": [
+      "DOWN",
+      "OUT"
+    ]
+  },
+  {
+    "n": "PROOF",
+    "t": 2,
+    "w": [
+      "BOMB",
+      "BULLET",
+      "FIRE",
+      "FOOL",
+      "SOUND"
+    ]
+  },
+  {
+    "n": "HEAD",
+    "t": 1,
+    "w": [
+      "ACHE",
+      "BAND",
+      "BOARD",
+      "COUNT",
+      "FIRST"
+    ]
+  },
+  {
+    "n": "HOT",
+    "t": 1,
+    "w": [
+      "DOG",
+      "HOUSE",
+      "LINE",
+      "PLATE",
+      "SHOT"
+    ]
+  },
+  {
+    "n": "HOUSE",
+    "t": 1,
+    "w": [
+      "BOAT",
+      "BOUND",
+      "COAT",
+      "FLY",
+      "HOLD"
+    ]
+  },
+  {
+    "n": "LIGHT",
+    "t": 2,
+    "w": [
+      "CANDLE",
+      "DAY",
+      "FLASH",
+      "MOON",
+      "SUN"
+    ]
+  },
+  {
+    "n": "SHIP",
+    "t": 4,
+    "w": [
+      "AIR",
+      "BATTLE",
+      "FLAG",
+      "YARD",
+      "MATE"
+    ],
+    "bw": [
+      "AIR",
+      "BATTLE",
+      "FLAG"
+    ],
+    "aw": [
+      "YARD",
+      "MATE"
+    ]
+  },
+  {
+    "n": "PROOF",
+    "t": 2,
+    "w": [
+      "BULLET",
+      "FOOL",
+      "WATER",
+      "WEATHER",
+      "FIRE"
+    ]
+  },
+  {
+    "n": "LOCK",
+    "t": 2,
+    "w": [
+      "DEAD",
+      "GRID",
+      "HEAD",
+      "PAD",
+      "ROW"
+    ]
+  },
+  {
+    "n": "TRAP",
+    "t": 4,
+    "w": [
+      "DEATH",
+      "MOUSE",
+      "SAND",
+      "DOOR",
+      "SPEED"
+    ],
+    "bw": [
+      "DEATH",
+      "MOUSE",
+      "SAND",
+      "SPEED"
+    ],
+    "aw": [
+      "DOOR"
+    ]
+  },
+  {
+    "n": "MATE",
+    "t": 2,
+    "w": [
+      "CHECK",
+      "CLASS",
+      "PLAY",
+      "ROOM",
+      "TEAM"
+    ]
+  },
+  {
+    "n": "BRUSH",
+    "t": 4,
+    "w": [
+      "AIR",
+      "HAIR",
+      "PAINT",
+      "FIRE",
+      "WOOD"
+    ],
+    "bw": [
+      "AIR",
+      "HAIR",
+      "PAINT"
+    ],
+    "aw": [
+      "FIRE",
+      "WOOD"
+    ]
+  },
+  {
+    "n": "SMITH",
+    "t": 2,
+    "w": [
+      "BLACK",
+      "GOLD",
+      "GUN",
+      "LOCK",
+      "SILVER"
+    ]
+  },
+  {
+    "n": "HORN",
+    "t": 2,
+    "w": [
+      "BIG",
+      "BULL",
+      "FOG",
+      "GREEN",
+      "LONG"
+    ]
+  },
+  {
+    "n": "SHELL",
+    "t": 4,
+    "w": [
+      "EGG",
+      "NUT",
+      "BOMB",
+      "FISH",
+      "FIRE"
+    ],
+    "bw": [
+      "EGG",
+      "NUT",
+      "BOMB"
+    ],
+    "aw": [
+      "FISH",
+      "FIRE"
+    ]
+  },
+  {
+    "n": "STRAW",
+    "t": 1,
+    "w": [
+      "BERRY",
+      "BOARD",
+      "HAT",
+      "MAN",
+      "FLOWER"
+    ]
+  },
+  {
+    "n": "SKIN",
+    "t": 2,
+    "w": [
+      "BUCK",
+      "DEER",
+      "GOAT",
+      "PIG",
+      "SHEEP"
+    ]
+  },
+  {
+    "n": "STRING",
+    "t": 2,
+    "w": [
+      "BOW",
+      "DRAW",
+      "HAM",
+      "HEART",
+      "SHOE"
+    ]
+  },
+  {
+    "n": "JACK",
+    "t": 2,
+    "w": [
+      "BLACK",
+      "CAR",
+      "FLAP",
+      "LUMBER",
+      "HI"
+    ]
+  },
+  {
+    "n": "PAPER",
+    "t": 4,
+    "w": [
+      "NEWS",
+      "SAND",
+      "WALL",
+      "BACK",
+      "WEIGHT"
+    ],
+    "bw": [
+      "NEWS",
+      "SAND",
+      "WALL"
+    ],
+    "aw": [
+      "BACK",
+      "WEIGHT"
+    ]
+  },
+  {
+    "n": "HILL",
+    "t": 2,
+    "w": [
+      "ANT",
+      "DOWN",
+      "FOOT",
+      "MOLE",
+      "UP"
+    ]
+  },
+  {
+    "n": "FISH",
+    "t": 2,
+    "w": [
+      "CAT",
+      "GOLD",
+      "JELLY",
+      "STAR",
+      "SWORD"
+    ]
+  },
+  {
+    "n": "STOCK",
+    "t": 4,
+    "w": [
+      "GUN",
+      "LIVE",
+      "BLOOD",
+      "PILE",
+      "YARD"
+    ],
+    "bw": [
+      "GUN",
+      "LIVE",
+      "BLOOD"
+    ],
+    "aw": [
+      "PILE",
+      "YARD"
+    ]
+  },
+  {
+    "n": "WORM",
+    "t": 2,
+    "w": [
+      "BOOK",
+      "EARTH",
+      "GLOW",
+      "INCH",
+      "SILK"
+    ]
+  },
+  {
+    "n": "DROP",
+    "t": 2,
+    "w": [
+      "AIR",
+      "BACK",
+      "DEW",
+      "RAIN",
+      "TEAR"
+    ]
+  },
+  {
+    "n": "CREAM",
+    "t": 4,
+    "w": [
+      "ICE",
+      "SOUR",
+      "SUN",
+      "CHEESE",
+      "PUFF"
+    ],
+    "bw": [
+      "ICE",
+      "SOUR",
+      "SUN"
+    ],
+    "aw": [
+      "CHEESE",
+      "PUFF"
+    ]
+  },
+  {
+    "n": "HOLE",
+    "t": 2,
+    "w": [
+      "ARM",
+      "FOX",
+      "KEY",
+      "MAN",
+      "POT"
+    ]
+  },
+  {
+    "n": "TOWN",
+    "t": 4,
+    "w": [
+      "DOWN",
+      "HOME",
+      "MID",
+      "SHIP",
+      "FOLK"
+    ],
+    "bw": [
+      "DOWN",
+      "HOME",
+      "MID"
+    ],
+    "aw": [
+      "SHIP",
+      "FOLK"
+    ]
+  },
+  {
+    "n": "GAME",
+    "t": 4,
+    "w": [
+      "BALL",
+      "VIDEO",
+      "WAR",
+      "BOARD",
+      "PLAN"
+    ],
+    "bw": [
+      "BALL",
+      "VIDEO",
+      "WAR"
+    ],
+    "aw": [
+      "BOARD",
+      "PLAN"
+    ]
+  },
+  {
+    "n": "CARE",
+    "t": 4,
+    "w": [
+      "DAY",
+      "HEALTH",
+      "CHILD",
+      "FREE",
+      "TAKER"
+    ],
+    "bw": [
+      "DAY",
+      "HEALTH",
+      "CHILD"
+    ],
+    "aw": [
+      "FREE",
+      "TAKER"
+    ]
+  },
+  {
+    "n": "PEN",
+    "t": 4,
+    "w": [
+      "BULL",
+      "PLAY",
+      "KNIFE",
+      "NAME",
+      "PAL"
+    ],
+    "bw": [
+      "BULL",
+      "PLAY"
+    ],
+    "aw": [
+      "KNIFE",
+      "NAME",
+      "PAL"
+    ]
+  },
+  {
+    "n": "TAIL",
+    "t": 4,
+    "w": [
+      "COCK",
+      "PONY",
+      "RAT",
+      "COAT",
+      "GATE"
+    ],
+    "bw": [
+      "COCK",
+      "PONY",
+      "RAT"
+    ],
+    "aw": [
+      "COAT",
+      "GATE"
+    ]
+  },
+  {
+    "n": "TREE",
+    "t": 4,
+    "w": [
+      "PALM",
+      "PLUM",
+      "PINE",
+      "HOUSE",
+      "TOP"
+    ],
+    "bw": [
+      "PALM",
+      "PLUM",
+      "PINE"
+    ],
+    "aw": [
+      "HOUSE",
+      "TOP"
+    ]
+  },
+  {
+    "n": "SHOP",
+    "t": 4,
+    "w": [
+      "BOOK",
+      "WORK",
+      "PET",
+      "KEEPER",
+      "FLOOR"
+    ],
+    "bw": [
+      "BOOK",
+      "WORK",
+      "PET"
+    ],
+    "aw": [
+      "KEEPER",
+      "FLOOR"
+    ]
+  },
+  {
+    "n": "PLUG",
+    "t": 2,
+    "w": [
+      "EAR",
+      "FIRE",
+      "SPARK",
+      "DRAIN",
+      "HAIR"
+    ]
+  },
+  {
+    "n": "BAG",
+    "t": 2,
+    "w": [
+      "SAND",
+      "HAND",
+      "BEAN",
+      "AIR",
+      "WIND"
+    ]
+  },
+  {
+    "n": "DRIVER",
+    "t": 2,
+    "w": [
+      "PILE",
+      "SLAVE",
+      "TAXI",
+      "BUS",
+      "SCREW"
+    ]
+  },
+  {
+    "n": "BANK",
+    "t": 4,
+    "w": [
+      "RIVER",
+      "SNOW",
+      "MUD",
+      "NOTE",
+      "ROLL"
+    ],
+    "bw": [
+      "RIVER",
+      "SNOW",
+      "MUD"
+    ],
+    "aw": [
+      "NOTE",
+      "ROLL"
+    ]
+  },
+  {
+    "n": "CHAIN",
+    "t": 4,
+    "w": [
+      "BALL",
+      "KEY",
+      "DAISY",
+      "LINK",
+      "MAIL"
+    ],
+    "bw": [
+      "BALL",
+      "KEY",
+      "DAISY"
+    ],
+    "aw": [
+      "LINK",
+      "MAIL"
+    ]
+  },
+  {
+    "n": "PIT",
+    "t": 4,
+    "w": [
+      "SAND",
+      "FIRE",
+      "COCK",
+      "FALL",
+      "ARM"
+    ],
+    "bw": [
+      "SAND",
+      "FIRE",
+      "COCK",
+      "ARM"
+    ],
+    "aw": [
+      "FALL"
+    ]
+  },
+  {
+    "n": "SPIN",
+    "t": 4,
+    "w": [
+      "TAIL",
+      "TOP",
+      "OFF",
+      "DOCTOR",
+      "BACK"
+    ],
+    "bw": [
+      "TAIL",
+      "TOP",
+      "BACK"
+    ],
+    "aw": [
+      "OFF",
+      "DOCTOR"
+    ]
+  },
+  {
+    "n": "OAK",
+    "t": 1,
+    "w": [
+      "LAND",
+      "WOOD",
+      "TREE",
+      "MOSS",
+      "LEAF"
+    ]
+  },
+  {
+    "n": "GOAT",
+    "t": 1,
+    "w": [
+      "SKIN",
+      "HERD",
+      "BEARD",
+      "FISH",
+      "SUCKER"
+    ]
+  },
+  {
+    "n": "NET",
+    "t": 4,
+    "w": [
+      "FISH",
+      "HAIR",
+      "DRAG",
+      "BALL",
+      "WORK"
+    ],
+    "bw": [
+      "FISH",
+      "HAIR",
+      "DRAG"
+    ],
+    "aw": [
+      "BALL",
+      "WORK"
+    ]
+  },
+  {
+    "n": "PIG",
+    "t": 4,
+    "w": [
+      "GUINEA",
+      "SKIN",
+      "TAIL",
+      "PEN",
+      "IRON"
+    ],
+    "bw": [
+      "GUINEA"
+    ],
+    "aw": [
+      "SKIN",
+      "TAIL",
+      "PEN",
+      "IRON"
+    ]
+  },
+  {
+    "n": "DUST",
+    "t": 4,
+    "w": [
+      "GOLD",
+      "SAW",
+      "STAR",
+      "BIN",
+      "PAN"
+    ],
+    "bw": [
+      "GOLD",
+      "SAW",
+      "STAR"
+    ],
+    "aw": [
+      "BIN",
+      "PAN"
+    ]
+  },
+  {
+    "n": "PLAY",
+    "t": 4,
+    "w": [
+      "GUN",
+      "HORSE",
+      "SWORD",
+      "GROUND",
+      "MATE"
+    ],
+    "bw": [
+      "GUN",
+      "HORSE",
+      "SWORD"
+    ],
+    "aw": [
+      "GROUND",
+      "MATE"
+    ]
+  }
+]

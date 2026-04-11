@@ -1,24 +1,18 @@
-//
-//  ContentView.swift
-//  QWIXEN
-//
-//  Created by Monkey on 4/7/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+    @EnvironmentObject var state: GameState
 
-#Preview {
-    ContentView()
+    var body: some View {
+        ZStack {
+            if state.showTitleScreen {
+                TitleScreen()
+                    .transition(.opacity)
+            } else {
+                MainGameView()
+                    .transition(.opacity)
+            }
+        }
+        .animation(.easeInOut(duration: 0.3), value: state.showTitleScreen)
+    }
 }

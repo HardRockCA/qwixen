@@ -1,0 +1,817 @@
+[
+  {
+    "w": "WON",
+    "d1": "Took first place in a race",
+    "d2": "At this very moment"
+  },
+  {
+    "w": "FLOG",
+    "d1": "Beat or whip harshly",
+    "d2": "A sport with clubs on grass"
+  },
+  {
+    "w": "EEL",
+    "d1": "A slippery water snake",
+    "d2": "Sheltered from the wind"
+  },
+  {
+    "w": "SNOOPS",
+    "d1": "Nosy people who pry",
+    "d2": "Utensils for eating soup"
+  },
+  {
+    "w": "PANS",
+    "d1": "Shallow cooking vessels used on a stove",
+    "d2": "To take a quick photograph"
+  },
+  {
+    "w": "SLEEK",
+    "d1": "Smooth and streamlined",
+    "d2": "Ship's bottom backbone parts"
+  },
+  {
+    "w": "FLOW",
+    "d1": "To move freely and smoothly like water",
+    "d2": "A wild predatory animal that hunts in packs"
+  },
+  {
+    "w": "SPIN",
+    "d1": "Rotate very quickly",
+    "d2": "Small sharp frosty bites"
+  },
+  {
+    "w": "GUT",
+    "d1": "Your stomach or intestine",
+    "d2": "Pull with great effort"
+  },
+  {
+    "w": "BAT",
+    "d1": "Hit a baseball with this",
+    "d2": "A bar bill or browser label"
+  },
+  {
+    "w": "LOOT",
+    "d1": "Stolen goods or plundered treasure",
+    "d2": "A handy implement used for a job"
+  },
+  {
+    "w": "STOP",
+    "d1": "To cease or bring something to a complete end",
+    "d2": "Cooking vessels used on a stove"
+  },
+  {
+    "w": "PAN",
+    "d1": "Fry eggs in this skillet",
+    "d2": "A brief afternoon rest"
+  },
+  {
+    "w": "STAB",
+    "d1": "To pierce violently with a sharp pointed blade",
+    "d2": "Wooden clubs used to hit a ball in sport"
+  },
+  {
+    "w": "DESSERTS",
+    "d1": "Sweet courses eaten at the very end of a meal",
+    "d2": "Feeling extreme pressure, tension and anxiety"
+  },
+  {
+    "w": "MOOR",
+    "d1": "Open wild uncultivated land covered in heather",
+    "d2": "An enclosed space inside a building"
+  },
+  {
+    "w": "KNOB",
+    "d1": "A round door handle",
+    "d2": "A hard sudden head hit"
+  },
+  {
+    "w": "STROP",
+    "d1": "A leather blade sharpener",
+    "d2": "Harbor cities for ships"
+  },
+  {
+    "w": "BUNS",
+    "d1": "Hamburger bread rolls",
+    "d2": "Deliberately cold-shoulder"
+  },
+  {
+    "w": "SPIT",
+    "d1": "Eject from your mouth",
+    "d2": "Helpful bits of advice"
+  },
+  {
+    "w": "MINED",
+    "d1": "Extracted minerals or resources from the earth",
+    "d2": "Strong, durable cotton fabric used for jeans"
+  },
+  {
+    "w": "SMART",
+    "d1": "Clever, sharp and quick-witted",
+    "d2": "Rail vehicles that carry passengers through city streets"
+  },
+  {
+    "w": "TIP",
+    "d1": "Gratuity for good service",
+    "d2": "A deep hole in the ground"
+  },
+  {
+    "w": "BUD",
+    "d1": "A flower before it opens",
+    "d2": "Voice over a foreign film"
+  },
+  {
+    "w": "SNOT",
+    "d1": "Unpleasant nasal mucus",
+    "d2": "Huge amounts of weight"
+  },
+  {
+    "w": "EVIL",
+    "d1": "Profoundly wicked, cruel and morally corrupt",
+    "d2": "To exist — to be alive"
+  },
+  {
+    "w": "NIT",
+    "d1": "A tiny louse egg",
+    "d2": "A metal food container"
+  },
+  {
+    "w": "FIRES",
+    "d1": "Terminates from a job",
+    "d2": "A small tail on a letter"
+  },
+  {
+    "w": "BAG",
+    "d1": "Carry groceries in this",
+    "d2": "Chat or talk too much"
+  },
+  {
+    "w": "AVID",
+    "d1": "Extremely eager and keen",
+    "d2": "A glamorous opera singer"
+  },
+  {
+    "w": "ABUT",
+    "d1": "Border directly against",
+    "d2": "A brass musical instrument"
+  },
+  {
+    "w": "POT",
+    "d1": "Cook soup in this vessel",
+    "d2": "The very highest point"
+  },
+  {
+    "w": "KEEL",
+    "d1": "A ship's bottom backbone",
+    "d2": "A vegetable like an onion"
+  },
+  {
+    "w": "TUB",
+    "d1": "Soak in a warm bath",
+    "d2": "A word meaning however"
+  },
+  {
+    "w": "TAPS",
+    "d1": "Faucets or light knocks",
+    "d2": "A minor petty argument"
+  },
+  {
+    "w": "MAPS",
+    "d1": "Flat diagrams showing geographical areas and roads",
+    "d2": "Unwanted bulk electronic mail"
+  },
+  {
+    "w": "SLEEP",
+    "d1": "The natural nightly resting state of the body",
+    "d2": "The thin outer skins removed from fruit"
+  },
+  {
+    "w": "NET",
+    "d1": "Catch butterflies with this",
+    "d2": "The number after nine"
+  },
+  {
+    "w": "PLUG",
+    "d1": "A device inserted to block or connect something",
+    "d2": "To swallow hastily in large mouthfuls"
+  },
+  {
+    "w": "EMIT",
+    "d1": "To send out light, heat or sound",
+    "d2": "The measured passing of seconds, minutes and hours"
+  },
+  {
+    "w": "NIP",
+    "d1": "A small frosty bite",
+    "d2": "Fasten fabric with this"
+  },
+  {
+    "w": "LEVER",
+    "d1": "A rigid bar used to lift or move heavy objects",
+    "d2": "To celebrate noisily and joyfully"
+  },
+  {
+    "w": "TRAP",
+    "d1": "A device designed to catch an animal",
+    "d2": "A piece or component of a whole"
+  },
+  {
+    "w": "RETOOL",
+    "d1": "Overhaul factory equipment",
+    "d2": "A plundering thief"
+  },
+  {
+    "w": "REMIT",
+    "d1": "Send a payment that's due",
+    "d2": "A countdown clock device"
+  },
+  {
+    "w": "TEEM",
+    "d1": "Swarm or be full of",
+    "d2": "Come together face to face"
+  },
+  {
+    "w": "DEW",
+    "d1": "Morning moisture on grass",
+    "d2": "Join in holy matrimony"
+  },
+  {
+    "w": "BAN",
+    "d1": "Officially prohibit something",
+    "d2": "Grab or catch a crook"
+  },
+  {
+    "w": "DIAPER",
+    "d1": "Baby's essential bottom wrap",
+    "d2": "Paid someone back fully"
+  },
+  {
+    "w": "SLEETS",
+    "d1": "Icy winter precipitation",
+    "d2": "Strengthens with resolve"
+  },
+  {
+    "w": "BOG",
+    "d1": "A marshy wetland area",
+    "d2": "A mouthful or sticky lump"
+  },
+  {
+    "w": "TAR",
+    "d1": "Black sticky road surface",
+    "d2": "A pesky small rodent"
+  },
+  {
+    "w": "RECAP",
+    "d1": "Quick summary of events",
+    "d2": "A horse with steady gait"
+  },
+  {
+    "w": "AJAR",
+    "d1": "Slightly open door",
+    "d2": "An Indian king or ruler"
+  },
+  {
+    "w": "EDIT",
+    "d1": "Revise a written document",
+    "d2": "The ocean's rise and fall"
+  },
+  {
+    "w": "STAR",
+    "d1": "A bright heavenly body shining in the night sky",
+    "d2": "Small furry rodents often considered pests"
+  },
+  {
+    "w": "DRAB",
+    "d1": "Dull, grey and completely uninspiring",
+    "d2": "A poet who performs epic tales of heroes"
+  },
+  {
+    "w": "STEP",
+    "d1": "A single footfall when walking up stairs",
+    "d2": "Domesticated animals kept as home companions"
+  },
+  {
+    "w": "REPEL",
+    "d1": "To drive back or successfully ward off an enemy",
+    "d2": "A person suffering from a disfiguring skin disease"
+  },
+  {
+    "w": "PRAT",
+    "d1": "A foolish clumsy person",
+    "d2": "A protective covering sheet"
+  },
+  {
+    "w": "SPAN",
+    "d1": "Stretch across a gap",
+    "d2": "Short afternoon dozes"
+  },
+  {
+    "w": "TOPS",
+    "d1": "The very highest points",
+    "d2": "A visible mark or stain"
+  },
+  {
+    "w": "REWARD",
+    "d1": "A payment or prize given for good work or help",
+    "d2": "A sliding storage box fitted inside furniture"
+  },
+  {
+    "w": "BRAG",
+    "d1": "To boast and show off about your achievements",
+    "d2": "Clothing — especially fine or formal dress"
+  },
+  {
+    "w": "STEW",
+    "d1": "A slow-cooked dish of meat and vegetables",
+    "d2": "Makes something damp or soaking wet"
+  },
+  {
+    "w": "LIVED",
+    "d1": "Existed and experienced the passage of life",
+    "d2": "A supernatural figure of pure wickedness"
+  },
+  {
+    "w": "WAS",
+    "d1": "Existed in the past tense",
+    "d2": "A wood-cutting tool"
+  },
+  {
+    "w": "DRAW",
+    "d1": "To make a picture using a pencil or pen",
+    "d2": "A section of a hospital for patients"
+  },
+  {
+    "w": "KNITS",
+    "d1": "Makes yarn sweaters",
+    "d2": "Smells really horribly bad"
+  },
+  {
+    "w": "STRAW",
+    "d1": "Sip a drink through this",
+    "d2": "Rough bumpy skin growths"
+  },
+  {
+    "w": "TANG",
+    "d1": "A sharp zesty flavor",
+    "d2": "A tiny biting insect"
+  },
+  {
+    "w": "PAL",
+    "d1": "A close buddy or friend",
+    "d2": "One circuit of a track"
+  },
+  {
+    "w": "GUNS",
+    "d1": "Firearms and pistols",
+    "d2": "Warm cozy and tight"
+  },
+  {
+    "w": "PAR",
+    "d1": "Golf's expected stroke count",
+    "d2": "Rhythmic spoken-word music"
+  },
+  {
+    "w": "DOG",
+    "d1": "Fetch-playing household pet",
+    "d2": "A supreme deity"
+  },
+  {
+    "w": "YAP",
+    "d1": "A small dog's bark",
+    "d2": "Hand over money"
+  },
+  {
+    "w": "TRAM",
+    "d1": "A city streetcar ride",
+    "d2": "A retail shopping store"
+  },
+  {
+    "w": "POOLS",
+    "d1": "Multiple areas of calm standing water",
+    "d2": "A type of single-masted sailing vessel"
+  },
+  {
+    "w": "SUB",
+    "d1": "An underwater naval vessel",
+    "d2": "A public transit vehicle"
+  },
+  {
+    "w": "DUAL",
+    "d1": "Having two separate parts",
+    "d2": "Praise or acclaim highly"
+  },
+  {
+    "w": "REBUT",
+    "d1": "Counter with solid evidence",
+    "d2": "A starchy underground root"
+  },
+  {
+    "w": "DIAL",
+    "d1": "Turn on old rotary phone",
+    "d2": "Rested in a flat position"
+  },
+  {
+    "w": "KEEP",
+    "d1": "To hold onto or retain something",
+    "d2": "To look secretly through a tiny gap"
+  },
+  {
+    "w": "STOOL",
+    "d1": "A backless sitting seat",
+    "d2": "Steals during a raid"
+  },
+  {
+    "w": "TON",
+    "d1": "Two thousand pounds of weight",
+    "d2": "A word of negation"
+  },
+  {
+    "w": "DAB",
+    "d1": "A soft light gentle touch",
+    "d2": "Not good at all"
+  },
+  {
+    "w": "REEL",
+    "d1": "Fishing line spool holder",
+    "d2": "Stare in a creepy way"
+  },
+  {
+    "w": "LAG",
+    "d1": "Fall behind the others",
+    "d2": "An informal word for girl"
+  },
+  {
+    "w": "DIM",
+    "d1": "Barely lit or faint",
+    "d2": "Situated in the middle of something"
+  },
+  {
+    "w": "DECAL",
+    "d1": "A decorative sticker",
+    "d2": "Threaded cord through holes"
+  },
+  {
+    "w": "LOOP",
+    "d1": "A curved shape that crosses back over itself",
+    "d2": "A body of calm and still water"
+  },
+  {
+    "w": "TAP",
+    "d1": "Turn on the faucet",
+    "d2": "A gentle reassuring touch"
+  },
+  {
+    "w": "SPOTS",
+    "d1": "Marks, blemishes or dots on a surface",
+    "d2": "Brings a moving vehicle to a complete halt"
+  },
+  {
+    "w": "LIAR",
+    "d1": "Someone who tells fibs",
+    "d2": "A metal train track bar"
+  },
+  {
+    "w": "SNIP",
+    "d1": "To cut cleanly with scissors in one quick movement",
+    "d2": "Small pointed metal fasteners used in dressmaking"
+  },
+  {
+    "w": "GUM",
+    "d1": "Chew this after a meal",
+    "d2": "A large heavy coffee cup"
+  },
+  {
+    "w": "HOOP",
+    "d1": "Basketball rim ring",
+    "d2": "An exclamation of scorn or disdain"
+  },
+  {
+    "w": "DOOM",
+    "d1": "Inevitable terrible fate or destruction",
+    "d2": "A person's current emotional state of mind"
+  },
+  {
+    "w": "SNAPS",
+    "d1": "Breaks suddenly with a sharp cracking sound",
+    "d2": "Extends across or covers a distance or period"
+  },
+  {
+    "w": "SUNG",
+    "d1": "Past tense of sing",
+    "d2": "African wildebeest herd"
+  },
+  {
+    "w": "SNIT",
+    "d1": "A fussy agitated mood",
+    "d2": "Metal food cans"
+  },
+  {
+    "w": "SWAP",
+    "d1": "To exchange one thing for another",
+    "d2": "An animal's soft feet including its claws"
+  },
+  {
+    "w": "STUN",
+    "d1": "To knock someone unconscious with a blow",
+    "d2": "Hard-shelled seeds eaten as snacks"
+  },
+  {
+    "w": "GAS",
+    "d1": "Fuel pumped into cars",
+    "d2": "Droop under heavy weight"
+  },
+  {
+    "w": "SPINS",
+    "d1": "Rotates around quickly",
+    "d2": "Small quick scissor cuts"
+  },
+  {
+    "w": "WAR",
+    "d1": "Armed conflict between nations",
+    "d2": "Completely uncooked sushi"
+  },
+  {
+    "w": "DEER",
+    "d1": "A graceful woodland animal with branching antlers",
+    "d2": "A tall hollow grass that grows by rivers"
+  },
+  {
+    "w": "SLAP",
+    "d1": "A sharp open-hand smack",
+    "d2": "Close friends or buddies"
+  },
+  {
+    "w": "DELIVER",
+    "d1": "Bring a package to the door",
+    "d2": "Utterly scorned and hated"
+  },
+  {
+    "w": "OGRE",
+    "d1": "A fairy tale monster",
+    "d2": "Therefore, as a result"
+  },
+  {
+    "w": "ARE",
+    "d1": "Plural form of 'is'",
+    "d2": "Historical time period"
+  },
+  {
+    "w": "ATE",
+    "d1": "Past tense of eat",
+    "d2": "Greek letter used in math"
+  },
+  {
+    "w": "BED",
+    "d1": "Furniture for sleeping on",
+    "d2": "Short for debutante"
+  },
+  {
+    "w": "BUN",
+    "d1": "Soft bread roll",
+    "d2": "Core point or crux"
+  },
+  {
+    "w": "CAM",
+    "d1": "Rotating engine part",
+    "d2": "Short for raincoat"
+  },
+  {
+    "w": "COD",
+    "d1": "Type of white ocean fish",
+    "d2": "Informal word for doctor"
+  },
+  {
+    "w": "DON",
+    "d1": "Put on clothing",
+    "d2": "Move head up and down"
+  },
+  {
+    "w": "GEL",
+    "d1": "Hair styling product",
+    "d2": "Limb used for walking"
+  },
+  {
+    "w": "ORB",
+    "d1": "Spherical ball or globe",
+    "d2": "Informal word for brother"
+  },
+  {
+    "w": "PER",
+    "d1": "For each one",
+    "d2": "Sales representative"
+  },
+  {
+    "w": "SOD",
+    "d1": "Grass and soil layer",
+    "d2": "Plural of hairdo"
+  },
+  {
+    "w": "SUP",
+    "d1": "Eat supper or sip soup",
+    "d2": "Infected wound discharge"
+  },
+  {
+    "w": "OAT",
+    "d1": "Cereal grain for porridge",
+    "d2": "The way in Chinese philosophy"
+  },
+  {
+    "w": "VAN",
+    "d1": "Large delivery vehicle",
+    "d2": "Short for navigation"
+  },
+  {
+    "w": "WAY",
+    "d1": "Path or direction of travel",
+    "d2": "Turn side to side in flight"
+  },
+  {
+    "w": "DEEP",
+    "d1": "Far down below surface",
+    "d2": "Past tense of urinate"
+  },
+  {
+    "w": "KNOW",
+    "d1": "Be aware of facts",
+    "d2": "Person obsessed with details"
+  },
+  {
+    "w": "SHOO",
+    "d1": "Scare something away",
+    "d2": "Exclamations of amazement"
+  },
+  {
+    "w": "EMIR",
+    "d1": "Arabian prince or ruler",
+    "d2": "Thin coating of frost or ice"
+  },
+  {
+    "w": "MAT",
+    "d1": "Floor covering or doormat",
+    "d2": "Scottish beret-like cap"
+  },
+  {
+    "w": "SPEED",
+    "d1": "Rate of fast movement",
+    "d2": "Deep areas of the ocean"
+  },
+  {
+    "w": "FACED",
+    "d1": "Confronted or dealt with",
+    "d2": "Coffee without caffeine"
+  },
+  {
+    "w": "DENIER",
+    "d1": "One who denies something",
+    "d2": "Controlled with horse straps"
+  },
+  {
+    "w": "REDRAW",
+    "d1": "Draw again from scratch",
+    "d2": "Prison guard or keeper"
+  },
+  {
+    "w": "ROT",
+    "d1": "Decay or decompose",
+    "d2": "Rocky hill peak or crag"
+  },
+  {
+    "w": "JAR",
+    "d1": "Glass container with a lid",
+    "d2": "Indian reign or rule"
+  },
+  {
+    "w": "HAY",
+    "d1": "Dried grass for livestock",
+    "d2": "Informal exclamation for yes"
+  },
+  {
+    "w": "BOY",
+    "d1": "Male child or young man",
+    "d2": "British term for hooligan"
+  },
+  {
+    "w": "DAM",
+    "d1": "A barrier built across a river",
+    "d2": "Extremely angry or insane"
+  },
+  {
+    "w": "MAR",
+    "d1": "To damage or spoil the surface of",
+    "d2": "A male sheep with curled horns"
+  },
+  {
+    "w": "YAM",
+    "d1": "A starchy tropical root vegetable",
+    "d2": "A month in late spring"
+  },
+  {
+    "w": "BIN",
+    "d1": "A container for waste or storage",
+    "d2": "The pointed tip of a fountain pen"
+  },
+  {
+    "w": "SMUG",
+    "d1": "Annoyingly pleased with oneself",
+    "d2": "Pink tissue surrounding your teeth"
+  },
+  {
+    "w": "SPAR",
+    "d1": "To practice boxing with a partner",
+    "d2": "Sharp rhythmic knocks on a door"
+  },
+  {
+    "w": "TORT",
+    "d1": "A wrongful act recognized by law",
+    "d2": "A horse's gentle running pace"
+  },
+  {
+    "w": "SLAG",
+    "d1": "Stony waste left from smelting metal",
+    "d2": "An informal word for girls"
+  },
+  {
+    "w": "REGAL",
+    "d1": "Resembling or fit for royalty",
+    "d2": "A popular type of light crisp beer"
+  },
+  {
+    "w": "SPOOL",
+    "d1": "A cylinder that holds thread or film",
+    "d2": "Circular or oval-shaped curves"
+  },
+  {
+    "w": "PARTS",
+    "d1": "Individual pieces of a whole thing",
+    "d2": "A narrow band of leather or fabric"
+  },
+  {
+    "w": "RELIT",
+    "d1": "Set a flame or candle burning again",
+    "d2": "A worker who lays floor or wall tiles"
+  },
+  {
+    "w": "SPRAT",
+    "d1": "A small silvery fish related to herring",
+    "d2": "Waterproof sheets used as covers"
+  },
+  {
+    "w": "PUPILS",
+    "d1": "Students being taught in a school",
+    "d2": "A small careless mistake or error"
+  },
+  {
+    "w": "FIG",
+    "d1": "A soft sweet fruit that grows on a tree",
+    "d2": "A short looping animation or image file"
+  },
+  {
+    "w": "GRUB",
+    "d1": "Informal word for food or a beetle larva",
+    "d2": "A town or small fortified city"
+  },
+  {
+    "w": "IRON",
+    "d1": "A strong grey metal used in construction",
+    "d2": "Edible seaweed used to wrap sushi"
+  },
+  {
+    "w": "MADE",
+    "d1": "Created or produced something",
+    "d2": "A mild Dutch cheese in red wax"
+  },
+  {
+    "w": "SAPS",
+    "d1": "Drains energy or vitality from",
+    "d2": "Relaxation retreats with hot tubs"
+  },
+  {
+    "w": "SCAM",
+    "d1": "A dishonest money-making scheme",
+    "d2": "Raincoats or Apple computers"
+  },
+  {
+    "w": "SEEP",
+    "d1": "Ooze or leak very slowly",
+    "d2": "Takes a bathroom break"
+  },
+  {
+    "w": "BOON",
+    "d1": "A welcome benefit or blessing",
+    "d2": "Slang for a clueless beginner"
+  },
+  {
+    "w": "TAN",
+    "d1": "A sun-kissed brown skin tone",
+    "d2": "Short for national, informally"
+  },
+  {
+    "w": "DEBUT",
+    "d1": "A performer's first public appearance",
+    "d2": "Enclosed inside a cylindrical pipe"
+  },
+  {
+    "w": "SNOOT",
+    "d1": "An informal word for a nose",
+    "d2": "Animated cartoon characters"
+  }
+]
