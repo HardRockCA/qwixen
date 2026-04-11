@@ -36,7 +36,7 @@ struct MainGameView: View {
                     .padding(.horizontal, 20)
                     .padding(.top, 32)
                     .padding(.bottom, 20)
-                    .id(state.activeGame)
+                    .id("\(state.activeGame.rawValue)_\(state.dayIndex)")
                 }
                 .onTapGesture {
                     UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
