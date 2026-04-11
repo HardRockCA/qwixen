@@ -15,14 +15,14 @@
   },
   {
     "w": "GRILL",
-    "c1": "The front grille of a motor vehicle",
+    "c1": "The metal mesh covering at the front of a car",
     "c2": "To question someone intensively and at length",
     "c3": "A restaurant specializing in broiled food",
     "c4": "A method of preparing food using direct heat"
   },
   {
     "w": "RATTLE",
-    "c1": "The bony rings on a rattlesnake's tail",
+    "c1": "The bony rings on a venomous desert snake's tail",
     "c2": "To disturb someone's composure",
     "c3": "To make a rapid succession of short sounds",
     "c4": "A quick succession of short sharp sounds"
@@ -477,7 +477,7 @@
   },
   {
     "w": "STILL",
-    "c1": "A device used for distilling alcohol",
+    "c1": "An apparatus for making concentrated spirits from fermented liquid",
     "c2": "A photograph taken from a film or video",
     "c3": "Up to and including the present time",
     "c4": "Not moving or making any sound"
@@ -624,7 +624,7 @@
   },
   {
     "w": "GRAVE",
-    "c1": "To engrave or carve into a surface",
+    "c1": "To carve or etch designs into a hard surface",
     "c2": "A sloping accent mark on a vowel",
     "c3": "Serious and giving cause for concern",
     "c4": "A hole dug in the ground for burial"
@@ -786,7 +786,7 @@
   {
     "w": "TWIST",
     "c1": "A dance popular in the 1960s",
-    "c2": "A small quantity of something twisted together",
+    "c2": "A small quantity of something wound together",
     "c3": "A sudden unexpected development",
     "c4": "To turn something so it changes shape"
   },
@@ -1121,7 +1121,7 @@
   },
   {
     "w": "MISSION",
-    "c1": "A building used by Christian missionaries",
+    "c1": "A building used by a religious group to convert others",
     "c2": "A group sent to represent their country abroad",
     "c3": "A strongly felt sense of purpose in life",
     "c4": "An important task or assignment"
@@ -1304,7 +1304,7 @@
   {
     "w": "TEAR",
     "c1": "To move somewhere very fast",
-    "c2": "A hole or split made by tearing",
+    "c2": "A hole or split made by ripping",
     "c3": "A drop of liquid produced by the eye",
     "c4": "To rip something apart with force"
   },
@@ -1613,7 +1613,7 @@
     "w": "FOLD",
     "c1": "An enclosure for sheep on a farm",
     "c2": "To give up or admit defeat in a game",
-    "c3": "A line or crease made by folding",
+    "c3": "A line or crease made by bending something over",
     "c4": "To bend something over on itself"
   },
   {
@@ -1632,7 +1632,7 @@
   },
   {
     "w": "NOTE",
-    "c1": "A banknote used as currency",
+    "c1": "A piece of paper currency",
     "c2": "A single sound in music",
     "c3": "To observe or pay attention to something",
     "c4": "A brief written record or message"
@@ -1648,7 +1648,7 @@
     "w": "FORM",
     "c1": "The condition or fitness of a sportsperson",
     "c2": "To bring something into existence",
-    "c3": "A document with spaces to fill in information",
+    "c3": "A document with blank spaces to complete",
     "c4": "The visible shape or arrangement of something"
   },
   {
@@ -1786,7 +1786,7 @@
   },
   {
     "w": "LETTER",
-    "c1": "To mark something with letters",
+    "c1": "To inscribe characters onto a surface",
     "c2": "The precise meaning of a law or rule",
     "c3": "A symbol representing a speech sound",
     "c4": "A written message sent to someone"
@@ -1807,7 +1807,7 @@
   },
   {
     "w": "FALL",
-    "c1": "A waterfall or cataract",
+    "c1": "A cascade of water over a cliff",
     "c2": "The American term for the season of autumn",
     "c3": "A sudden decrease or collapse",
     "c4": "To drop or come down from a higher place"
@@ -1990,7 +1990,7 @@
   {
     "w": "ORGAN",
     "c1": "A means or instrument for doing something",
-    "c2": "A newspaper or journal of an organization",
+    "c2": "A newspaper or journal serving a political group",
     "c3": "A large keyboard musical instrument using pipes",
     "c4": "A part of the body with a specific function"
   },
@@ -2397,7 +2397,7 @@
     "w": "SIGN",
     "c1": "A gesture conveying meaning",
     "c2": "An indication that something exists or may happen",
-    "c3": "To write one's signature on a document",
+    "c3": "To write one's name on a document",
     "c4": "A board displaying information or directions"
   },
   {
@@ -2411,7 +2411,7 @@
     "w": "MOUNT",
     "c1": "To fix something onto a backing",
     "c2": "To organise and carry out an event",
-    "c3": "A mountain or large hill",
+    "c3": "A peak or large hill",
     "c4": "To climb up onto a horse or vehicle"
   },
   {
@@ -2482,7 +2482,7 @@
     "c1": "Having real ammunition rather than blank",
     "c2": "Broadcast at the time of happening",
     "c3": "To reside or dwell in a place",
-    "c4": "To be alive and exist"
+    "c4": "To exist and breathe"
   },
   {
     "w": "CHIP",
@@ -2563,7 +2563,7 @@
   },
   {
     "w": "HEAD",
-    "c1": "To use your forehead to direct a soccer ball",
+    "c1": "To direct a soccer ball with your brow",
     "c2": "To travel in a particular direction",
     "c3": "The person in charge of an organization",
     "c4": "The top part of the body containing the brain"
@@ -2598,7 +2598,7 @@
   },
   {
     "w": "COIL",
-    "c1": "Turmoil or confusion, as in mortal coil",
+    "c1": "Great upheaval or confusion, as in Shakespeare's phrase",
     "c2": "A spring of wire used in an electrical device",
     "c3": "A length of rope wound in circles",
     "c4": "To wind or twist into a spiral shape"
@@ -4113,7 +4113,7 @@
     "c1": "A way something looks on the surface",
     "c2": "A false outward show",
     "c3": "Under the pretense of something",
-    "c4": "An external appearance or disguise"
+    "c4": "An external appearance meant to conceal identity"
   },
   {
     "w": "LIMP",
@@ -6542,7 +6542,7 @@
     "c1": "Portable illumination through the dark",
     "c2": "It glows from within an enclosure",
     "c3": "Carried by hand to light the way",
-    "c4": "A portable lamp enclosed in glass, like a jack-o'-lantern"
+    "c4": "A portable lamp enclosed in glass, often carved from a pumpkin"
   },
   {
     "w": "TRELLIS",

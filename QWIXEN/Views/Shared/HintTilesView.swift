@@ -73,7 +73,7 @@ struct HintTilesView: View {
             if showFull {
                 Text(String(chars[idx]))
                     .scaledFont(QWIXENTypography.hintTile())
-                    .foregroundColor(won ? accent : GameColors.red)
+                    .foregroundColor(won ? GameColors.green : GameColors.red)
             } else if isRevealed {
                 Text(String(chars[idx]))
                     .scaledFont(QWIXENTypography.hintTile())
@@ -92,14 +92,14 @@ struct HintTilesView: View {
     }
 
     private func tileBg(revealed: Bool, showFull: Bool, hasTyped: Bool = false) -> Color {
-        if showFull && won { return accent.opacity(0.12) }
+        if showFull && won { return GameColors.green.opacity(0.14) }
         if showFull && !won { return GameColors.red.opacity(0.08) }
         if hasTyped { return theme.surface3 }
         return theme.surface2
     }
 
     private func tileBorder(revealed: Bool, showFull: Bool, hasTyped: Bool = false) -> Color {
-        if showFull && won { return accent.opacity(0.4) }
+        if showFull && won { return GameColors.green.opacity(0.4) }
         if showFull && !won { return GameColors.red.opacity(0.3) }
         if revealed { return accent.opacity(0.5) }
         if hasTyped { return accent.opacity(0.3) }

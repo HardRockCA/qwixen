@@ -9,9 +9,10 @@ struct GuessHistoryView: View {
     private var theme: AppTheme { AppTheme.theme(for: state.theme, highContrast: state.highContrast) }
 
     var body: some View {
-        if !guesses.isEmpty {
+        let wrongGuesses = guesses.filter { $0.uppercased() != answer.uppercased() }
+        if !wrongGuesses.isEmpty {
             FlowLayout(spacing: 5) {
-                ForEach(Array(guesses.enumerated()), id: \.offset) { _, guess in
+                ForEach(Array(wrongGuesses.enumerated()), id: \.offset) { _, guess in
                     guessPill(guess)
                 }
             }

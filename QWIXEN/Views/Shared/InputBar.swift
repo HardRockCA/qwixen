@@ -38,7 +38,7 @@ struct InputBar: View {
                 .tint(.clear)
                 .textInputAutocapitalization(.characters)
                 .autocorrectionDisabled()
-                .textContentType(.init(rawValue: ""))
+                .keyboardType(.asciiCapable)
                 .focused($isFocused)
                 .onChange(of: isFocused) { focused in
                     if focused && !state.hasSeenIntro(for: state.activeGame) {
