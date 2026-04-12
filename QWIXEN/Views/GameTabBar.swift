@@ -29,7 +29,7 @@ struct GameTabBar: View {
     private func tabItem(_ game: GameType) -> some View {
         let isActive = state.activeGame == game
         let isDone = state.done[game.rawValue] == true
-        let isLocked = game == .grid && !state.qwixenPlus
+        let isLocked = [GameType.grid, .link, .flip, .prism].contains(game) && !state.qwixenPlus
         let tabColor = isLocked ? theme.t4 : (isActive ? game.color : theme.t4)
 
         return Button(action: {

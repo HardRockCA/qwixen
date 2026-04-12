@@ -1,0 +1,4274 @@
+[
+  {
+    "sentence": "Of coarse I will help you move into your new apartment.",
+    "wrongWord": "coarse",
+    "correctWord": "course",
+    "hasError": true
+  },
+  {
+    "sentence": "The teenagers were just standing around being idol all Saturday.",
+    "wrongWord": "idol",
+    "correctWord": "idle",
+    "hasError": true
+  },
+  {
+    "sentence": "She tied the ribbon into a neat bow on the gift.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The conductor waived his baton to start the symphony.",
+    "wrongWord": "waived",
+    "correctWord": "waved",
+    "hasError": true
+  },
+  {
+    "sentence": "The shady dealer tried to pedal counterfeit watches on the street.",
+    "wrongWord": "pedal",
+    "correctWord": "peddle",
+    "hasError": true
+  },
+  {
+    "sentence": "The stationery bike at the gym was finally repaired.",
+    "wrongWord": "stationery",
+    "correctWord": "stationary",
+    "hasError": true
+  },
+  {
+    "sentence": "The construction site was closed due to safety violations.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She ordered a vanilla desert from the restaurant menu.",
+    "wrongWord": "desert",
+    "correctWord": "dessert",
+    "hasError": true
+  },
+  {
+    "sentence": "She read the allowed portion of the novel in a clear voice.",
+    "wrongWord": "allowed",
+    "correctWord": "aloud",
+    "hasError": true
+  },
+  {
+    "sentence": "The baker added to much sugar to the frosting mixture.",
+    "wrongWord": "to",
+    "correctWord": "too",
+    "hasError": true
+  },
+  {
+    "sentence": "The factory workers toiled for weeks to meet the quota.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The golf course was beautifully maintained all year long.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "You may now precede to the boarding gate.",
+    "wrongWord": "precede",
+    "correctWord": "proceed",
+    "hasError": true
+  },
+  {
+    "sentence": "The children had grown three inches since last year.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The baker shaped the dough into a perfect role for the oven.",
+    "wrongWord": "role",
+    "correctWord": "roll",
+    "hasError": true
+  },
+  {
+    "sentence": "The drummer crashed the symbols at the end of the song.",
+    "wrongWord": "symbols",
+    "correctWord": "cymbals",
+    "hasError": true
+  },
+  {
+    "sentence": "After the long hike, the travelers were weary and sunburned.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The mall is much further down the road then I remembered.",
+    "wrongWord": "then",
+    "correctWord": "than",
+    "hasError": true
+  },
+  {
+    "sentence": "The taxi hailed through the pouring rain to pick us up.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The treaty was signed to ensure lasting peace between the nations.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The sun set behind the mountains in a blaze of orange.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The son peeked through the clouds after a long rainy morning.",
+    "wrongWord": "son",
+    "correctWord": "sun",
+    "hasError": true
+  },
+  {
+    "sentence": "The campers gathered would for the evening bonfire.",
+    "wrongWord": "would",
+    "correctWord": "wood",
+    "hasError": true
+  },
+  {
+    "sentence": "Her family decided to emigrate to Canada from the Philippines.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The airplane was stored in a large hanger at the airfield.",
+    "wrongWord": "hanger",
+    "correctWord": "hangar",
+    "hasError": true
+  },
+  {
+    "sentence": "A minor was caught trying to buy alcohol at the store.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The dog chased it's own tail around the living room.",
+    "wrongWord": "it's",
+    "correctWord": "its",
+    "hasError": true
+  },
+  {
+    "sentence": "The reporter investigated an elicit operation smuggling goods.",
+    "wrongWord": "elicit",
+    "correctWord": "illicit",
+    "hasError": true
+  },
+  {
+    "sentence": "She poured her heart into every performance on stage.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company decided to wave the late fee for first-time offenders.",
+    "wrongWord": "wave",
+    "correctWord": "waive",
+    "hasError": true
+  },
+  {
+    "sentence": "He was born during a thunderstorm on a cold December night.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "I know the answer to that question from last week's quiz.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The suspect was charged as an adult even though he was a minor.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The climbers reached the peek of the mountain by noon.",
+    "wrongWord": "peek",
+    "correctWord": "peak",
+    "hasError": true
+  },
+  {
+    "sentence": "She was board stiff during the three-hour seminar.",
+    "wrongWord": "board",
+    "correctWord": "bored",
+    "hasError": true
+  },
+  {
+    "sentence": "The baby groan into a healthy toddler over the past year.",
+    "wrongWord": "groan",
+    "correctWord": "grown",
+    "hasError": true
+  },
+  {
+    "sentence": "The professor wanted to site three academic journals in her lecture.",
+    "wrongWord": "site",
+    "correctWord": "cite",
+    "hasError": true
+  },
+  {
+    "sentence": "She landed a starring roll in the new Broadway musical.",
+    "wrongWord": "roll",
+    "correctWord": "role",
+    "hasError": true
+  },
+  {
+    "sentence": "The boat sailed smoothly across the calm sea.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She couldn't help but complement him on his excellent cooking.",
+    "wrongWord": "complement",
+    "correctWord": "compliment",
+    "hasError": true
+  },
+  {
+    "sentence": "I can't remember where I left my reading glasses.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The defense council argued passionately for his client's innocence.",
+    "wrongWord": "council",
+    "correctWord": "counsel",
+    "hasError": true
+  },
+  {
+    "sentence": "The strait between the islands was treacherous for ships.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The school will not except late assignments this semester.",
+    "wrongWord": "except",
+    "correctWord": "accept",
+    "hasError": true
+  },
+  {
+    "sentence": "Landing on the moon was a remarkable feat of engineering.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The forth chapter of the book was the most exciting.",
+    "wrongWord": "forth",
+    "correctWord": "fourth",
+    "hasError": true
+  },
+  {
+    "sentence": "The cold weather didn't seem to affect the outdoor wedding.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The old man was hale and hearty despite his advanced age.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The old floorboards groaned under the weight of the piano.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The chef prepared a delicious desert for the guests.",
+    "wrongWord": "desert",
+    "correctWord": "dessert",
+    "hasError": true
+  },
+  {
+    "sentence": "The jockey pulled hard on the reins to slow the horse down.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Please proceed the introduction with a brief summary.",
+    "wrongWord": "proceed",
+    "correctWord": "precede",
+    "hasError": true
+  },
+  {
+    "sentence": "Teaching small children requires enormous patients.",
+    "wrongWord": "patients",
+    "correctWord": "patience",
+    "hasError": true
+  },
+  {
+    "sentence": "The school principle addressed the students at the assembly.",
+    "wrongWord": "principle",
+    "correctWord": "principal",
+    "hasError": true
+  },
+  {
+    "sentence": "It was a shear coincidence that they booked the same flight.",
+    "wrongWord": "shear",
+    "correctWord": "sheer",
+    "hasError": true
+  },
+  {
+    "sentence": "The mountain's peek was hidden behind a thick layer of clouds.",
+    "wrongWord": "peek",
+    "correctWord": "peak",
+    "hasError": true
+  },
+  {
+    "sentence": "The nurse administered the correct does of medication to the patient.",
+    "wrongWord": "does",
+    "correctWord": "dose",
+    "hasError": true
+  },
+  {
+    "sentence": "I would rather walk then take the crowded bus.",
+    "wrongWord": "then",
+    "correctWord": "than",
+    "hasError": true
+  },
+  {
+    "sentence": "The wind blew her heir across her face during the photo.",
+    "wrongWord": "heir",
+    "correctWord": "hair",
+    "hasError": true
+  },
+  {
+    "sentence": "The team's moral was low after losing three games in a row.",
+    "wrongWord": "moral",
+    "correctWord": "morale",
+    "hasError": true
+  },
+  {
+    "sentence": "The band played there greatest hits at the outdoor concert.",
+    "wrongWord": "there",
+    "correctWord": "their",
+    "hasError": true
+  },
+  {
+    "sentence": "She finished in fourth place at the national championships.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The band played a familiar cord to start the encore.",
+    "wrongWord": "cord",
+    "correctWord": "chord",
+    "hasError": true
+  },
+  {
+    "sentence": "She led the team to victory in the regional finals.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The witness described the suspect to the sketch artist.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "I heard the news about the factory closing down.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Scientists discovered that certain jeans are linked to eye color.",
+    "wrongWord": "jeans",
+    "correctWord": "genes",
+    "hasError": true
+  },
+  {
+    "sentence": "The fabric was so thin it was nearly shear.",
+    "wrongWord": "shear",
+    "correctWord": "sheer",
+    "hasError": true
+  },
+  {
+    "sentence": "My lawyer gave me excellent advise about the contract.",
+    "wrongWord": "advise",
+    "correctWord": "advice",
+    "hasError": true
+  },
+  {
+    "sentence": "The novelist spent years writing her latest addition to the series.",
+    "wrongWord": "addition",
+    "correctWord": "edition",
+    "hasError": true
+  },
+  {
+    "sentence": "The Olympic medal ceremony was held at the main stadium.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The ceremony will precede the formal dinner by one hour.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She would pray for good weather before every outdoor event.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The mourning dew glistened on the freshly cut grass.",
+    "wrongWord": "mourning",
+    "correctWord": "morning",
+    "hasError": true
+  },
+  {
+    "sentence": "Please insure that all windows are closed before the storm.",
+    "wrongWord": "insure",
+    "correctWord": "ensure",
+    "hasError": true
+  },
+  {
+    "sentence": "The side affects of the drug included nausea and dizziness.",
+    "wrongWord": "affects",
+    "correctWord": "effects",
+    "hasError": true
+  },
+  {
+    "sentence": "She walked in a straight line to pass the sobriety test.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The train remained stationary at the platform for twenty minutes.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company raised enough capitol to fund the expansion.",
+    "wrongWord": "capitol",
+    "correctWord": "capital",
+    "hasError": true
+  },
+  {
+    "sentence": "The stationery store sold beautiful handmade paper and envelopes.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She ate to many slices of pizza at the party.",
+    "wrongWord": "to",
+    "correctWord": "too",
+    "hasError": true
+  },
+  {
+    "sentence": "The children ran around the playground with bear feet.",
+    "wrongWord": "bear",
+    "correctWord": "bare",
+    "hasError": true
+  },
+  {
+    "sentence": "He told a hilarious tail about his misadventures in Spain.",
+    "wrongWord": "tail",
+    "correctWord": "tale",
+    "hasError": true
+  },
+  {
+    "sentence": "She wore a plain white dress to the afternoon tea.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The foggy air made it difficult to breathe during the morning jog.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The guitarist struck a powerful cord that echoed through the room.",
+    "wrongWord": "cord",
+    "correctWord": "chord",
+    "hasError": true
+  },
+  {
+    "sentence": "He ate a bowl of cereal every morning before work.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She sifted the flower carefully before adding it to the mixture.",
+    "wrongWord": "flower",
+    "correctWord": "flour",
+    "hasError": true
+  },
+  {
+    "sentence": "She refused to except the package without proper identification.",
+    "wrongWord": "except",
+    "correctWord": "accept",
+    "hasError": true
+  },
+  {
+    "sentence": "The mayor was involved in several illicit business dealings.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The pop star became an idle for millions of young fans.",
+    "wrongWord": "idle",
+    "correctWord": "idol",
+    "hasError": true
+  },
+  {
+    "sentence": "The knight rode fourth into battle with his sword raised.",
+    "wrongWord": "fourth",
+    "correctWord": "forth",
+    "hasError": true
+  },
+  {
+    "sentence": "She was always discreet when discussing sensitive matters.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The magician created a powerful allusion during the performance.",
+    "wrongWord": "allusion",
+    "correctWord": "illusion",
+    "hasError": true
+  },
+  {
+    "sentence": "The council voted unanimously to approve the new budget.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She tripped over a lose wire running across the office floor.",
+    "wrongWord": "lose",
+    "correctWord": "loose",
+    "hasError": true
+  },
+  {
+    "sentence": "Honesty is a fundamental principle of good leadership.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The journalist cited three independent sources in her article.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "There planning to move to a new house next summer.",
+    "wrongWord": "There",
+    "correctWord": "They're",
+    "hasError": true
+  },
+  {
+    "sentence": "The sailors navigated the dangerous straight near the coast.",
+    "wrongWord": "straight",
+    "correctWord": "strait",
+    "hasError": true
+  },
+  {
+    "sentence": "Heavy rain forced the cancellation of the outdoor concert.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The sunset scene in the movie was absolutely stunning.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The pilot expertly landed the plane despite the heavy fog.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The poet made a subtle allusion to Greek mythology.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The dessert menu featured tiramisu and creme brulee.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The child herd footsteps coming from the hallway late at night.",
+    "wrongWord": "herd",
+    "correctWord": "heard",
+    "hasError": true
+  },
+  {
+    "sentence": "She couldn't bare to watch the sad movie ending.",
+    "wrongWord": "bare",
+    "correctWord": "bear",
+    "hasError": true
+  },
+  {
+    "sentence": "The tailor adjusted the waste of the trousers for a better fit.",
+    "wrongWord": "waste",
+    "correctWord": "waist",
+    "hasError": true
+  },
+  {
+    "sentence": "The cost of the renovation was born by the landlord.",
+    "wrongWord": "born",
+    "correctWord": "borne",
+    "hasError": true
+  },
+  {
+    "sentence": "The soldiers marched passed the reviewing stand in perfect formation.",
+    "wrongWord": "passed",
+    "correctWord": "past",
+    "hasError": true
+  },
+  {
+    "sentence": "The ocean tied carried the boat far from the harbor.",
+    "wrongWord": "tied",
+    "correctWord": "tide",
+    "hasError": true
+  },
+  {
+    "sentence": "I'm not sure weather we should accept the offer or wait.",
+    "wrongWord": "weather",
+    "correctWord": "whether",
+    "hasError": true
+  },
+  {
+    "sentence": "She wrapped the scarf tightly around her waste to stay warm.",
+    "wrongWord": "waste",
+    "correctWord": "waist",
+    "hasError": true
+  },
+  {
+    "sentence": "She won a gold metal at the national swimming championship.",
+    "wrongWord": "metal",
+    "correctWord": "medal",
+    "hasError": true
+  },
+  {
+    "sentence": "The patient was barely conscious after the surgery.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The grizzly bear caught a salmon in the rushing river.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She helped to poor the concrete for the new driveway.",
+    "wrongWord": "poor",
+    "correctWord": "pour",
+    "hasError": true
+  },
+  {
+    "sentence": "The heel on her new shoe snapped off during the dance.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The old barn needed a new coat of paint.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The children were not aloud to swim without adult supervision.",
+    "wrongWord": "aloud",
+    "correctWord": "allowed",
+    "hasError": true
+  },
+  {
+    "sentence": "The baker measured the flower carefully for the recipe.",
+    "wrongWord": "flower",
+    "correctWord": "flour",
+    "hasError": true
+  },
+  {
+    "sentence": "The swimmer completed the incredible feet in under two minutes.",
+    "wrongWord": "feet",
+    "correctWord": "feat",
+    "hasError": true
+  },
+  {
+    "sentence": "The investigator found key evidence at the crime seen.",
+    "wrongWord": "seen",
+    "correctWord": "scene",
+    "hasError": true
+  },
+  {
+    "sentence": "The teacher offered sound council to struggling students.",
+    "wrongWord": "council",
+    "correctWord": "counsel",
+    "hasError": true
+  },
+  {
+    "sentence": "The cat licked it's paws after eating the fish.",
+    "wrongWord": "it's",
+    "correctWord": "its",
+    "hasError": true
+  },
+  {
+    "sentence": "She was borne in a small village in southern Italy.",
+    "wrongWord": "borne",
+    "correctWord": "born",
+    "hasError": true
+  },
+  {
+    "sentence": "She bought stationary paper for her wedding invitations.",
+    "wrongWord": "stationary",
+    "correctWord": "stationery",
+    "hasError": true
+  },
+  {
+    "sentence": "My mother always gives me good advice about relationships.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The investment did not yield any prophet in the first year.",
+    "wrongWord": "prophet",
+    "correctWord": "profit",
+    "hasError": true
+  },
+  {
+    "sentence": "The king's rein was marked by prosperity and peace.",
+    "wrongWord": "rein",
+    "correctWord": "reign",
+    "hasError": true
+  },
+  {
+    "sentence": "She gave a heart-felt complement to the volunteer firefighters.",
+    "wrongWord": "complement",
+    "correctWord": "compliment",
+    "hasError": true
+  },
+  {
+    "sentence": "The tailor measured her waste before cutting the fabric.",
+    "wrongWord": "waste",
+    "correctWord": "waist",
+    "hasError": true
+  },
+  {
+    "sentence": "The fabric was dyed using natural plant-based dye.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The recipe calls for two cups of all-purpose flour.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The old man new every shortcut through the forest.",
+    "wrongWord": "new",
+    "correctWord": "knew",
+    "hasError": true
+  },
+  {
+    "sentence": "The negotiators worked hard to achieve lasting piece in the region.",
+    "wrongWord": "piece",
+    "correctWord": "peace",
+    "hasError": true
+  },
+  {
+    "sentence": "He carried tremendous gilt over the accident for years.",
+    "wrongWord": "gilt",
+    "correctWord": "guilt",
+    "hasError": true
+  },
+  {
+    "sentence": "Scientists pour over the data looking for patterns.",
+    "wrongWord": "pour",
+    "correctWord": "pore",
+    "hasError": true
+  },
+  {
+    "sentence": "You may proceed to the checkout counter when ready.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company decided not to waist any more time on the proposal.",
+    "wrongWord": "waist",
+    "correctWord": "waste",
+    "hasError": true
+  },
+  {
+    "sentence": "I have never scene such a beautiful waterfall in my life.",
+    "wrongWord": "scene",
+    "correctWord": "seen",
+    "hasError": true
+  },
+  {
+    "sentence": "He was to tired to finish the homework assignment.",
+    "wrongWord": "to",
+    "correctWord": "too",
+    "hasError": true
+  },
+  {
+    "sentence": "There is know way we can finish the project by Friday.",
+    "wrongWord": "know",
+    "correctWord": "no",
+    "hasError": true
+  },
+  {
+    "sentence": "The bear necessities for camping include a tent and sleeping bag.",
+    "wrongWord": "bear",
+    "correctWord": "bare",
+    "hasError": true
+  },
+  {
+    "sentence": "The defendant plead not guilty at the arraignment.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The bored members approved the annual budget without debate.",
+    "wrongWord": "bored",
+    "correctWord": "board",
+    "hasError": true
+  },
+  {
+    "sentence": "The wrecking crew began to raise the old building downtown.",
+    "wrongWord": "raise",
+    "correctWord": "raze",
+    "hasError": true
+  },
+  {
+    "sentence": "The florist arranged a lovely bouquet of red roses.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The naval of the orange was easy to spot from across the room.",
+    "wrongWord": "naval",
+    "correctWord": "navel",
+    "hasError": true
+  },
+  {
+    "sentence": "The plane stretched endlessly across the horizon.",
+    "wrongWord": "plane",
+    "correctWord": "plain",
+    "hasError": true
+  },
+  {
+    "sentence": "I accept full responsibility for the error in the report.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The seam of her dress split open during the dance.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The hawk swooped down on its pray near the riverbank.",
+    "wrongWord": "pray",
+    "correctWord": "prey",
+    "hasError": true
+  },
+  {
+    "sentence": "She poured over the contract looking for hidden clauses.",
+    "wrongWord": "poured",
+    "correctWord": "pored",
+    "hasError": true
+  },
+  {
+    "sentence": "The professor's lecture peaked the students' curiosity.",
+    "wrongWord": "peaked",
+    "correctWord": "piqued",
+    "hasError": true
+  },
+  {
+    "sentence": "Climbing that mountain was an incredible feet of endurance.",
+    "wrongWord": "feet",
+    "correctWord": "feat",
+    "hasError": true
+  },
+  {
+    "sentence": "The deadline has already past, so we cannot submit late.",
+    "wrongWord": "past",
+    "correctWord": "passed",
+    "hasError": true
+  },
+  {
+    "sentence": "The witness gave her testimony under oat in the courtroom.",
+    "wrongWord": "oat",
+    "correctWord": "oath",
+    "hasError": true
+  },
+  {
+    "sentence": "She received lovely presents from her colleagues at the farewell party.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The museum guide explained the symbolism in the painting.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "You're backpack is still sitting by the front door.",
+    "wrongWord": "You're",
+    "correctWord": "Your",
+    "hasError": true
+  },
+  {
+    "sentence": "The team needed a fresh perspective on the marketing strategy.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "A wild hair darted across the field at sunset.",
+    "wrongWord": "hair",
+    "correctWord": "hare",
+    "hasError": true
+  },
+  {
+    "sentence": "The hymn echoed through the cathedral's vaulted ceilings.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He wanted to altar the color scheme of the living room.",
+    "wrongWord": "altar",
+    "correctWord": "alter",
+    "hasError": true
+  },
+  {
+    "sentence": "She wanted to die her hair bright purple for the concert.",
+    "wrongWord": "die",
+    "correctWord": "dye",
+    "hasError": true
+  },
+  {
+    "sentence": "The new bridge was built with steal cables for extra strength.",
+    "wrongWord": "steal",
+    "correctWord": "steel",
+    "hasError": true
+  },
+  {
+    "sentence": "The Sahara dessert stretches across most of northern Africa.",
+    "wrongWord": "dessert",
+    "correctWord": "desert",
+    "hasError": true
+  },
+  {
+    "sentence": "The company's staff moral plummeted after the layoffs.",
+    "wrongWord": "moral",
+    "correctWord": "morale",
+    "hasError": true
+  },
+  {
+    "sentence": "The company's new CEO was a breath of fresh air.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The boxer used a faint to the left before striking from the right.",
+    "wrongWord": "faint",
+    "correctWord": "feint",
+    "hasError": true
+  },
+  {
+    "sentence": "She tried to wait the pros and cons before deciding.",
+    "wrongWord": "wait",
+    "correctWord": "weigh",
+    "hasError": true
+  },
+  {
+    "sentence": "The nurse drew blood from a vein in his left arm.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The route of the problem turned out to be a faulty wire.",
+    "wrongWord": "route",
+    "correctWord": "root",
+    "hasError": true
+  },
+  {
+    "sentence": "If I wood, I would help you move this weekend.",
+    "wrongWord": "wood",
+    "correctWord": "would",
+    "hasError": true
+  },
+  {
+    "sentence": "The defendant waved his right to a jury trial.",
+    "wrongWord": "waved",
+    "correctWord": "waived",
+    "hasError": true
+  },
+  {
+    "sentence": "The doctor prescribed rest and plenty of fluids.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The gymnast showed incredible feets of strength and balance.",
+    "wrongWord": "feets",
+    "correctWord": "feats",
+    "hasError": true
+  },
+  {
+    "sentence": "Personal opinions should not influence professional decisions.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The miner scaled the cliff to reach the hidden cave above.",
+    "wrongWord": "miner",
+    "correctWord": "minor",
+    "hasError": true
+  },
+  {
+    "sentence": "She hung her coat on a wooden hangar in the closet.",
+    "wrongWord": "hangar",
+    "correctWord": "hanger",
+    "hasError": true
+  },
+  {
+    "sentence": "The ancient rite of passage involved a week of fasting.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The data was organized into discrete categories for analysis.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The children opened their presence on Christmas morning.",
+    "wrongWord": "presence",
+    "correctWord": "presents",
+    "hasError": true
+  },
+  {
+    "sentence": "Their are too many cars on the highway at this hour.",
+    "wrongWord": "Their",
+    "correctWord": "There",
+    "hasError": true
+  },
+  {
+    "sentence": "He starred at the horizon waiting for the ship to appear.",
+    "wrongWord": "starred",
+    "correctWord": "stared",
+    "hasError": true
+  },
+  {
+    "sentence": "The company unveiled its knew product at the technology expo.",
+    "wrongWord": "knew",
+    "correctWord": "new",
+    "hasError": true
+  },
+  {
+    "sentence": "The bridge was so old and week that it swayed in the wind.",
+    "wrongWord": "week",
+    "correctWord": "weak",
+    "hasError": true
+  },
+  {
+    "sentence": "The company will higher twenty new employees next quarter.",
+    "wrongWord": "higher",
+    "correctWord": "hire",
+    "hasError": true
+  },
+  {
+    "sentence": "The blue scarf really compliments your eyes.",
+    "wrongWord": "compliments",
+    "correctWord": "complements",
+    "hasError": true
+  },
+  {
+    "sentence": "We need to be more discrete about the upcoming layoffs.",
+    "wrongWord": "discrete",
+    "correctWord": "discreet",
+    "hasError": true
+  },
+  {
+    "sentence": "The poor family struggled to pay rent each month.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The farmer loaded the bale of hay onto the truck.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The hunter spotted wild foul near the edge of the marsh.",
+    "wrongWord": "foul",
+    "correctWord": "fowl",
+    "hasError": true
+  },
+  {
+    "sentence": "The shortest root to the beach goes through the state park.",
+    "wrongWord": "root",
+    "correctWord": "route",
+    "hasError": true
+  },
+  {
+    "sentence": "The bride walked down the alter with tears of joy.",
+    "wrongWord": "alter",
+    "correctWord": "aisle",
+    "hasError": true
+  },
+  {
+    "sentence": "He couldn't except the fact that his team had lost.",
+    "wrongWord": "except",
+    "correctWord": "accept",
+    "hasError": true
+  },
+  {
+    "sentence": "He couldn't weight to open his birthday presents.",
+    "wrongWord": "weight",
+    "correctWord": "wait",
+    "hasError": true
+  },
+  {
+    "sentence": "The cyclist had to peddle uphill for nearly two miles.",
+    "wrongWord": "peddle",
+    "correctWord": "pedal",
+    "hasError": true
+  },
+  {
+    "sentence": "The principle at stake was the right to free speech.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The baker used fresh flower petals to decorate the cake.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Be careful ware you step; the floor is slippery.",
+    "wrongWord": "ware",
+    "correctWord": "where",
+    "hasError": true
+  },
+  {
+    "sentence": "She ordered a serial with extra milk for a quick breakfast.",
+    "wrongWord": "serial",
+    "correctWord": "cereal",
+    "hasError": true
+  },
+  {
+    "sentence": "Murder is a capitol offense in some jurisdictions.",
+    "wrongWord": "capitol",
+    "correctWord": "capital",
+    "hasError": true
+  },
+  {
+    "sentence": "The drought will severely effect the harvest this year.",
+    "wrongWord": "effect",
+    "correctWord": "affect",
+    "hasError": true
+  },
+  {
+    "sentence": "I would advise you to read the fine print carefully.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The city council debated the merits of the new highway proposal.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The antique clock was the soul item she kept from the estate sale.",
+    "wrongWord": "soul",
+    "correctWord": "sole",
+    "hasError": true
+  },
+  {
+    "sentence": "The manager asked the personal department for the hiring data.",
+    "wrongWord": "personal",
+    "correctWord": "personnel",
+    "hasError": true
+  },
+  {
+    "sentence": "Her sun graduated from medical school last spring.",
+    "wrongWord": "sun",
+    "correctWord": "son",
+    "hasError": true
+  },
+  {
+    "sentence": "The priest stood at the alter and began the ceremony.",
+    "wrongWord": "alter",
+    "correctWord": "altar",
+    "hasError": true
+  },
+  {
+    "sentence": "The fable had a clear moral about the dangers of greed.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He served as a naval officer for twenty years.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Who's coming to the dinner party on Friday night?",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company's prophets increased dramatically after the merger.",
+    "wrongWord": "prophets",
+    "correctWord": "profits",
+    "hasError": true
+  },
+  {
+    "sentence": "The prisoner was held in a small, damp cell beneath the castle.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "A miner was rescued after being trapped underground for three days.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He grabbed the reins and steered the horse toward the barn.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The athlete was at the pique of her career when she retired.",
+    "wrongWord": "pique",
+    "correctWord": "peak",
+    "hasError": true
+  },
+  {
+    "sentence": "She noticed a vain of gold running through the rock sample.",
+    "wrongWord": "vain",
+    "correctWord": "vein",
+    "hasError": true
+  },
+  {
+    "sentence": "He didn't want to broach the subject of money at dinner.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The cat extended its claws and scratched the furniture.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She cinched the belt around her waist before heading out.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "We never would have guessed the identity of the surprise speaker.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The maid cleaned every room in the hotel by noon.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The new tax law will effect thousands of small businesses.",
+    "wrongWord": "effect",
+    "correctWord": "affect",
+    "hasError": true
+  },
+  {
+    "sentence": "The captain gave the signal and the troops marched fourth.",
+    "wrongWord": "fourth",
+    "correctWord": "forth",
+    "hasError": true
+  },
+  {
+    "sentence": "The volunteers cleaned up the park after the festival.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "After dinner, they took a long walk along the pier.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The entire seen was captured beautifully by the cinematographer.",
+    "wrongWord": "seen",
+    "correctWord": "scene",
+    "hasError": true
+  },
+  {
+    "sentence": "The hikers couldn't bare the freezing temperatures at the summit.",
+    "wrongWord": "bare",
+    "correctWord": "bear",
+    "hasError": true
+  },
+  {
+    "sentence": "The ancient profit foretold a great catastrophe.",
+    "wrongWord": "profit",
+    "correctWord": "prophet",
+    "hasError": true
+  },
+  {
+    "sentence": "The hiker lost her way and had to wonder through the forest alone.",
+    "wrongWord": "wonder",
+    "correctWord": "wander",
+    "hasError": true
+  },
+  {
+    "sentence": "The new law will supersede all previous legislation on the matter.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The project deadline is one week from today.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Whose going to drive us to the airport tomorrow morning?",
+    "wrongWord": "Whose",
+    "correctWord": "Who's",
+    "hasError": true
+  },
+  {
+    "sentence": "The museum curator acquired a rear painting from the Renaissance.",
+    "wrongWord": "rear",
+    "correctWord": "rare",
+    "hasError": true
+  },
+  {
+    "sentence": "The guitarist played a minor cord progression in the bridge.",
+    "wrongWord": "cord",
+    "correctWord": "chord",
+    "hasError": true
+  },
+  {
+    "sentence": "The car engine idled noisily at the red light.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The optometrist tested her patients visual acuity.",
+    "wrongWord": "patients",
+    "correctWord": "patient's",
+    "hasError": true
+  },
+  {
+    "sentence": "The steep decent down the mountain was more dangerous than the climb.",
+    "wrongWord": "decent",
+    "correctWord": "descent",
+    "hasError": true
+  },
+  {
+    "sentence": "The cymbal on the flag represents national unity.",
+    "wrongWord": "cymbal",
+    "correctWord": "symbol",
+    "hasError": true
+  },
+  {
+    "sentence": "We drove past the old factory on our way to the coast.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The medication had a strange affect on her sleep patterns.",
+    "wrongWord": "affect",
+    "correctWord": "effect",
+    "hasError": true
+  },
+  {
+    "sentence": "He ordered the stake well done, which horrified the chef.",
+    "wrongWord": "stake",
+    "correctWord": "steak",
+    "hasError": true
+  },
+  {
+    "sentence": "The police cracked down on elicit drug manufacturing in the area.",
+    "wrongWord": "elicit",
+    "correctWord": "illicit",
+    "hasError": true
+  },
+  {
+    "sentence": "He was the soul survivor of the plane crash.",
+    "wrongWord": "soul",
+    "correctWord": "sole",
+    "hasError": true
+  },
+  {
+    "sentence": "She tied her hare back before starting the yoga session.",
+    "wrongWord": "hare",
+    "correctWord": "hair",
+    "hasError": true
+  },
+  {
+    "sentence": "She was the sole of the party with her cheerful personality.",
+    "wrongWord": "sole",
+    "correctWord": "soul",
+    "hasError": true
+  },
+  {
+    "sentence": "The employees formed a union to fight for fare wages.",
+    "wrongWord": "fare",
+    "correctWord": "fair",
+    "hasError": true
+  },
+  {
+    "sentence": "She ordered chocolate cake for desert after the main course.",
+    "wrongWord": "desert",
+    "correctWord": "dessert",
+    "hasError": true
+  },
+  {
+    "sentence": "The course fabric irritated her sensitive skin.",
+    "wrongWord": "course",
+    "correctWord": "coarse",
+    "hasError": true
+  },
+  {
+    "sentence": "The surgeon performed the operation on the patience with great skill.",
+    "wrongWord": "patience",
+    "correctWord": "patient",
+    "hasError": true
+  },
+  {
+    "sentence": "The new housing development broke ground at the construction site.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The new employee showed a real flare for public speaking.",
+    "wrongWord": "flare",
+    "correctWord": "flair",
+    "hasError": true
+  },
+  {
+    "sentence": "Please right your name and address on the registration form.",
+    "wrongWord": "right",
+    "correctWord": "write",
+    "hasError": true
+  },
+  {
+    "sentence": "The queen's rain lasted for more than four decades.",
+    "wrongWord": "rain",
+    "correctWord": "reign",
+    "hasError": true
+  },
+  {
+    "sentence": "Someone tried to steel the laptop from the coffee shop.",
+    "wrongWord": "steel",
+    "correctWord": "steal",
+    "hasError": true
+  },
+  {
+    "sentence": "The rescue team fired a flare into the night sky.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The concert was even better than we had expected.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The coal miner emerged from the shaft covered in dust.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "That restaurant is know longer serving brunch on Sundays.",
+    "wrongWord": "know",
+    "correctWord": "no",
+    "hasError": true
+  },
+  {
+    "sentence": "Things are not always what they seam at first glance.",
+    "wrongWord": "seam",
+    "correctWord": "seem",
+    "hasError": true
+  },
+  {
+    "sentence": "Once the introduction is finished, please precede to chapter two.",
+    "wrongWord": "precede",
+    "correctWord": "proceed",
+    "hasError": true
+  },
+  {
+    "sentence": "The peal of thunder startled everyone in the room.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Please keep your personnel belongings in a secure locker.",
+    "wrongWord": "personnel",
+    "correctWord": "personal",
+    "hasError": true
+  },
+  {
+    "sentence": "The chef had a flair for combining unexpected flavors.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "A large heard of bison blocked the highway for over an hour.",
+    "wrongWord": "heard",
+    "correctWord": "herd",
+    "hasError": true
+  },
+  {
+    "sentence": "You should ensure your car against theft and natural disasters.",
+    "wrongWord": "ensure",
+    "correctWord": "insure",
+    "hasError": true
+  },
+  {
+    "sentence": "He studied abroad in Japan for an entire semester.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The surgeon had to amputate the patience leg after the accident.",
+    "wrongWord": "patience",
+    "correctWord": "patient's",
+    "hasError": true
+  },
+  {
+    "sentence": "The fowl smelling garbage attracted a swarm of flies.",
+    "wrongWord": "fowl",
+    "correctWord": "foul",
+    "hasError": true
+  },
+  {
+    "sentence": "The dying man gasped for his final breathe.",
+    "wrongWord": "breathe",
+    "correctWord": "breath",
+    "hasError": true
+  },
+  {
+    "sentence": "He knew exactly what to say to calm the anxious crowd.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He took a deep breathe and stepped onto the stage.",
+    "wrongWord": "breathe",
+    "correctWord": "breath",
+    "hasError": true
+  },
+  {
+    "sentence": "The choir sang a beautiful him during the church service.",
+    "wrongWord": "him",
+    "correctWord": "hymn",
+    "hasError": true
+  },
+  {
+    "sentence": "We drove passed the old schoolhouse on the way to town.",
+    "wrongWord": "passed",
+    "correctWord": "past",
+    "hasError": true
+  },
+  {
+    "sentence": "She added dried currents to the scone batter.",
+    "wrongWord": "currents",
+    "correctWord": "currants",
+    "hasError": true
+  },
+  {
+    "sentence": "The burglar entered the house threw an unlocked window.",
+    "wrongWord": "threw",
+    "correctWord": "through",
+    "hasError": true
+  },
+  {
+    "sentence": "The detective was lead to the suspect by an anonymous tip.",
+    "wrongWord": "lead",
+    "correctWord": "led",
+    "hasError": true
+  },
+  {
+    "sentence": "The investors were looking for maximum prophet on their assets.",
+    "wrongWord": "prophet",
+    "correctWord": "profit",
+    "hasError": true
+  },
+  {
+    "sentence": "The taxi fair from downtown to the suburbs was outrageous.",
+    "wrongWord": "fair",
+    "correctWord": "fare",
+    "hasError": true
+  },
+  {
+    "sentence": "The city counsel voted to approve the new park development.",
+    "wrongWord": "counsel",
+    "correctWord": "council",
+    "hasError": true
+  },
+  {
+    "sentence": "The fans were routing for their team during the championship game.",
+    "wrongWord": "routing",
+    "correctWord": "rooting",
+    "hasError": true
+  },
+  {
+    "sentence": "He wanted to brake free from the monotony of his desk job.",
+    "wrongWord": "brake",
+    "correctWord": "break",
+    "hasError": true
+  },
+  {
+    "sentence": "Reading aloud in class always made her nervous.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The politician tried to canvas the entire neighborhood before the election.",
+    "wrongWord": "canvas",
+    "correctWord": "canvass",
+    "hasError": true
+  },
+  {
+    "sentence": "She herd a strange noise coming from the basement.",
+    "wrongWord": "herd",
+    "correctWord": "heard",
+    "hasError": true
+  },
+  {
+    "sentence": "Only male students were allowed to try out for the team.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The driver slammed on the breaks just in time.",
+    "wrongWord": "breaks",
+    "correctWord": "brakes",
+    "hasError": true
+  },
+  {
+    "sentence": "She knew the route to the library by heart.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She arrived at the party baring gifts for the host.",
+    "wrongWord": "baring",
+    "correctWord": "bearing",
+    "hasError": true
+  },
+  {
+    "sentence": "The detective tried to take a discrete peak through the window.",
+    "wrongWord": "peak",
+    "correctWord": "peek",
+    "hasError": true
+  },
+  {
+    "sentence": "The teacher complemented the student on her creative writing.",
+    "wrongWord": "complemented",
+    "correctWord": "complimented",
+    "hasError": true
+  },
+  {
+    "sentence": "The novelist spent weeks perfecting the final seen of her book.",
+    "wrongWord": "seen",
+    "correctWord": "scene",
+    "hasError": true
+  },
+  {
+    "sentence": "She is a woman of strong principals and moral character.",
+    "wrongWord": "principals",
+    "correctWord": "principles",
+    "hasError": true
+  },
+  {
+    "sentence": "The old roses will eventually dye if they are not watered.",
+    "wrongWord": "dye",
+    "correctWord": "die",
+    "hasError": true
+  },
+  {
+    "sentence": "The eminent scientist received the Nobel Prize last December.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "There was a lot at steak in the final round of negotiations.",
+    "wrongWord": "steak",
+    "correctWord": "stake",
+    "hasError": true
+  },
+  {
+    "sentence": "The coach tried to raise the team's moral before the big game.",
+    "wrongWord": "moral",
+    "correctWord": "morale",
+    "hasError": true
+  },
+  {
+    "sentence": "The legal clause in the contract invalidated the entire agreement.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The mechanic replaced the worn brake pads before the inspection.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The doctor recommended a regiment of daily stretching exercises.",
+    "wrongWord": "regiment",
+    "correctWord": "regimen",
+    "hasError": true
+  },
+  {
+    "sentence": "The guide lead the tourists through the ancient ruins.",
+    "wrongWord": "lead",
+    "correctWord": "led",
+    "hasError": true
+  },
+  {
+    "sentence": "The new policy will greatly affect employee morale.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The couple stood at the altar and exchanged their vows.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "We need to altar the plans before the construction begins.",
+    "wrongWord": "altar",
+    "correctWord": "alter",
+    "hasError": true
+  },
+  {
+    "sentence": "This is just a miner inconvenience in the grand scheme of things.",
+    "wrongWord": "miner",
+    "correctWord": "minor",
+    "hasError": true
+  },
+  {
+    "sentence": "The dual between the two swordsmen lasted nearly an hour.",
+    "wrongWord": "dual",
+    "correctWord": "duel",
+    "hasError": true
+  },
+  {
+    "sentence": "The quarterback through the ball fifty yards downfield.",
+    "wrongWord": "through",
+    "correctWord": "threw",
+    "hasError": true
+  },
+  {
+    "sentence": "The vintage aircraft was displayed inside the restored hangar.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The jeans she inherited from her mother determined her eye color.",
+    "wrongWord": "jeans",
+    "correctWord": "genes",
+    "hasError": true
+  },
+  {
+    "sentence": "She ordered a stake cooked medium rare at the steakhouse.",
+    "wrongWord": "stake",
+    "correctWord": "steak",
+    "hasError": true
+  },
+  {
+    "sentence": "The interrogator tried to illicit a confession from the suspect.",
+    "wrongWord": "illicit",
+    "correctWord": "elicit",
+    "hasError": true
+  },
+  {
+    "sentence": "She received many compliments on her wedding dress.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "We must ensure the safety of all passengers before departure.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Please pour the coffee into the ceramic mug.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She found a missing piece of the jigsaw puzzle under the couch.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The principle investor withdrew her funding at the last minute.",
+    "wrongWord": "principle",
+    "correctWord": "principal",
+    "hasError": true
+  },
+  {
+    "sentence": "She pealed the orange and offered half to her colleague.",
+    "wrongWord": "pealed",
+    "correctWord": "peeled",
+    "hasError": true
+  },
+  {
+    "sentence": "The students were completely board during the long lecture.",
+    "wrongWord": "board",
+    "correctWord": "bored",
+    "hasError": true
+  },
+  {
+    "sentence": "She has a natural flare for interior design and color palettes.",
+    "wrongWord": "flare",
+    "correctWord": "flair",
+    "hasError": true
+  },
+  {
+    "sentence": "The magician performed an amazing feet of illusion.",
+    "wrongWord": "feet",
+    "correctWord": "feat",
+    "hasError": true
+  },
+  {
+    "sentence": "The rebel troops used gorilla tactics to ambush the convoy.",
+    "wrongWord": "gorilla",
+    "correctWord": "guerrilla",
+    "hasError": true
+  },
+  {
+    "sentence": "She ordered a hot fudge sundae for desert.",
+    "wrongWord": "desert",
+    "correctWord": "dessert",
+    "hasError": true
+  },
+  {
+    "sentence": "The spy traveled threw enemy territory under cover of darkness.",
+    "wrongWord": "threw",
+    "correctWord": "through",
+    "hasError": true
+  },
+  {
+    "sentence": "The surgeon needed to operate on the patients soar knee.",
+    "wrongWord": "soar",
+    "correctWord": "sore",
+    "hasError": true
+  },
+  {
+    "sentence": "Please bring your laptop to the meeting tomorrow.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The boy through rocks into the pond and watched them skip.",
+    "wrongWord": "through",
+    "correctWord": "threw",
+    "hasError": true
+  },
+  {
+    "sentence": "The farmer used heavy shears to trim the sheep's wool.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Who's jacket is hanging on the back of the chair?",
+    "wrongWord": "Who's",
+    "correctWord": "Whose",
+    "hasError": true
+  },
+  {
+    "sentence": "The captain ordered the crew to hoist the sales.",
+    "wrongWord": "sales",
+    "correctWord": "sails",
+    "hasError": true
+  },
+  {
+    "sentence": "The horse's main was braided with ribbons for the show.",
+    "wrongWord": "main",
+    "correctWord": "mane",
+    "hasError": true
+  },
+  {
+    "sentence": "She walked down the isle to meet her future husband.",
+    "wrongWord": "isle",
+    "correctWord": "aisle",
+    "hasError": true
+  },
+  {
+    "sentence": "The army marched forth to meet the advancing enemy.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The whether was too unpredictable for sailing that day.",
+    "wrongWord": "whether",
+    "correctWord": "weather",
+    "hasError": true
+  },
+  {
+    "sentence": "You're welcome to use my notes for the exam.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The actor was perfectly cast in the lead roll.",
+    "wrongWord": "roll",
+    "correctWord": "role",
+    "hasError": true
+  },
+  {
+    "sentence": "The researchers had to pour over hundreds of documents.",
+    "wrongWord": "pour",
+    "correctWord": "pore",
+    "hasError": true
+  },
+  {
+    "sentence": "She needed to altar her travel plans due to the hurricane.",
+    "wrongWord": "altar",
+    "correctWord": "alter",
+    "hasError": true
+  },
+  {
+    "sentence": "The architect designed a stunning knew building for the downtown area.",
+    "wrongWord": "knew",
+    "correctWord": "new",
+    "hasError": true
+  },
+  {
+    "sentence": "A faint glow appeared on the horizon as dawn approached.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The climber lost her grip and began to slide down the shear cliff face.",
+    "wrongWord": "shear",
+    "correctWord": "sheer",
+    "hasError": true
+  },
+  {
+    "sentence": "She pressed the brake pedal firmly to stop the car.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The children played in their backyard all afternoon.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The whether outside was perfect for a day at the beach.",
+    "wrongWord": "whether",
+    "correctWord": "weather",
+    "hasError": true
+  },
+  {
+    "sentence": "She sought the counsel of a trusted mentor before deciding.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The church bells began to peel across the quiet village.",
+    "wrongWord": "peel",
+    "correctWord": "peal",
+    "hasError": true
+  },
+  {
+    "sentence": "The store sells stationary supplies like pens and notebooks.",
+    "wrongWord": "stationary",
+    "correctWord": "stationery",
+    "hasError": true
+  },
+  {
+    "sentence": "The politician gave a rousing speach at the rally.",
+    "wrongWord": "speach",
+    "correctWord": "speech",
+    "hasError": true
+  },
+  {
+    "sentence": "They decided to die the curtains a deep shade of blue.",
+    "wrongWord": "die",
+    "correctWord": "dye",
+    "hasError": true
+  },
+  {
+    "sentence": "She needed a short break from studying for the exam.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The runner had to stop and catch her breathe after the sprint.",
+    "wrongWord": "breathe",
+    "correctWord": "breath",
+    "hasError": true
+  },
+  {
+    "sentence": "The detective uncovered a grizzly scene at the abandoned warehouse.",
+    "wrongWord": "grizzly",
+    "correctWord": "grisly",
+    "hasError": true
+  },
+  {
+    "sentence": "The monks would prey every morning at dawn in the chapel.",
+    "wrongWord": "prey",
+    "correctWord": "pray",
+    "hasError": true
+  },
+  {
+    "sentence": "She was the sole owner of the family restaurant.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The glass will brake if you drop it on the concrete.",
+    "wrongWord": "brake",
+    "correctWord": "break",
+    "hasError": true
+  },
+  {
+    "sentence": "The council decided to censor the film for violent content.",
+    "wrongWord": "censor",
+    "correctWord": "censure",
+    "hasError": true
+  },
+  {
+    "sentence": "We drove passed several small towns on the highway.",
+    "wrongWord": "passed",
+    "correctWord": "past",
+    "hasError": true
+  },
+  {
+    "sentence": "The singer's powerful cords resonated throughout the concert hall.",
+    "wrongWord": "cords",
+    "correctWord": "chords",
+    "hasError": true
+  },
+  {
+    "sentence": "The lose knot came undone within seconds of tying it.",
+    "wrongWord": "lose",
+    "correctWord": "loose",
+    "hasError": true
+  },
+  {
+    "sentence": "The delivery driver followed the shortest route to save time.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The librarian asked patrons to read allowed during story hour.",
+    "wrongWord": "allowed",
+    "correctWord": "aloud",
+    "hasError": true
+  },
+  {
+    "sentence": "The suit was made by a skilled seamstress.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He drove in a perfectly strait line during the driving test.",
+    "wrongWord": "strait",
+    "correctWord": "straight",
+    "hasError": true
+  },
+  {
+    "sentence": "She wanted to altar the hemline of her vintage dress.",
+    "wrongWord": "altar",
+    "correctWord": "alter",
+    "hasError": true
+  },
+  {
+    "sentence": "He hit the breaks hard when the deer jumped into the road.",
+    "wrongWord": "breaks",
+    "correctWord": "brakes",
+    "hasError": true
+  },
+  {
+    "sentence": "She started her new job at the hospital last Monday.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The ancient profit warned the king of disaster.",
+    "wrongWord": "profit",
+    "correctWord": "prophet",
+    "hasError": true
+  },
+  {
+    "sentence": "She was bored enough to start counting the ceiling tiles.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The steep ascent left the climbers gasping for air.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The police will persecute anyone caught vandalizing the memorial.",
+    "wrongWord": "persecute",
+    "correctWord": "prosecute",
+    "hasError": true
+  },
+  {
+    "sentence": "There were only too options on the ballot this year.",
+    "wrongWord": "too",
+    "correctWord": "two",
+    "hasError": true
+  },
+  {
+    "sentence": "She was sent to the principals office for disrupting class.",
+    "wrongWord": "principals",
+    "correctWord": "principal's",
+    "hasError": true
+  },
+  {
+    "sentence": "The spy traveled under a clever guys to avoid detection.",
+    "wrongWord": "guys",
+    "correctWord": "guise",
+    "hasError": true
+  },
+  {
+    "sentence": "The defense team made a bold feign to confuse the opponents.",
+    "wrongWord": "feign",
+    "correctWord": "feint",
+    "hasError": true
+  },
+  {
+    "sentence": "Paris is the capitol of France and its largest city.",
+    "wrongWord": "capitol",
+    "correctWord": "capital",
+    "hasError": true
+  },
+  {
+    "sentence": "He was not conscience of the fact that everyone was watching.",
+    "wrongWord": "conscience",
+    "correctWord": "conscious",
+    "hasError": true
+  },
+  {
+    "sentence": "The cabin was built entirely of reclaimed wood.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She made a feint attempt to hide her disappointment.",
+    "wrongWord": "feint",
+    "correctWord": "faint",
+    "hasError": true
+  },
+  {
+    "sentence": "Street vendors pedal souvenirs outside the stadium gates.",
+    "wrongWord": "pedal",
+    "correctWord": "peddle",
+    "hasError": true
+  },
+  {
+    "sentence": "The machine sat idol in the factory during the strike.",
+    "wrongWord": "idol",
+    "correctWord": "idle",
+    "hasError": true
+  },
+  {
+    "sentence": "Time will heel all wounds, as the old saying goes.",
+    "wrongWord": "heel",
+    "correctWord": "heal",
+    "hasError": true
+  },
+  {
+    "sentence": "The marathon runner had blisters on her feat after the race.",
+    "wrongWord": "feat",
+    "correctWord": "feet",
+    "hasError": true
+  },
+  {
+    "sentence": "A heard of elephants crossed the savanna at dusk.",
+    "wrongWord": "heard",
+    "correctWord": "herd",
+    "hasError": true
+  },
+  {
+    "sentence": "The teacher told the class a fascinating tail about ancient Egypt.",
+    "wrongWord": "tail",
+    "correctWord": "tale",
+    "hasError": true
+  },
+  {
+    "sentence": "The strong ocean current pulled the swimmer further from shore.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The architect proposed a bold knew design for the museum.",
+    "wrongWord": "knew",
+    "correctWord": "new",
+    "hasError": true
+  },
+  {
+    "sentence": "The city counsel met to discuss the new zoning regulations.",
+    "wrongWord": "counsel",
+    "correctWord": "council",
+    "hasError": true
+  },
+  {
+    "sentence": "She tripped over the extension cord running across the floor.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The sole of his shoe was worn completely through.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The mountain peak was covered in snow year-round.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The blank canvas waited for the painter's first brushstroke.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Their going to announce the winner after lunch.",
+    "wrongWord": "Their",
+    "correctWord": "They're",
+    "hasError": true
+  },
+  {
+    "sentence": "The king's rein was marked by both progress and conflict.",
+    "wrongWord": "rein",
+    "correctWord": "reign",
+    "hasError": true
+  },
+  {
+    "sentence": "The carpenter measured the board twice before making the cut.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company's moral has improved since the new CEO took over.",
+    "wrongWord": "moral",
+    "correctWord": "morale",
+    "hasError": true
+  },
+  {
+    "sentence": "The child through a tantrum when told it was time for bed.",
+    "wrongWord": "through",
+    "correctWord": "threw",
+    "hasError": true
+  },
+  {
+    "sentence": "She wrapped the belt tightly around her waste.",
+    "wrongWord": "waste",
+    "correctWord": "waist",
+    "hasError": true
+  },
+  {
+    "sentence": "The coach tried to raise team moral with a pep talk.",
+    "wrongWord": "moral",
+    "correctWord": "morale",
+    "hasError": true
+  },
+  {
+    "sentence": "She poured her sole into every painting she created.",
+    "wrongWord": "sole",
+    "correctWord": "soul",
+    "hasError": true
+  },
+  {
+    "sentence": "The wait for the roller coaster was over two hours.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The painting was the soul piece remaining from the collection.",
+    "wrongWord": "soul",
+    "correctWord": "sole",
+    "hasError": true
+  },
+  {
+    "sentence": "They voted to raze everyone's salary by three percent.",
+    "wrongWord": "raze",
+    "correctWord": "raise",
+    "hasError": true
+  },
+  {
+    "sentence": "The old sailor told a gripping tail about surviving a shipwreck.",
+    "wrongWord": "tail",
+    "correctWord": "tale",
+    "hasError": true
+  },
+  {
+    "sentence": "She decided to weight until the sale began before buying.",
+    "wrongWord": "weight",
+    "correctWord": "wait",
+    "hasError": true
+  },
+  {
+    "sentence": "They left there umbrellas in the restaurant by mistake.",
+    "wrongWord": "there",
+    "correctWord": "their",
+    "hasError": true
+  },
+  {
+    "sentence": "The rebels attempted to over through the government.",
+    "wrongWord": "through",
+    "correctWord": "throw",
+    "hasError": true
+  },
+  {
+    "sentence": "The team's captain gave an inspiring speech before the game.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The runner's endurance was truly impressive during the race.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The students past the difficult exam with flying colors.",
+    "wrongWord": "past",
+    "correctWord": "passed",
+    "hasError": true
+  },
+  {
+    "sentence": "The athlete trained everyday to improve her stamina and speed.",
+    "wrongWord": "everyday",
+    "correctWord": "every day",
+    "hasError": true
+  },
+  {
+    "sentence": "The demolition crew planned to raise the condemned building.",
+    "wrongWord": "raise",
+    "correctWord": "raze",
+    "hasError": true
+  },
+  {
+    "sentence": "The baby guerilla clung tightly to its mother at the sanctuary.",
+    "wrongWord": "guerilla",
+    "correctWord": "gorilla",
+    "hasError": true
+  },
+  {
+    "sentence": "The attorney asked the court to wave all remaining charges.",
+    "wrongWord": "wave",
+    "correctWord": "waive",
+    "hasError": true
+  },
+  {
+    "sentence": "The child's feet were soar after the long hike.",
+    "wrongWord": "soar",
+    "correctWord": "sore",
+    "hasError": true
+  },
+  {
+    "sentence": "Pollution continues to effect wildlife in the region.",
+    "wrongWord": "effect",
+    "correctWord": "affect",
+    "hasError": true
+  },
+  {
+    "sentence": "The doctor examined the patience and recommended further testing.",
+    "wrongWord": "patience",
+    "correctWord": "patient",
+    "hasError": true
+  },
+  {
+    "sentence": "The sailor tied the not securely before leaving the dock.",
+    "wrongWord": "not",
+    "correctWord": "knot",
+    "hasError": true
+  },
+  {
+    "sentence": "The bright son warmed the sandy beach all afternoon.",
+    "wrongWord": "son",
+    "correctWord": "sun",
+    "hasError": true
+  },
+  {
+    "sentence": "She ordered a warm dinner roll with butter on the side.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The critic gave a harsh but fare review of the new film.",
+    "wrongWord": "fare",
+    "correctWord": "fair",
+    "hasError": true
+  },
+  {
+    "sentence": "I have know idea where the nearest gas station is.",
+    "wrongWord": "know",
+    "correctWord": "no",
+    "hasError": true
+  },
+  {
+    "sentence": "She decided to where her red dress to the gala.",
+    "wrongWord": "where",
+    "correctWord": "wear",
+    "hasError": true
+  },
+  {
+    "sentence": "The carpenter sanded the wood until it was perfectly smooth.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The new medication should lesson the severity of the symptoms.",
+    "wrongWord": "lesson",
+    "correctWord": "lessen",
+    "hasError": true
+  },
+  {
+    "sentence": "The mechanic inspected the break pads for signs of wear.",
+    "wrongWord": "break",
+    "correctWord": "brake",
+    "hasError": true
+  },
+  {
+    "sentence": "The peace symbol became iconic during the protest movement.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "You should insure that all the doors are locked before leaving.",
+    "wrongWord": "insure",
+    "correctWord": "ensure",
+    "hasError": true
+  },
+  {
+    "sentence": "They're planning a surprise birthday party for their mother.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She felt a deep sense of pride after completing the marathon.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The high tide washed seashells onto the shore.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She couldn't decide whether to take the job offer or stay.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The musician poured her sole into every performance.",
+    "wrongWord": "sole",
+    "correctWord": "soul",
+    "hasError": true
+  },
+  {
+    "sentence": "The beautiful sight of the sunset took her breath away.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The gardener had to weed the entire flower bed by hand.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The guerrilla at the zoo entertained the children all morning.",
+    "wrongWord": "guerrilla",
+    "correctWord": "gorilla",
+    "hasError": true
+  },
+  {
+    "sentence": "His curiosity was peeked by the mysterious letter.",
+    "wrongWord": "peeked",
+    "correctWord": "piqued",
+    "hasError": true
+  },
+  {
+    "sentence": "The captain ordered the crew to drop the anchor and moor the boat.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She knew she had the right to remain silent during questioning.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The seamstress fixed the torn seem on the winter coat.",
+    "wrongWord": "seem",
+    "correctWord": "seam",
+    "hasError": true
+  },
+  {
+    "sentence": "The ambassador used her considerable influence to broker a steal agreement.",
+    "wrongWord": "steal",
+    "correctWord": "steel",
+    "hasError": true
+  },
+  {
+    "sentence": "The pilot checked every gage on the instrument panel before takeoff.",
+    "wrongWord": "gage",
+    "correctWord": "gauge",
+    "hasError": true
+  },
+  {
+    "sentence": "The hiking trail offered a breathtaking view of the valley below.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The hare on her head was tangled from the wind.",
+    "wrongWord": "hare",
+    "correctWord": "hair",
+    "hasError": true
+  },
+  {
+    "sentence": "She threw the ball to her dog in the park.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The construction sight was blocked off with orange barriers.",
+    "wrongWord": "sight",
+    "correctWord": "site",
+    "hasError": true
+  },
+  {
+    "sentence": "The dress was completely made by a French maid.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The trees were completely bare after the autumn winds.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He finished in forth place at the state track meet.",
+    "wrongWord": "forth",
+    "correctWord": "fourth",
+    "hasError": true
+  },
+  {
+    "sentence": "Your absolutely right about the deadline being moved.",
+    "wrongWord": "Your",
+    "correctWord": "You're",
+    "hasError": true
+  },
+  {
+    "sentence": "She gave him sound advise about managing his finances.",
+    "wrongWord": "advise",
+    "correctWord": "advice",
+    "hasError": true
+  },
+  {
+    "sentence": "She lost a peace of her luggage during the layover.",
+    "wrongWord": "peace",
+    "correctWord": "piece",
+    "hasError": true
+  },
+  {
+    "sentence": "The child through the ball over the neighbor's fence.",
+    "wrongWord": "through",
+    "correctWord": "threw",
+    "hasError": true
+  },
+  {
+    "sentence": "The department store had massive sales during the holiday season.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He couldn't here the announcement over the loud crowd.",
+    "wrongWord": "here",
+    "correctWord": "hear",
+    "hasError": true
+  },
+  {
+    "sentence": "Can I have a peace of that chocolate cake?",
+    "wrongWord": "peace",
+    "correctWord": "piece",
+    "hasError": true
+  },
+  {
+    "sentence": "She wore her everyday clothes to the casual brunch.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The senator tried to elicit support for the new healthcare bill.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She took a quick peak at the surprise before the party.",
+    "wrongWord": "peak",
+    "correctWord": "peek",
+    "hasError": true
+  },
+  {
+    "sentence": "The company will not except returns without a receipt.",
+    "wrongWord": "except",
+    "correctWord": "accept",
+    "hasError": true
+  },
+  {
+    "sentence": "The carpenter used a plain to smooth the rough edges of the wood.",
+    "wrongWord": "plain",
+    "correctWord": "plane",
+    "hasError": true
+  },
+  {
+    "sentence": "The country faces a duel threat of drought and flooding.",
+    "wrongWord": "duel",
+    "correctWord": "dual",
+    "hasError": true
+  },
+  {
+    "sentence": "The pipes were made of lead, which posed a health risk.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The pirates buried there treasure on a remote island.",
+    "wrongWord": "there",
+    "correctWord": "their",
+    "hasError": true
+  },
+  {
+    "sentence": "The pharmacist filled the wrong subscription for the patient.",
+    "wrongWord": "subscription",
+    "correctWord": "prescription",
+    "hasError": true
+  },
+  {
+    "sentence": "The spy passed secret information threw a network of contacts.",
+    "wrongWord": "threw",
+    "correctWord": "through",
+    "hasError": true
+  },
+  {
+    "sentence": "The rider pulled on the reigns to slow the horse to a trot.",
+    "wrongWord": "reigns",
+    "correctWord": "reins",
+    "hasError": true
+  },
+  {
+    "sentence": "The crowd let out a collective grown when the announcement was made.",
+    "wrongWord": "grown",
+    "correctWord": "groan",
+    "hasError": true
+  },
+  {
+    "sentence": "She made a discrete inquiry about the available positions.",
+    "wrongWord": "discrete",
+    "correctWord": "discreet",
+    "hasError": true
+  },
+  {
+    "sentence": "First add the flour, than stir in the eggs one at a time.",
+    "wrongWord": "than",
+    "correctWord": "then",
+    "hasError": true
+  },
+  {
+    "sentence": "The students formed a study group to prepare for finals.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He was vein about his appearance and spent hours grooming.",
+    "wrongWord": "vein",
+    "correctWord": "vain",
+    "hasError": true
+  },
+  {
+    "sentence": "She picked up the male from the mailbox every afternoon.",
+    "wrongWord": "male",
+    "correctWord": "mail",
+    "hasError": true
+  },
+  {
+    "sentence": "The country imposed a new tariff on imported steal.",
+    "wrongWord": "steal",
+    "correctWord": "steel",
+    "hasError": true
+  },
+  {
+    "sentence": "She needed to ensure her jewelry before traveling abroad.",
+    "wrongWord": "ensure",
+    "correctWord": "insure",
+    "hasError": true
+  },
+  {
+    "sentence": "She could not remember where she had parked the car.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She wore her favorite pair of genes to the picnic.",
+    "wrongWord": "genes",
+    "correctWord": "jeans",
+    "hasError": true
+  },
+  {
+    "sentence": "The new regulation will effect how businesses operate.",
+    "wrongWord": "effect",
+    "correctWord": "affect",
+    "hasError": true
+  },
+  {
+    "sentence": "He played the leading role in the school production.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company made a healthy prophet in the first quarter.",
+    "wrongWord": "prophet",
+    "correctWord": "profit",
+    "hasError": true
+  },
+  {
+    "sentence": "The rain soaked through her jacket within minutes.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The airplane's decent was smooth despite the turbulence earlier.",
+    "wrongWord": "decent",
+    "correctWord": "descent",
+    "hasError": true
+  },
+  {
+    "sentence": "The musician struck a haunting cord on the old piano.",
+    "wrongWord": "cord",
+    "correctWord": "chord",
+    "hasError": true
+  },
+  {
+    "sentence": "She had a guilty conscience after lying to her best friend.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "A hale of bullets rained down on the soldiers.",
+    "wrongWord": "hale",
+    "correctWord": "hail",
+    "hasError": true
+  },
+  {
+    "sentence": "She braided her hair before the morning swim class.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The painter added a beautiful boarder around the portrait.",
+    "wrongWord": "boarder",
+    "correctWord": "border",
+    "hasError": true
+  },
+  {
+    "sentence": "Her feat were sore after walking ten miles in sandals.",
+    "wrongWord": "feat",
+    "correctWord": "feet",
+    "hasError": true
+  },
+  {
+    "sentence": "The two rivals agreed to settle the matter with a dual at dawn.",
+    "wrongWord": "dual",
+    "correctWord": "duel",
+    "hasError": true
+  },
+  {
+    "sentence": "The artisan used gold leaf to guild the picture frame.",
+    "wrongWord": "guild",
+    "correctWord": "gild",
+    "hasError": true
+  },
+  {
+    "sentence": "Throwing away good food is a terrible waist of resources.",
+    "wrongWord": "waist",
+    "correctWord": "waste",
+    "hasError": true
+  },
+  {
+    "sentence": "She enrolled in a photography course at the community college.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She broke a peace of the cookie and shared it with her friend.",
+    "wrongWord": "peace",
+    "correctWord": "piece",
+    "hasError": true
+  },
+  {
+    "sentence": "The soldier showed incredible patients during the long siege.",
+    "wrongWord": "patients",
+    "correctWord": "patience",
+    "hasError": true
+  },
+  {
+    "sentence": "The new employee's presents was immediately felt in the office.",
+    "wrongWord": "presents",
+    "correctWord": "presence",
+    "hasError": true
+  },
+  {
+    "sentence": "The rescue team sailed threw the choppy waters at dawn.",
+    "wrongWord": "threw",
+    "correctWord": "through",
+    "hasError": true
+  },
+  {
+    "sentence": "The bolder rolled down the hillside and crashed into the road.",
+    "wrongWord": "bolder",
+    "correctWord": "boulder",
+    "hasError": true
+  },
+  {
+    "sentence": "He ordered a juicy steak cooked medium well.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The mechanic needed to replace the ball baring in the engine.",
+    "wrongWord": "baring",
+    "correctWord": "bearing",
+    "hasError": true
+  },
+  {
+    "sentence": "The new regulation will directly effect how we process orders.",
+    "wrongWord": "effect",
+    "correctWord": "affect",
+    "hasError": true
+  },
+  {
+    "sentence": "The suspect eluded capture for nearly three weeks.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The recipe called for a half cup of whole wheat flower.",
+    "wrongWord": "flower",
+    "correctWord": "flour",
+    "hasError": true
+  },
+  {
+    "sentence": "Please do not medal in your sister's personal affairs.",
+    "wrongWord": "medal",
+    "correctWord": "meddle",
+    "hasError": true
+  },
+  {
+    "sentence": "They want to altar the design before production starts.",
+    "wrongWord": "altar",
+    "correctWord": "alter",
+    "hasError": true
+  },
+  {
+    "sentence": "He paid her a sincere complement on her public speaking skills.",
+    "wrongWord": "complement",
+    "correctWord": "compliment",
+    "hasError": true
+  },
+  {
+    "sentence": "Pets are not allowed inside the grocery store.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The author's new book was a thinly veiled allusion to real events.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Thousands of refugees emigrated to the country seeking asylum.",
+    "wrongWord": "emigrated",
+    "correctWord": "immigrated",
+    "hasError": true
+  },
+  {
+    "sentence": "The weather has been unusually warm for this time of year.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The fisherman through his net wide across the shallow waters.",
+    "wrongWord": "through",
+    "correctWord": "threw",
+    "hasError": true
+  },
+  {
+    "sentence": "The prosecutor presented damning evidence to the jury.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The car has dual airbags for added safety.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She felt feint after standing in the hot sun all afternoon.",
+    "wrongWord": "feint",
+    "correctWord": "faint",
+    "hasError": true
+  },
+  {
+    "sentence": "She felt no guilt about taking a personal day from work.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The tutor gave a valuable lessen on time management.",
+    "wrongWord": "lessen",
+    "correctWord": "lesson",
+    "hasError": true
+  },
+  {
+    "sentence": "He pored himself a glass of water from the pitcher.",
+    "wrongWord": "pored",
+    "correctWord": "poured",
+    "hasError": true
+  },
+  {
+    "sentence": "The climbers rested at the mountain's peek before descending.",
+    "wrongWord": "peek",
+    "correctWord": "peak",
+    "hasError": true
+  },
+  {
+    "sentence": "The climber secured the chord to the harness before descending.",
+    "wrongWord": "chord",
+    "correctWord": "cord",
+    "hasError": true
+  },
+  {
+    "sentence": "The guest of honor arrived fashionably late to the gala.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Be careful not to loose your passport while traveling abroad.",
+    "wrongWord": "loose",
+    "correctWord": "lose",
+    "hasError": true
+  },
+  {
+    "sentence": "The fairy tale ended with the prince rescuing the kingdom.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Your the best candidate for the promotion this year.",
+    "wrongWord": "Your",
+    "correctWord": "You're",
+    "hasError": true
+  },
+  {
+    "sentence": "The contractor provided a detailed estimate for the renovation.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He couldn't help but stair at the strange painting on the wall.",
+    "wrongWord": "stair",
+    "correctWord": "stare",
+    "hasError": true
+  },
+  {
+    "sentence": "He decided to pedal his bicycle all the way to school.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company turned a healthy profit in its second quarter.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The old wound began to heel after proper treatment.",
+    "wrongWord": "heel",
+    "correctWord": "heal",
+    "hasError": true
+  },
+  {
+    "sentence": "We cannot alter the schedule at this late stage.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She gave the report directly to hymn after the meeting.",
+    "wrongWord": "hymn",
+    "correctWord": "him",
+    "hasError": true
+  },
+  {
+    "sentence": "The realtor showed us a house with a spacious seller underneath.",
+    "wrongWord": "seller",
+    "correctWord": "cellar",
+    "hasError": true
+  },
+  {
+    "sentence": "My grades are much better then they were last semester.",
+    "wrongWord": "then",
+    "correctWord": "than",
+    "hasError": true
+  },
+  {
+    "sentence": "The senator walked up the steps of the Capitol building.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He played a key role in the company's turnaround.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company offered an extended warrantee on all appliances.",
+    "wrongWord": "warrantee",
+    "correctWord": "warranty",
+    "hasError": true
+  },
+  {
+    "sentence": "The lecturer made an obscure illusion to a medieval text.",
+    "wrongWord": "illusion",
+    "correctWord": "allusion",
+    "hasError": true
+  },
+  {
+    "sentence": "The congregation sang a beautiful him to close the service.",
+    "wrongWord": "him",
+    "correctWord": "hymn",
+    "hasError": true
+  },
+  {
+    "sentence": "Please weight here while I check with the manager.",
+    "wrongWord": "weight",
+    "correctWord": "wait",
+    "hasError": true
+  },
+  {
+    "sentence": "Patience is a virtue, especially when dealing with traffic.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The red wine was the perfect compliment to the steak dinner.",
+    "wrongWord": "compliment",
+    "correctWord": "complement",
+    "hasError": true
+  },
+  {
+    "sentence": "The artist stretched the canvass over the wooden frame.",
+    "wrongWord": "canvass",
+    "correctWord": "canvas",
+    "hasError": true
+  },
+  {
+    "sentence": "The lessen learned from the experience shaped her entire career.",
+    "wrongWord": "lessen",
+    "correctWord": "lesson",
+    "hasError": true
+  },
+  {
+    "sentence": "From that day fourth, she promised to be more careful.",
+    "wrongWord": "fourth",
+    "correctWord": "forth",
+    "hasError": true
+  },
+  {
+    "sentence": "The professor asked the students to right a five-page essay.",
+    "wrongWord": "right",
+    "correctWord": "write",
+    "hasError": true
+  },
+  {
+    "sentence": "You seem tired today; did you sleep well last night?",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The nurse recorded the patience vital signs every hour.",
+    "wrongWord": "patience",
+    "correctWord": "patient's",
+    "hasError": true
+  },
+  {
+    "sentence": "I need to go to the pharmacy before it closes.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The cowboy heard the cattle across the open plains.",
+    "wrongWord": "heard",
+    "correctWord": "herded",
+    "hasError": true
+  },
+  {
+    "sentence": "The patient's conscience level improved after the medication.",
+    "wrongWord": "conscience",
+    "correctWord": "conscious",
+    "hasError": true
+  },
+  {
+    "sentence": "The pilot taxied the plane into the hanger after landing.",
+    "wrongWord": "hanger",
+    "correctWord": "hangar",
+    "hasError": true
+  },
+  {
+    "sentence": "His parents chose to immigrate from Italy when he was a child.",
+    "wrongWord": "immigrate",
+    "correctWord": "emigrate",
+    "hasError": true
+  },
+  {
+    "sentence": "Several board members voiced their descent against the merger.",
+    "wrongWord": "descent",
+    "correctWord": "dissent",
+    "hasError": true
+  },
+  {
+    "sentence": "The ferry transported passengers across the straight every hour.",
+    "wrongWord": "straight",
+    "correctWord": "strait",
+    "hasError": true
+  },
+  {
+    "sentence": "She refused to steal even when she was desperate for food.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Currant events were always discussed in her social studies class.",
+    "wrongWord": "Currant",
+    "correctWord": "Current",
+    "hasError": true
+  },
+  {
+    "sentence": "He gave a peel of laughter at the comedian's joke.",
+    "wrongWord": "peel",
+    "correctWord": "peal",
+    "hasError": true
+  },
+  {
+    "sentence": "He preferred to take the scenic root along the coastline.",
+    "wrongWord": "root",
+    "correctWord": "route",
+    "hasError": true
+  },
+  {
+    "sentence": "Take a deep breathe before you begin the presentation.",
+    "wrongWord": "breathe",
+    "correctWord": "breath",
+    "hasError": true
+  },
+  {
+    "sentence": "It was hard to breath at such a high altitude.",
+    "wrongWord": "breath",
+    "correctWord": "breathe",
+    "hasError": true
+  },
+  {
+    "sentence": "She wore a lose fitting jacket over her workout clothes.",
+    "wrongWord": "lose",
+    "correctWord": "loose",
+    "hasError": true
+  },
+  {
+    "sentence": "She used a knife to peal the skin off the apple.",
+    "wrongWord": "peal",
+    "correctWord": "peel",
+    "hasError": true
+  },
+  {
+    "sentence": "The dentist asked all of her patience to fill out new forms.",
+    "wrongWord": "patience",
+    "correctWord": "patients",
+    "hasError": true
+  },
+  {
+    "sentence": "The barber used electric shears to trim the boy's hair.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She ate a light breakfast before heading to the gym.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The ships navigated the narrow straight between the two islands.",
+    "wrongWord": "straight",
+    "correctWord": "strait",
+    "hasError": true
+  },
+  {
+    "sentence": "She tide her shoelaces before stepping onto the running track.",
+    "wrongWord": "tide",
+    "correctWord": "tied",
+    "hasError": true
+  },
+  {
+    "sentence": "He wanted to right a letter of apology to his neighbor.",
+    "wrongWord": "right",
+    "correctWord": "write",
+    "hasError": true
+  },
+  {
+    "sentence": "She couldn't figure out weather to accept the job offer.",
+    "wrongWord": "weather",
+    "correctWord": "whether",
+    "hasError": true
+  },
+  {
+    "sentence": "The spicy salsa was a perfect complement to the grilled fish.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The doctor visited all of her patients before noon.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She poured milk over her serial and sat down to eat.",
+    "wrongWord": "serial",
+    "correctWord": "cereal",
+    "hasError": true
+  },
+  {
+    "sentence": "The teacher handed out presence to students on the last day.",
+    "wrongWord": "presence",
+    "correctWord": "presents",
+    "hasError": true
+  },
+  {
+    "sentence": "The counselor was paid to advice students on college choices.",
+    "wrongWord": "advice",
+    "correctWord": "advise",
+    "hasError": true
+  },
+  {
+    "sentence": "The fox's bushy tale swished as it darted through the garden.",
+    "wrongWord": "tale",
+    "correctWord": "tail",
+    "hasError": true
+  },
+  {
+    "sentence": "Everyone passed the exam except for two students.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "An imminent threat of flooding forced the evacuation of the town.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The diplomats finally negotiated a lasting piece between the two nations.",
+    "wrongWord": "piece",
+    "correctWord": "peace",
+    "hasError": true
+  },
+  {
+    "sentence": "The children were asked to weight in line for their turn.",
+    "wrongWord": "weight",
+    "correctWord": "wait",
+    "hasError": true
+  },
+  {
+    "sentence": "His family posted bail and he was released that evening.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Its important to drink plenty of water during the summer.",
+    "wrongWord": "Its",
+    "correctWord": "It's",
+    "hasError": true
+  },
+  {
+    "sentence": "She wore a beautiful broach on the collar of her coat.",
+    "wrongWord": "broach",
+    "correctWord": "brooch",
+    "hasError": true
+  },
+  {
+    "sentence": "We ate dinner and then went for a walk along the river.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The team's captain lead by example both on and off the field.",
+    "wrongWord": "lead",
+    "correctWord": "led",
+    "hasError": true
+  },
+  {
+    "sentence": "She caught the morning train to the city center.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The bus fair has increased by twenty cents this month.",
+    "wrongWord": "fair",
+    "correctWord": "fare",
+    "hasError": true
+  },
+  {
+    "sentence": "The car remained stationery in the parking lot all weekend.",
+    "wrongWord": "stationery",
+    "correctWord": "stationary",
+    "hasError": true
+  },
+  {
+    "sentence": "The initiation rights of the ancient tribe were kept secret.",
+    "wrongWord": "rights",
+    "correctWord": "rites",
+    "hasError": true
+  },
+  {
+    "sentence": "The loose floorboard creaked every time someone stepped on it.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The guerrilla warfare tactics confused the conventional army.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Everyone was invited accept the two interns.",
+    "wrongWord": "accept",
+    "correctWord": "except",
+    "hasError": true
+  },
+  {
+    "sentence": "The reporter tried to elicit more details about the scandal.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The winding staircase led to a hidden room in the tower.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The rising tied trapped several beachgoers near the cliffs.",
+    "wrongWord": "tied",
+    "correctWord": "tide",
+    "hasError": true
+  },
+  {
+    "sentence": "The financial advisor helped her invest wisely.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The survey asked residents to weight in on the proposed changes.",
+    "wrongWord": "weight",
+    "correctWord": "weigh",
+    "hasError": true
+  },
+  {
+    "sentence": "She asked for a peace of the birthday cake.",
+    "wrongWord": "peace",
+    "correctWord": "piece",
+    "hasError": true
+  },
+  {
+    "sentence": "The airplane began its descent toward the runway.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The investors were weary of putting money into the startup.",
+    "wrongWord": "weary",
+    "correctWord": "wary",
+    "hasError": true
+  },
+  {
+    "sentence": "Hawks are known to prey on smaller birds and rodents.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The nonprofit organization reinvested all of its prophets.",
+    "wrongWord": "prophets",
+    "correctWord": "profits",
+    "hasError": true
+  },
+  {
+    "sentence": "She passed the salt to her neighbor at the dinner table.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The temperature climbed higher than expected this afternoon.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "A thunderstorm appeared eminent as dark clouds gathered overhead.",
+    "wrongWord": "eminent",
+    "correctWord": "imminent",
+    "hasError": true
+  },
+  {
+    "sentence": "She could barely bare the weight of the heavy suitcase.",
+    "wrongWord": "bare",
+    "correctWord": "bear",
+    "hasError": true
+  },
+  {
+    "sentence": "The ancient prophets warned of impending doom and destruction.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The loose gravel made the path treacherous for hikers.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The professor asked us to sight our sources using APA format.",
+    "wrongWord": "sight",
+    "correctWord": "cite",
+    "hasError": true
+  },
+  {
+    "sentence": "His presence alone was enough to calm the nervous crowd.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The mail carrier delivered a package to the wrong address.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "A silverback gorilla can weigh over four hundred pounds.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The farmer heard the cattle toward the watering hole.",
+    "wrongWord": "heard",
+    "correctWord": "herded",
+    "hasError": true
+  },
+  {
+    "sentence": "The dog wagged it's tail when the owner came home.",
+    "wrongWord": "it's",
+    "correctWord": "its",
+    "hasError": true
+  },
+  {
+    "sentence": "The garden had groan wild over the abandoned summer months.",
+    "wrongWord": "groan",
+    "correctWord": "grown",
+    "hasError": true
+  },
+  {
+    "sentence": "She tripped on the bottom stare and twisted her ankle.",
+    "wrongWord": "stare",
+    "correctWord": "stair",
+    "hasError": true
+  },
+  {
+    "sentence": "The historian spent decades studying the civil war era.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The company tried to ensure long-term customer loyalty.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "Volunteers canvas the neighborhood to gather petition signatures.",
+    "wrongWord": "canvas",
+    "correctWord": "canvass",
+    "hasError": true
+  },
+  {
+    "sentence": "We walked through the forest to reach the campsite.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The steel beams were delivered to the construction sight.",
+    "wrongWord": "sight",
+    "correctWord": "site",
+    "hasError": true
+  },
+  {
+    "sentence": "The general lead his troops into battle at dawn.",
+    "wrongWord": "lead",
+    "correctWord": "led",
+    "hasError": true
+  },
+  {
+    "sentence": "The personal department handles all hiring and termination matters.",
+    "wrongWord": "personal",
+    "correctWord": "personnel",
+    "hasError": true
+  },
+  {
+    "sentence": "The conductor raised his baron and the orchestra began to play.",
+    "wrongWord": "baron",
+    "correctWord": "baton",
+    "hasError": true
+  },
+  {
+    "sentence": "The researcher forgot to sight her sources in the paper.",
+    "wrongWord": "sight",
+    "correctWord": "cite",
+    "hasError": true
+  },
+  {
+    "sentence": "She used a bright die to color the Easter eggs.",
+    "wrongWord": "die",
+    "correctWord": "dye",
+    "hasError": true
+  },
+  {
+    "sentence": "You're going to love the new restaurant downtown.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The king's long rain brought stability to the troubled kingdom.",
+    "wrongWord": "rain",
+    "correctWord": "reign",
+    "hasError": true
+  },
+  {
+    "sentence": "The baby crawled across the floor and grabbed the cat's tale.",
+    "wrongWord": "tale",
+    "correctWord": "tail",
+    "hasError": true
+  },
+  {
+    "sentence": "The wound will heal quickly if you keep it clean and dry.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The guitar chord rang out across the empty auditorium.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The magician used a clever feign to distract the audience.",
+    "wrongWord": "feign",
+    "correctWord": "feint",
+    "hasError": true
+  },
+  {
+    "sentence": "The taxi fare from the airport was surprisingly reasonable.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The hikers needed to breath deeply at the high altitude.",
+    "wrongWord": "breath",
+    "correctWord": "breathe",
+    "hasError": true
+  },
+  {
+    "sentence": "The weather vein on the farmhouse spun wildly in the storm.",
+    "wrongWord": "vein",
+    "correctWord": "vane",
+    "hasError": true
+  },
+  {
+    "sentence": "No talking is aloud during the examination period.",
+    "wrongWord": "aloud",
+    "correctWord": "allowed",
+    "hasError": true
+  },
+  {
+    "sentence": "The bridge was constructed from reinforced steal and concrete.",
+    "wrongWord": "steal",
+    "correctWord": "steel",
+    "hasError": true
+  },
+  {
+    "sentence": "The sheer size of the cathedral left the tourists speechless.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She took the stares two at a time to reach the top floor.",
+    "wrongWord": "stares",
+    "correctWord": "stairs",
+    "hasError": true
+  },
+  {
+    "sentence": "The waiter brought the check to there table.",
+    "wrongWord": "there",
+    "correctWord": "their",
+    "hasError": true
+  },
+  {
+    "sentence": "Always site your references when writing an academic paper.",
+    "wrongWord": "site",
+    "correctWord": "cite",
+    "hasError": true
+  },
+  {
+    "sentence": "We need to be discrete about the surprise party plans.",
+    "wrongWord": "discrete",
+    "correctWord": "discreet",
+    "hasError": true
+  },
+  {
+    "sentence": "The pharmacist measured the exact does of liquid medicine.",
+    "wrongWord": "does",
+    "correctWord": "dose",
+    "hasError": true
+  },
+  {
+    "sentence": "Time will eventually heel the emotional wounds from the loss.",
+    "wrongWord": "heel",
+    "correctWord": "heal",
+    "hasError": true
+  },
+  {
+    "sentence": "The club will except applications until the end of the month.",
+    "wrongWord": "except",
+    "correctWord": "accept",
+    "hasError": true
+  },
+  {
+    "sentence": "Each guessed at the hotel received a welcome basket.",
+    "wrongWord": "guessed",
+    "correctWord": "guest",
+    "hasError": true
+  },
+  {
+    "sentence": "She took a weak off work to recover from the surgery.",
+    "wrongWord": "weak",
+    "correctWord": "week",
+    "hasError": true
+  },
+  {
+    "sentence": "She needed to by new shoes for the upcoming marathon.",
+    "wrongWord": "by",
+    "correctWord": "buy",
+    "hasError": true
+  },
+  {
+    "sentence": "The company decided to raise the minimum wage for all employees.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The umpire called a foul ball on the third pitch.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The lesson on fractions was particularly difficult for the class.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The naval officer commanded a fleet of destroyers.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She couldn't figure out weather to laugh or cry at the news.",
+    "wrongWord": "weather",
+    "correctWord": "whether",
+    "hasError": true
+  },
+  {
+    "sentence": "The children were aloud to stay up past their bedtime.",
+    "wrongWord": "aloud",
+    "correctWord": "allowed",
+    "hasError": true
+  },
+  {
+    "sentence": "The maid of honor gave a beautiful tost at the reception.",
+    "wrongWord": "tost",
+    "correctWord": "toast",
+    "hasError": true
+  },
+  {
+    "sentence": "The bakery sells the best desert in the entire neighborhood.",
+    "wrongWord": "desert",
+    "correctWord": "dessert",
+    "hasError": true
+  },
+  {
+    "sentence": "The barn was born down during the severe thunderstorm.",
+    "wrongWord": "born",
+    "correctWord": "borne",
+    "hasError": true
+  },
+  {
+    "sentence": "The gorilla fighters hid in the dense jungle for weeks.",
+    "wrongWord": "gorilla",
+    "correctWord": "guerrilla",
+    "hasError": true
+  },
+  {
+    "sentence": "The soldiers were tried for desertion after fleeing the battlefield.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He couldn't seam to find his car keys anywhere.",
+    "wrongWord": "seam",
+    "correctWord": "seem",
+    "hasError": true
+  },
+  {
+    "sentence": "The mountaineers celebrated their successful assent to the summit.",
+    "wrongWord": "assent",
+    "correctWord": "ascent",
+    "hasError": true
+  },
+  {
+    "sentence": "The committee gave its ascent to the proposed changes.",
+    "wrongWord": "ascent",
+    "correctWord": "assent",
+    "hasError": true
+  },
+  {
+    "sentence": "The team captain lead the warm-up drills every morning.",
+    "wrongWord": "lead",
+    "correctWord": "led",
+    "hasError": true
+  },
+  {
+    "sentence": "The campaign team will canvas every house on the block.",
+    "wrongWord": "canvas",
+    "correctWord": "canvass",
+    "hasError": true
+  },
+  {
+    "sentence": "The sandpaper had a very course texture.",
+    "wrongWord": "course",
+    "correctWord": "coarse",
+    "hasError": true
+  },
+  {
+    "sentence": "She writes in her dairy every night before going to sleep.",
+    "wrongWord": "dairy",
+    "correctWord": "diary",
+    "hasError": true
+  },
+  {
+    "sentence": "The farmer raised domestic fowl including chickens and ducks.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "All his efforts were in vein, as the project was cancelled.",
+    "wrongWord": "vein",
+    "correctWord": "vain",
+    "hasError": true
+  },
+  {
+    "sentence": "The building's foundation was made of reinforced steal.",
+    "wrongWord": "steal",
+    "correctWord": "steel",
+    "hasError": true
+  },
+  {
+    "sentence": "The patient was barely conscience after the anesthesia wore off.",
+    "wrongWord": "conscience",
+    "correctWord": "conscious",
+    "hasError": true
+  },
+  {
+    "sentence": "She decided to break the news gently to her family.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The weather vain on the barn pointed north during the storm.",
+    "wrongWord": "vain",
+    "correctWord": "vane",
+    "hasError": true
+  },
+  {
+    "sentence": "It's going to be a beautiful day for the outdoor ceremony.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "She new the answer but was too shy to raise her hand.",
+    "wrongWord": "new",
+    "correctWord": "knew",
+    "hasError": true
+  },
+  {
+    "sentence": "Genetics research has identified genes associated with longevity.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The principle reason for the delay was a supply chain issue.",
+    "wrongWord": "principle",
+    "correctWord": "principal",
+    "hasError": true
+  },
+  {
+    "sentence": "The vampire hunter drove a wooden steak through the creature's heart.",
+    "wrongWord": "steak",
+    "correctWord": "stake",
+    "hasError": true
+  },
+  {
+    "sentence": "The morale of the story is to always tell the truth.",
+    "wrongWord": "morale",
+    "correctWord": "moral",
+    "hasError": true
+  },
+  {
+    "sentence": "His guilty conscious kept him awake all night.",
+    "wrongWord": "conscious",
+    "correctWord": "conscience",
+    "hasError": true
+  },
+  {
+    "sentence": "The teacher assigned homework over the holiday break.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The passengers were asked to bored the plane immediately.",
+    "wrongWord": "bored",
+    "correctWord": "board",
+    "hasError": true
+  },
+  {
+    "sentence": "Tourists gathered on the steps of the Capitol to take photos.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "There is a clause in the lease that prohibits loud music after ten.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The county fare featured a pie-eating contest and live music.",
+    "wrongWord": "fare",
+    "correctWord": "fair",
+    "hasError": true
+  },
+  {
+    "sentence": "I would advice you to hire a lawyer before signing anything.",
+    "wrongWord": "advice",
+    "correctWord": "advise",
+    "hasError": true
+  },
+  {
+    "sentence": "The tropical storm had a devastating affect on the coastal town.",
+    "wrongWord": "affect",
+    "correctWord": "effect",
+    "hasError": true
+  },
+  {
+    "sentence": "The professor was an imminent scholar in the field of genetics.",
+    "wrongWord": "imminent",
+    "correctWord": "eminent",
+    "hasError": true
+  },
+  {
+    "sentence": "She bought new stationary for writing thank-you notes.",
+    "wrongWord": "stationary",
+    "correctWord": "stationery",
+    "hasError": true
+  },
+  {
+    "sentence": "He grabbed the reigns of the horse and galloped away.",
+    "wrongWord": "reigns",
+    "correctWord": "reins",
+    "hasError": true
+  },
+  {
+    "sentence": "We decided to insure the house against flood damage.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "His guilty conscious kept him from sleeping peacefully.",
+    "wrongWord": "conscious",
+    "correctWord": "conscience",
+    "hasError": true
+  },
+  {
+    "sentence": "If you don't tighten your grip, you'll loose the rope.",
+    "wrongWord": "loose",
+    "correctWord": "lose",
+    "hasError": true
+  },
+  {
+    "sentence": "He would rather chop would than mow the lawn.",
+    "wrongWord": "would",
+    "correctWord": "wood",
+    "hasError": true
+  },
+  {
+    "sentence": "The general ordered a full retreat from the eastern flank.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He bought a bouquet of flour for his mother's birthday.",
+    "wrongWord": "flour",
+    "correctWord": "flower",
+    "hasError": true
+  },
+  {
+    "sentence": "The whether forecast calls for snow throughout the weekend.",
+    "wrongWord": "whether",
+    "correctWord": "weather",
+    "hasError": true
+  },
+  {
+    "sentence": "The detective was tracking a cereal burglar across the county.",
+    "wrongWord": "cereal",
+    "correctWord": "serial",
+    "hasError": true
+  },
+  {
+    "sentence": "The teacher asked who's notebook was left on the desk.",
+    "wrongWord": "who's",
+    "correctWord": "whose",
+    "hasError": true
+  },
+  {
+    "sentence": "The distress flair lit up the dark ocean sky.",
+    "wrongWord": "flair",
+    "correctWord": "flare",
+    "hasError": true
+  },
+  {
+    "sentence": "The diplomat's roll in the negotiations was critical.",
+    "wrongWord": "roll",
+    "correctWord": "role",
+    "hasError": true
+  },
+  {
+    "sentence": "The ball sailed threw the open window and broke a vase.",
+    "wrongWord": "threw",
+    "correctWord": "through",
+    "hasError": true
+  },
+  {
+    "sentence": "The principal of the school retired after thirty years of service.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The army launched a full-scale assalt on the enemy fortress.",
+    "wrongWord": "assalt",
+    "correctWord": "assault",
+    "hasError": true
+  },
+  {
+    "sentence": "The tailor altered the suite to fit the groom perfectly.",
+    "wrongWord": "suite",
+    "correctWord": "suit",
+    "hasError": true
+  },
+  {
+    "sentence": "She had a small navel piercing that glinted in the light.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The horse trotted down the dirt road, it's rider holding on tight.",
+    "wrongWord": "it's",
+    "correctWord": "its",
+    "hasError": true
+  },
+  {
+    "sentence": "The witness was asked to recall every detail of the incident.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The judge set bale at fifty thousand dollars.",
+    "wrongWord": "bale",
+    "correctWord": "bail",
+    "hasError": true
+  },
+  {
+    "sentence": "The teacher asked the class to right an essay about summer.",
+    "wrongWord": "right",
+    "correctWord": "write",
+    "hasError": true
+  },
+  {
+    "sentence": "Whose idea was it to have the meeting at seven in the morning?",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "He offered her a piece of homemade apple pie.",
+    "wrongWord": "",
+    "correctWord": "",
+    "hasError": false
+  },
+  {
+    "sentence": "The crime seen was roped off by the police.",
+    "wrongWord": "seen",
+    "correctWord": "scene",
+    "hasError": true
+  },
+  {
+    "sentence": "The workers needed to canvas the area for public support.",
+    "wrongWord": "canvas",
+    "correctWord": "canvass",
+    "hasError": true
+  },
+  {
+    "sentence": "The survey results fell into several discreet categories.",
+    "wrongWord": "discreet",
+    "correctWord": "discrete",
+    "hasError": true
+  }
+]

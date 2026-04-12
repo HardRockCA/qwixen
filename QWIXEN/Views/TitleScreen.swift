@@ -62,9 +62,9 @@ struct TitleScreen: View {
         }
     }
 
-    // All 6 games for display (both FLIP and PRISM shown on title)
+    // All 8 games for display
     private var allGames: [GameType] {
-        [.clue, .bond, .grid, .flip, .prism, .link]
+        [.clue, .ghost, .faux, .bond, .grid, .link, .flip, .prism]
     }
 
     private func gamePill(_ game: GameType) -> some View {
@@ -79,7 +79,7 @@ struct TitleScreen: View {
                     .tracking(1.2)
                     .foregroundColor(theme.t2)
 
-                if game == .grid {
+                if [GameType.grid, .link, .flip, .prism].contains(game) {
                     Text("Q+")
                         .font(.system(size: 12, weight: .heavy))
                         .tracking(0.4)

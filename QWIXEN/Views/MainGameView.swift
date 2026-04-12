@@ -31,6 +31,8 @@ struct MainGameView: View {
                             case .flip:  FlipGameView()
                             case .prism: PrismGameView()
                             case .link:  LinkGameView()
+                            case .ghost: GhostGameView()
+                            case .faux:  FauxGameView()
                             }
                         }
                     }

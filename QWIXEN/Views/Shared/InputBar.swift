@@ -10,8 +10,8 @@ struct InputBar: View {
     private var isGrid: Bool { state.activeGame == .grid }
 
     var body: some View {
-        if isGrid && !isDone {
-            // Grid uses its own submit button; show nothing here
+        if (isGrid || state.activeGame == .faux) && !isDone {
+            // Grid and Faux use their own input; show nothing here
             EmptyView()
         } else {
             VStack(spacing: 0) {

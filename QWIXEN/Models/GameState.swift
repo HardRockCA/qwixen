@@ -3,7 +3,7 @@ import Combine
 
 // MARK: - GameType
 enum GameType: String, CaseIterable, Identifiable {
-    case clue, bond, grid, flip, prism, link
+    case clue, bond, grid, flip, prism, link, ghost, faux
 
     var id: String { rawValue }
 
@@ -15,6 +15,8 @@ enum GameType: String, CaseIterable, Identifiable {
         case .flip:  return "FLIP"
         case .prism: return "PRISM"
         case .link:  return "LINK"
+        case .ghost: return "GHOST"
+        case .faux:  return "FAUX"
         }
     }
 
@@ -26,6 +28,8 @@ enum GameType: String, CaseIterable, Identifiable {
         case .flip:  return Color(hex: "22C55E")
         case .prism: return Color(hex: "EC4899")
         case .link:  return Color(hex: "DC2626")
+        case .ghost: return Color(hex: "67E8F9")
+        case .faux:  return Color(hex: "FB923C")
         }
     }
 
@@ -37,6 +41,8 @@ enum GameType: String, CaseIterable, Identifiable {
         case .flip:  return "arrow.left.arrow.right"
         case .prism: return "triangle"
         case .link:  return "link"
+        case .ghost: return "eye.slash"
+        case .faux:  return "ear"
         }
     }
 
@@ -48,6 +54,8 @@ enum GameType: String, CaseIterable, Identifiable {
         case .flip:  return "A word and its reverse"
         case .prism: return "Hidden meanings in common"
         case .link:  return "Bridge two words with one"
+        case .ghost: return "A word riddle in disguise"
+        case .faux:  return "Spot the fake word"
         }
     }
 
@@ -59,6 +67,8 @@ enum GameType: String, CaseIterable, Identifiable {
         case .flip:  return "One word fits the left clue. Spelled backwards, it fits the right clue. Type the left-side word."
         case .prism: return "Each word has a secret second meaning. All four secret meanings share the same hidden word. Find it."
         case .link:  return "Find the one word that bridges both sides. It must form a real compound word with each side."
+        case .ghost: return "A word is hiding. Riddle-like clues describe its letter structure — anagrams, hidden words, and letter tricks. Crack the riddles to find it."
+        case .faux:  return "One word in the sentence sounds wrong — a sneaky homophone swap. Tap the fake word, then type the correct spelling."
         }
     }
 
@@ -70,6 +80,8 @@ enum GameType: String, CaseIterable, Identifiable {
         case .flip:  return "\"A heavenly body\" \u{2192} STAR \u{00B7} spelled backwards \u{2192} RATS"
         case .prism: return "POOL \u{00B7} BANK \u{00B7} CURRENT \u{00B7} MOUTH \u{2192} all secretly relate to RIVER"
         case .link:  return "SKIN + CARE + TAKER \u{2192} SKINCARE & CARETAKER"
+        case .ghost: return "\"Rearrange what's beneath your feet\" \u{2192} EARTH \u{2192} HEART"
+        case .faux:  return "\"The chef prepared a delicious desert\" \u{2192} desert should be dessert"
         }
     }
 }
@@ -199,11 +211,17 @@ class GameState: ObservableObject {
     }
 
     var todaysGames: [GameType] {
-        var games: [GameType] = isFlipDay
-            ? [.clue, .bond, .flip, .link]
-            : [.clue, .bond, .prism, .link]
+        // FREE: CLUE, GHOST, FAUX, BOND (4 games, all daily)
+        var games: [GameType] = [.clue, .ghost, .faux, .bond]
+        // QWIXEN+: adds GRID, LINK, FLIP/PRISM (3 more)
         if qwixenPlus {
-            games.insert(.grid, at: 2)
+            games.append(.grid)
+            games.append(.link)
+            if isFlipDay {
+                games.append(.flip)
+            } else {
+                games.append(.prism)
+            }
         }
         return games
     }

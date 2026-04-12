@@ -64,6 +64,20 @@ struct LinkPuzzle: Codable {
     let alt: [String]?
 }
 
+// MARK: - GHOST
+struct GhostPuzzle: Codable {
+    let answer: String
+    let clues: [String]  // 4 clues, ordered hardest → easiest
+}
+
+// MARK: - FAUX
+struct FauxPuzzle: Codable {
+    let sentence: String
+    let wrongWord: String
+    let correctWord: String
+    let hasError: Bool
+}
+
 // MARK: - Loader (with cache — prevents re-parsing JSON on every SwiftUI view rebuild)
 enum PuzzleLoader {
     private static var cache: [String: Any] = [:]
